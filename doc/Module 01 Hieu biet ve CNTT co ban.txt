@@ -1,0 +1,918 @@
+Câu 1	Lựa chọn nào dưới đây không phải là chức năng của hệ điều hành?
+A) 	Quản lý quá trình (Process Management)
+B)	Quá trình kết nối hệ thống mạng LAN (LAN connection)
+C) 	Quản lý kết nối Internet (Internet Connection)
+D)	Quản lý bộ nhớ (Memory Management)
+Đáp án 	B
+Câu 2	Hãy chọn các quy đổi đơn vị đo dung lượng bộ nhớ trong đúng?
+A) 	1 Byte=8 Bits
+B)	1 Kilobyte = 1024 Bytes
+C) 	1 Megabyte= 1024 Gigabyte
+D)	1Terabyte=1024 Gigabyte
+Đáp án 	ABD
+Câu 3	Khi nào cần khởi động Windows ở chế độ Safe Mode?
+A) 	Phát sinh lỗi hệ thống, Windows khởi động không bình thường
+B)	Cần kiểm tra phần cứng máy tính
+C) 	Cần hiệu chỉnh lại hệ điều hành
+D)	Cần loại bỏ một số virus hoặc một số malware bằng cách quét virus hoặc malware ở chế độ Safe Mode
+Đáp án 	ACD
+Câu 4	Các đường mạch điện tử liên kết các thiết bị khác nhau trong máy tính với nhau được gọi là gì?
+A) 	Bus
+B)	Cable
+C) 	Expansion Slot
+D)	Bandwidth
+Đáp án 	A
+Câu 5	Một tập hợp các chỉ thị (Lệnh) nhằm hướng dẫn cho máy tính thực hiện một (nhiều) tác vụ nào đó được gọi là ?
+A) 	Phần cứng
+B)	Phần mềm soạn thảo
+C) 	Chương trình
+D)	Thiết bị ngoại vi
+Đáp án 	C
+Câu 6	Để đảm bảo tính an toàn khi tạm thời rời khỏi máy tính mà không đóng bất kỳ chương trình nào đang chạy, tùy chọn nào sau đây là đúng nhất?
+A) 	Log off
+B)	Lock
+C) 	Sleep
+D)	Hibernate
+Đáp án 	B
+Câu 7	Đâu là thiết lập để quản lý về việc sử dụng nguồn năng lượng cho máy tính?
+A) 	Battery Plan
+B)	Proper plan
+C) 	Power plan
+D)	Usage plan
+Đáp án 	C
+Câu 8	Tính năng nào dưới đây tạo ra các điểm khôi phục của hệ thống?
+A) 	System event
+B)	Restore data
+C) 	System Restore
+D)	Restore point
+Đáp án 	C
+Câu 9	Đâu là thiết bị phần cứng? 
+A) 	Microsoft Office 
+B)	Chuột
+C) 	Bàn phím
+D)	Windows 7
+Đáp án 	BC
+Câu 10	Đâu là phần mềm?
+A) 	Google Chrome
+B)	Máy in
+C) 	Máy Scan
+D)	HDD
+Đáp án 	A
+Câu 11	CPU là từ viết tắt của?
+A) 	Computer Process Unit
+B)	Central Processing Unit
+C) 	Central Print United
+D)	Central Pro United
+Đáp án 	B
+Câu 12	CPU nằm ở phần nào của máy tính?
+A) 	Case máy tính
+B)	Màn hình
+C) 	Chuột
+D)	Bàn phím
+Đáp án 	A
+Câu 13	RAM là từ viết tắt của?
+A) 	Random Access Memory
+B)	Read Online Memory
+C) 	Read able Memory
+D)	Rewrite Access Memory
+Đáp án 	A
+Câu 14	Các thiết lập về cấu hình phần cứng máy tính được lưu trữ tại?
+A) 	RAM
+B)	Hard Disk Drive
+C) 	CMOS RAM
+D)	Cache
+Đáp án 	C
+Câu 15	Cổng PS/2 có màu xanh lá được kết nối với thiết bị nào sau đây?
+A) 	Chuột
+B)	Scanner
+C) 	Bàn phím 
+D)	Modem
+Đáp án 	A
+Câu 16	Cổng PS/2 có màu tím được kết nối với thiết bị nào sau đây?
+A) 	Chuột
+B)	Scanner
+C) 	Bàn phím 
+D)	Modem
+Đáp án 	C
+Câu 17	Khi khởi động máy tính, loa tín hiệu phát ra tiếng beep dài liên tục, lỗi do thiết bị nào sau đây?
+A) 	Mainboard
+B)	CPU
+C) 	RAM
+D)	VGA Card
+Đáp án 	C
+Câu 18	Công nghệ Dual Channel được ứng dụng cho thiết bị nào sau đây?
+A) 	CPU
+B)	RAM
+C) 	Mainboard
+D)	HDD
+Đáp án 	B
+Câu 19	Vi xử lý thế hệ Core 2 Duo của Intel được tích hợp bao nhiêu nhân xử lí?
+A) 	1
+B)	2
+C) 	3
+D)	4
+Đáp án 	B
+Câu 20	Màn hình được kết nối với máy tính thông qua cổng nào sau đây?
+A) 	LPT
+B)	VGA
+C) 	Firewire
+D)	COM
+Đáp án 	B
+Câu 21	Tốc độ 1x chuẩn của ổ đĩa CD-ROM thường có giá trị là ?
+A) 	1024 KBps
+B)	150 KBps
+C) 	1500 KBps
+D)	2048 KBps
+Đáp án 	B
+Câu 22	Máy in  được kết nối với máy tính thông qua cổng nào sau đây ?
+A) 	PS/2
+B)	COM
+C) 	USB
+D)	VGA
+Đáp án 	C
+Câu 23	Máy tính nào nhỏ gọn, dễ dàng mang đi nhất?
+A) 	Máy chủ
+B)	Máy để bàn
+C) 	Máy xách tay
+D)	Máy tính bảng
+Đáp án 	D
+Câu 24	Đâu là thiết bị ngoại vi?
+A) 	RAM
+B)	CPU
+C) 	Máy in
+D)	Mainboard
+Đáp án 	C
+Câu 25	Đâu là thiết bị nội vi?
+A) 	Màn hình
+B)	RAM
+C) 	Máy in
+D)	Bàn phím
+Đáp án 	B
+Câu 26	Đâu là thiết bị nhập của máy tính?
+A) 	Máy in 
+B)	Máy scan
+C) 	Màn hình
+D)	Loa
+Đáp án 	B
+Câu 27	Đâu là thiết bị xuất của máy tính?
+A) 	Máy in
+B)	Màn hình
+C) 	Webcam
+D)	Micro
+Đáp án 	A
+Câu 28	Cổng nào có khả năng kết nối với 127 loại thiết bị khác nhau?
+A) 	COM
+B)	VGA
+C) 	LPT
+D)	USB
+Đáp án 	D
+Câu 29	Máy in laze sử dụng loại mực nào?
+A) 	Mực bột
+B)	Mực nước
+C) 	Băng mực
+D)	Không dùng mực
+Đáp án 	A
+Câu 30	Máy in phun sử dụng loại mực nào?
+A) 	Mực bột
+B)	Mực nước
+C) 	Băng mực
+D)	Không dùng mực
+Đáp án 	B
+Câu 31	Máy in kim sử dụng loại mực nào?
+A) 	Mực bột
+B)	Mực nước
+C) 	Băng mực
+D)	Không dùng mực
+Đáp án 	C
+Câu 32	Các loại định dạng đĩa cứng trên Hệ điều hành Windows là?
+A) 	FAT, Ext2
+B)	NTFS, Ext3
+C) 	NTFS, FAT
+D)	Ext2, Ex3
+Đáp án 	C
+Câu 33	Máy Scanner được kết nối với máy tính thông qua cổng nào sau đây?
+A) 	RJ45
+B)	LPT
+C) 	VGA
+D)	USB
+Đáp án 	D
+Câu 34	Bộ nhớ đệm bên trong CPU được gọi là?
+A) 	ROM
+B)	DRAM
+C) 	Cache
+D)	Buffer
+Đáp án 	C
+Câu 35	Tốc độ truyền dữ liệu tối đa của chuẩn USB 2.0 là?
+A) 	1.5 Mbps
+B)	12 Mbps
+C) 	400 Mbps
+D)	480 Mbps
+Đáp án 	D
+Câu 36	Khi lựa chọn cấu hình cho máy tính, thiết bị cần quan tâm đầu tiên là?
+A) 	CPU
+B)	RAM
+C) 	Mainboard
+D)	Màn hình
+Đáp án 	C
+Câu 37	DVD Combo có các chức năng nào sau đây?
+A) 	Đọc, ghi đĩa CD
+B)	Đọc, ghi đĩa DVD
+C) 	Đọc đĩa CD, DVD và ghi đĩa CD
+D)	Đọc đĩa CD, DVD và ghi đĩa DVD
+Đáp án 	C
+Câu 38	Loại socket dùng cho vi xử lý thế hệ Core Duo của Intel là?
+A) 	775
+B)	AM2
+C) 	370
+D)	478
+Đáp án 	A
+Câu 39	Cổng DVI dùng để kết nối với thiết bị nào sau đây?
+A) 	Máy in
+B)	Scanner
+C) 	Màn hình
+D)	Fax
+Đáp án 	C
+Câu 40	Tốc độ bus của RAM PC2-5300 là bao nhiêu MHz?
+A) 	400
+B)	667
+C) 	533
+D)	800
+Đáp án 	B
+Câu 41	Chọn các đáp án đúng?
+A) 	1 Byte = 8 bits
+B)	1 MB=1024KB
+C) 	1TB= 1024 MB
+D)	1GB=1024 TB
+Đáp án 	AB
+Câu 42	Ổ cứng chuẩn SATA II có tốc độ truy xuất là?
+A) 	150 KBps
+B)	300Mbps
+C) 	300 MBps
+D)	150MBps
+Đáp án 	C
+Câu 43	Modem gắn ngoài được kết nối với máy tính thông qua cổng nào sau đây? 
+A) 	COM
+B)	LPT
+C) 	IEEE 1394
+D)	RJ45
+Đáp án 	A
+Câu 44	Thiết bị nào sau đây có tốc độ truy xuất dữ liệu nhanh nhất?
+A) 	Flash memory
+B)	RAM
+C) 	HDD
+D)	CD-ROM drive
+Đáp án 	B
+Câu 45	Nguồn điện trong văn phòng không ổn định và thường xuyên xảy ra sự cố. Người kỹ thuật nên làm gì để bảo vệ máy tính?
+A) 	Chỉ dùng máy tính trong lúc điện bình thường
+B)	Yêu cầu thay đổi hệ thống điện
+C) 	Dùng máy phát điện dự phòng
+D)	Dùng bộ lưu điện (UPS)
+Đáp án 	D
+Câu 46	Trên thanh RAM có ghi thông số PC3200, vậy số 3200 có nghĩa là?
+A) 	Tốc độ xung nhịp là 3200 MHz
+B)	Băng thông của RAM là 3200MB/s
+C) 	Chỉ là mã để phân biệt với các RAM khác
+D)	Băng thông của RAM là 3200 Mb/s
+Đáp án 	B
+Câu 47	Trên 1 ổ đĩa cứng có thể phân chia tối đa thành mấy primary partition?
+A) 	3 primary và 1 extended
+B)	5 primary
+C) 	4 primary hoặc 3 primary và 1 extended
+D)	1 primary và 3 extended hoặc 4 primary
+Đáp án 	C
+Câu 48	Nguyên nhân nào dưới đây có thể gây ra cháy RAM?
+A) 	Điện áp quá cao
+B)	Gắn RAM không đồng bộ với mainboard
+C) 	Tháo lắp RAM khi nguồn đang hoạt động
+D)	RAM có bus lớn hơn FSB của mainboard
+Đáp án 	C
+Câu 49	Cổng dùng kết nối mạng trên máy tính là?
+A) 	VGA Port
+B)	COM Port
+C) 	LPT
+D)	RJ 45
+Đáp án 	D
+Câu 50	Hệ điều hành mã nguồn mở thông dụng nhất hiện nay là?
+A) 	MAC
+B)	Windows 7
+C) 	Windows 10
+D)	Linux
+Đáp án 	D
+Câu 51	Lụa chọn các loại tốc độ vòng quay của ổ cứng?
+A) 	3100 rpm
+B)	5400 rpm
+C) 	7200 rpm
+D)	10.000 rpm
+Đáp án 	BCD
+Câu 52	Ổ cứng SSD là từ viết tắt của?
+A) 	Solid State Drives
+B)	Static State Disk
+C) 	Sold Static Disk
+D)	State Solid Drives
+Đáp án 	A
+Câu 53	Nhóm nào dưới đây bao gồm các thiết bị được xếp vào cùng loại?
+A) 	Màn hình, Bàn phím, Chuột, Máy in
+B)	Bàn phím, Chuột, Máy in
+C) 	Máy in, Màn hình, Loa
+D)	Màn hình, Micro, Máy quét, Chuột
+Đáp án 	C
+Câu 54	Ổ cứng là gì?
+A) 	Thiết bị lưu trữ trong vì nó ở trong máy tính
+B)	Thiết bị lưu trữ ngoài
+C) 	Là thiết bị nhập/ xuất dữ liệu
+D)	Thiết bị chỉ đọc dữ liệu
+Đáp án 	A
+Câu 55	Khi khởi động máy tính, phần mềm nào sẽ được thực hiện trước?
+A) 	Hệ điều hành
+B)	Phần mềm gõ tiếng Việt
+C) 	Chương trình diệt Virus máy tính
+D)	Phần mềm Word, Excel
+Đáp án 	A
+Câu 56	Phần mềm Windows, Linux có đặc điểm gì chung?
+A) 	Tất cả đều là phần mềm ứng dụng
+B)	Tất cả đều là thiết bị phần cứng
+C) 	Tất cả đều là hệ điều hành
+D)	Tất cả đều là dịch vụ 
+Đáp án 	C
+Câu 57	Loại máy tính nào thường có giá thành cao nhất?
+A) 	Máy tính để bàn
+B)	Máy tính xách tay
+C) 	Máy chủ
+D)	Máy tính cầm tay
+Đáp án 	C
+Câu 58	Đĩa cứng là thiết bị thuộc loại?
+A) 	Bộ nhớ trong
+B)	Bộ nhớ ngoài
+C) 	Bộ nhớ chỉ đọc
+D)	Tất cả đều đúng
+Đáp án 	B
+Câu 59	Đâu là phần mềm xử lý văn bản?
+A) 	MS Excel
+B)	MS Word
+C) 	MS Powpoint
+D)	MS Access
+Đáp án 	B
+Câu 60	Thiết bị nào ảnh hướng lớn nhất đến tốc độ xử lý của máy tính?
+A) 	RAM
+B)	HDD
+C) 	CPU
+D)	Màn hình
+Đáp án 	C
+Câu 61	Thiết bị nào vừa là thiết bị xuất vừa là thiết bị nhập?
+A) 	Màn hình
+B)	Chuột
+C) 	Micro HeadPhone
+D)	Màn hình cảm ứng
+Đáp án 	CD
+Câu 62	Đâu là hệ điều hành đơn nhiệm?
+A) 	Windows XP
+B)	Windows 7
+C) 	MS-DOS
+D)	Unix/Linux
+Đáp án 	C
+Câu 63	Khái niệm nào cho biết hệ điều hành thực thi nhiều tiến trình khác nhau cùng lúc?
+A) 	Đơn nhiệm
+B)	Đa nhiệm
+C) 	Đa người dùng
+D)	Đa phiên
+Đáp án 	B
+Câu 64	Thành phần nào được chạy trước tiến trình khởi động của một máy tính?
+A) 	Các tiện ích hệ thống
+B)	Các ứng dụng người dùng
+C) 	Trình quản lý cơ sở dữ liệu
+D)	Hệ điều hành
+Đáp án 	D
+Câu 65	BIOS của máy tính là một …. Chứa các thủ tục ở mức thấp nhất. Nó cho phép máy tính có thể chạy, kích hoạt máy tính khi khởi động, chuẩn bị môi trường để chuyển điều khiển cho hệ điều hành trong bộ nhớ RAM ?
+A) 	Socket
+B)	Firmwares
+C) 	Slot
+D)	Memory
+Đáp án 	B
+Câu 66	Thiết bị ngoại vi của máy tính để bàn là thiết bị nào?
+A) 	Máy in
+B)	Máy nghe nhạc MP3
+C) 	Máy tính bảng
+D)	Loa
+Đáp án 	AD
+Câu 67	Phát biểu nào sau đây là đúng?
+A) 	Một máy tính với bộ vi xử lý có tốc độ 2 GHz thì có tốc độ gấp đôi máy tính có bộ vi xử lý với 1 GHz.
+B)	Một bộ vi xử lý có số GHz lớn thì nhanh hơn bộ vi xử lý với kiến trúc khác số GHz nhỏ hơn
+C) 	Tốc độ của hệ thống chỉ nhanh như tốc độ bộ vi xử lý
+D)	Tốc độ của một bộ vi xử lý được đo bằng Hertz (Hz).
+Đáp án 	D
+Câu 68	Lựa chọn nào cho thấy máy tính xách tay có lợi thế hơn so với máy tính để bàn?
+A) 	Máy tính xách tay không cần nhiều cáp bên ngoài như máy tính để bàn. Máy tính xách tay có nhiều thiết bị tích hợp
+B)	Sửa chữa máy tính xách tay ít tốn kém hơn
+C) 	Máy tính xách tay có thể mang đi bất kỳ đâu
+D)	Một máy tính xách tay có thể được tái sử dụng. Các thành phần của nó có thể được sử dụng cho máy tính xách tay khác
+Đáp án 	AC
+Câu 69	Thiết bị nào cung cấp các dịch vụ mạng cho các máy trạm hoạt động trong mạng LAN?
+A) 	Máy chủ
+B)	Rack
+C) 	Máy trạm
+D)	Switch
+Đáp án 	A
+Câu 70	Đâu là thiết bị lưu trữ dữ liệu?
+A) 	Máy in 
+B)	Webcam
+C) 	Bộ nhớ USB
+D)	Ổ cứng di động
+Đáp án 	CD
+Câu 71	Loại phần mềm nào cho phép người dùng tự sao chép, phân phối, nghiên cứu, sửa đổi và cải thiện sản phẩm?
+A) 	Privative Software
+B)	Commercia Software
+C) 	Free Software
+D)	Owned Software
+Đáp án 	C
+Câu 72	Chương trình nào được thiết kế để phát hiện, ngăn chặn, loại bỏ và phòng chống virus máy tính?
+A) 	Worm
+B)	Spyware
+C) 	Malware
+D)	Antivirus
+Đáp án 	D
+Câu 73	Phần mềm nào là nguyên nhân gây ra hiệu suất máy tính không mong muốn?
+A) 	Shareware
+B)	Careware
+C) 	Registerware
+D)	Malware
+Đáp án 	D
+Câu 74	Máy tính tắt ngay sau khi nó được bật và trở nên quá nóng. Điều gì đang diễn ra?
+A) 	Chip vi xử lý quá nóng. Kiểm tra lại hệ thống thông gió và làm mát.
+B)	Không có vấn đề gì với máy tính. Nên đặt máy tính trong phòng mát
+C) 	Hệ thống không nhận diện được mật khẩu người dùng và tắt máy.
+D)	Dấu hiệu cho thấy cần phải cập nhật hệ điều hành
+Đáp án 	A
+Câu 75	Máy tính của bạn được kết nối nguồn đúng. Bạn nhấn nút nguồn, nhưng máy tính không hoạt động, các đèn tín hiệu không sáng, quạt nguồn không chạy. Có một vấn đề xảy ra với?
+A) 	Các thiết bị nhập
+B)	Khả năng kết nối của ổ cứng
+C) 	Kết nối điện của các thành phần bên trong máy tính
+D)	Phần mềm hệ điều hành khởi động
+Đáp án 	C
+Câu 76	Bạn đưa một đĩa CD Dữ liệu vào trong ổ đĩa CD. Bạn cố gắng truy cập đĩa, một thông báo lỗi xuất hiện. Hai nguyên nhân có thể gây ra lỗi là?
+A) 	Đĩa bẩn, bị hư hỏng hoặc bị lỗi
+B)	Bạn đặt đĩa vào khay đĩa không đúng chiều
+C) 	Không đủ dung lượng bộ nhớ trống
+D)	Pin máy tính yếu
+Đáp án 	AB
+Câu 77	Thiết bị nào được thay thế khi dùng màn hình cảm ứng?
+A) 	Chuột
+B)	Máy quyét
+C) 	Máy in
+D)	Microphone
+Đáp án 	A
+Câu 78	Nguyên nhân con trỏ chuột tự nhấn khi di chuyển trên màn hình là?
+A) 	Con trỏ chuột nhấp nháy màu xanh lá cây
+B)	Các phím của chuột hoạt động không chính xác
+C) 	Màn hình không hiển thị thông báo tín hiệu
+D)	Con trỏ chuột có hình dạng bút chì
+Đáp án 	B
+Câu 79	Giấy phép phân phối phần mềm cho người sử dụng dùng thử, đánh giá sản phẩm miễn phí trong một khoảng thời gian xác định, và có những giới hạn về chức năng của sản phẩm là gì?
+A) 	Abandonware
+B)	Shareware
+C) 	Greenware
+D)	Adware
+Đáp án 	B
+Câu 80	Hai thiết bị nào của máy tính xách tay phải có để máy tính hoạt động một cách chính xác?
+A) 	Màn hình
+B)	Chuột
+C) 	Máy in
+D)	Tai nghe
+Đáp án 	AB
+Câu 81	Mục tiêu chính của một hệ điều hành là gì?
+A) 	Cho phép người sử dụng dùng máy tính đúng cách
+B)	Làm máy tính hấp dẫn hơn
+C) 	Tách người dùng khỏi sự phức tạp của phần cứng
+D)	Để quản lý truy cập của người dùng
+Đáp án 	C
+Câu 82	Hai nhiệm vụ của hệ điều hành là gì?
+A) 	Quản lý thư điện tử
+B)	Diệt Virus
+C) 	Quản lý tiến trình
+D)	Tạo bảng tính
+Đáp án 	C
+Câu 83	Những phát biểu nào là đúng khi nói về giấy phép phần mềm?
+A) 	Cho phép nhân bản và phân phối không giới hạn
+B)	Luôn chỉ ra khoảng thời gian mà các điều khoản và điều kiện sử dụng có giá trị.
+C) 	Là hợp đồng giữa các tác giả và người sử dụng
+D)	Cho phép người sử dụng có thể thêm các tính năng và bản thu để lợi nhuận
+Đáp án 	C
+Câu 84	Ba đặc trưng của điện thoại thông minh (SmartPhone)?
+A) 	Cho phép cài đặt các chương trình của bên thứ 3
+B)	Có GPS
+C) 	Hỗ trợ tất cả các kiểu hệ điều hành
+D)	Hỗ trợ thư điện tử
+Đáp án 	ABD
+Câu 85	Các biểu hiện lỗi của bộ nhớ RAM?
+A) 	Hệ thống khởi động chính xác nhưng không có âm thanh
+B)	Hệ thống luôn khởi động ở chế độ Safe mode
+C) 	Hệ thống không khởi động và bạn nghe thấy các tiếng bip lặp đi lặp lại
+D)	Hệ thống khởi động, nhưng thông báo cho bạn các lỗi trong địa chỉ bộ nhớ
+Đáp án 	CD
+Câu 86	Đâu là chương trình được sử dụng để đo toàn bộ hiệu năng của hệ thống hoặc tiến trình, thiết bị bằng cách so sánh nó với các hệ thống khác, tiến trình hoặc thiết bị khác?
+A) 	Thư viện
+B)	Trình điều khiển
+C) 	ActiveX Control
+D)	Benchmark
+Đáp án 	D
+Câu 87	Lợi ích khi khởi động máy tính ở chế độ Safe mode?
+A) 	Nó giám sát việc sử dụng và hiệu suất của tài nguyên theo thời gian thực
+B)	Nó phân tích hệ thống và phát triện các chương trình độc hại, mà có thể đươc loại bỏ khi máy tính khởi động ở chế đô bình thường ( Normal mode)
+C) 	Cho phép giải quyết các vấn đề gây ra bởi các chương trình và trình điều khiển khởi động không chính xác hoặc ngăn hệ điều hành khởi động một cách chính xác
+D)	Làm tăng tốc độ truy cập ổ cứng bằng cách xắp xếp lại các tệp tin lưu trữ trên đĩa cứng
+Đáp án 	C
+Câu 88	Phát biểu nào là đúng khi nói đến CPU?
+A) 	CPU được tạo bởi bộ nhớ RAM và ROM
+B)	CPU là viết tắt của Processing Unit
+C) 	CPU là bộ vi xử lý trung tâm của máy tính
+D)	CPU nhằm đến phần mềm người sử dụng
+Đáp án 	C
+Câu 89	Bạn đang xem một video hình ảnh trên máy tính của bạn. Các hình ảnh không được hiển thị một cách chính xác và màn hình bị đóng băng. Thiết bị nào bị lỗi?
+A) 	Thiết bị nhập
+B)	Bo mạch chủ
+C) 	Card đồ họa
+D)	Card âm thanh
+Đáp án 	C
+Câu 90	Bạn cần gửi 24 tệp tin có kích thước lớn bằng Email. Làm thế nào để bạn có thể gửi chúng nhanh và hiệu quả hơn?
+A) 	Nhóm các tệp tin thành từng nhóm sao cho ít tệp tin hơn được gửi, với cùng nội dung và dung lượng
+B)	Tạo một tệp tin chứa 24 tệp tin ban đầu
+C) 	Sử dụng chương trình nén để nén và gửi tệp tin này với dung lượng nhỏ hơn
+D)	Gửi từng tệp tin
+Đáp án 	C
+Câu 91	Đâu là hệ điều hành cho PC?
+A) 	GNU/Linux
+B)	Android
+C) 	Windows Phone
+D)	Mac OS
+Đáp án 	AD
+Câu 92	Đâu là hệ điều hành cho các thiết bị di động?
+A) 	Android
+B)	Unix
+C) 	Mac OS
+D)	IOS 
+Đáp án 	AD
+Câu 93	Phát biểu nào là đúng khi nói về bộ nhớ RAM và ROM?
+A) 	Bộ nhớ ROM thường được dùng bởi các chương trình và ứng dụng để lưu trữ tạm thời các kết quả của quá trình thực hiện. Bộ nhớ RAM được dùng để lưu các phần mềm cơ sở trên các thiết bị máy tính
+B)	Bộ nhớ RAM là bộ nhớ đọc và ghi, trong khi ROM là bộ nhớ chỉ đọc
+C) 	Ram là bộ nhớ không biến động. Nói cách khác RAM không bị xóa khi máy tính đã tắt. Bộ nhớ Rom bị xóa khi máy tính mất
+D)	RAM và ROM là hai bộ nhớ truy cập ngẫu nhiên
+Đáp án 	B
+Câu 94	Kiểu bộ nhớ nào nhỏ hơn, nhanh hơn, giảm thời gian chờ và lưu dữ liệu của vi xử lý cho các hoạt động tiếp theo mà không cần truy cập vào bộ nhớ RAM?
+A) 	Bộ nhớ tĩnh
+B)	Bộ nhớ Cache
+C) 	Bộ nhớ ảo
+D)	Bộ nhớ động
+Đáp án 	B
+Câu 95	Các loại cáp kết nối Internet là?
+A) 	Cáp quang
+B)	Cáp thường (ISDN)
+C) 	Switch
+D)	Hub
+Đáp án 	AB
+Câu 96	Ba thiết bị nào cần thiết để máy tính có thể sử dụng được?
+A) 	Chuột
+B)	Bàn phím
+C) 	Microphone
+D)	Màn hình
+Đáp án 	ABD
+Câu 97	Đâu là thiết bị dễ dàng sử dụng có màn hình cảm ứng thay vì sử dụng một bàn phím riêng biệt?
+A) 	Máy tính bảng
+B)	Netbook
+C) 	Server
+D)	Máy tính xách tay
+Đáp án 	A
+Câu 98	Giải pháp nào cho phép cải thiện hiệu năng của máy tính?
+A) 	Tăng số cổng kết nối
+B)	Thêm các thiết bị không dây
+C) 	Thay thế card đồ họa tích hợp trên bo mạch chủ bằng card đồ họa chuyên dụng
+D)	Thêm card mạng không dây
+Đáp án 	C
+Câu 99	Những phát biểu nào là đúng với giấy phép sử dụng Freeware?
+A) 	Giấy phép Freeware thường bao gồm một giấy phép người sử dụng, cho phép phân phối lại nhưng bị hạn chế về chức năng
+B)	Giấy phép Freeware là giấy phép cho sản phẩm với các tính năng cơ bản. Bạn phải trả tiền để sử dụng bản đầy đủ của sản phẩm
+C) 	Giấy phép Freeware là một loại giấy phép cho người dùng sử dụng tất cả các tính năng của sản phẩm
+D)	Giấy phép Freeware là giấy phép cho sản phẩm với chất lượng thấp hơn sản phẩm phải trả tiền
+Đáp án 	A
+Câu 100	Các thông số kỹ thuật nào cần quan tâm khi nâng cấp RAM?
+A) 	Dung lượng
+B)	Không tương thích
+C) 	Tốc độ
+D)	Tính ổn định
+Đáp án 	AC
+Câu 101	Thành phần bên trong CPU nào thực hiện các tính toán và các phép toán logic?
+A) 	Bộ vi xử lý
+B)	ROM - BIOS
+C) 	Các chip RAM
+D)	Bo Mạch chủ
+Đáp án 	A
+Câu 102	Phát biểu nào về ổ đĩa thể rắn là chính xác? 
+A) 	Ổ đĩa thể rắn là ít tốn kém hơn so với các ổ đĩa từ tính tương đối nhỏ
+B)	Ổ đĩa thể rắn có dung lượng lớn hơn so với ổ đĩa từ tính.
+C) 	Ổ đĩa thể rắn không có bộ phận chuyển động.
+D)	Ổ đĩa thể rắn không bao giờ được mang ra ngoài
+Đáp án 	C
+Câu 103	Trước khi mã nguồn chương trình có thể chạy được trên máy tính thì nó cần được?
+A) 	Biên dịch
+B)	Nén
+C) 	Vá lỗi
+D)	Chuyển đổi sang ứng dụng web
+Đáp án 	A
+Câu 104	Trong mạng điện thoại PSTN là viết tắt của từ nào?
+A) 	Public Switched Telephone Network
+B)	Play Switch Tel  Network
+C) 	Play Switched Television Network
+D)	Public Switched Tel Network
+Đáp án 	A
+Câu 105	ADSL là viết tắt của từ nào?
+A) 	Asymmetric Digital Subscriber Line
+B)	Asymmetric Disk Subscriber Line
+C) 	Asymmetric Digitl Subscriber Line
+D)	Asymmetric Digital Subcriber Lines
+Đáp án 	A
+Câu 106	Nguồn điện trong văn phòng không ổn định và thường xuyên xảy ra sự cố. Người kỹ thuật nên làm gì để bảo vệ máy tính?
+A) 	Chỉ dùng máy tính trong lúc điện bình thường
+B)	Yêu cầu thay đổi hệ thống điện
+C) 	Dùng máy phát điện dự phòng
+D)	Dùng bộ lưu điện (UPS)
+Đáp án 	D
+Câu 107	Đâu không phải là các dịch vụ kết nối Internet?
+A) 	ADSL
+B)	FTTH
+C) 	Dial-up
+D)	DHCP
+Đáp án 	D
+Câu 108	Dịch vụ kết nối internet nào cho phép kết nối internet tốc độ cao?
+A) 	Dial up
+B)	FTTH
+C) 	ADSL
+D)	Không có đáp án nào
+Đáp án 	B
+Câu 109	Đâu là các phương thức kết nối mạng?
+A) 	ADSL
+B)	FTTH
+C) 	Không dây
+D)	Cáp quang
+Đáp án 	CD
+Câu 110	Ứng dụng nào cung cấp các dịch vụ gửi thư điện tử?
+A) 	Gmail
+B)	Facebook
+C) 	Zalo
+D)	Không có đáp án nào
+Đáp án 	A
+Câu 111	Hệ điều hành là gì?
+A) 	Phần mềm hệ thống
+B)	Phần mềm ứng dụng
+C) 	Phần mềm quản lý
+D)	Phần mềm công cụ
+Đáp án 	A
+Câu 112	Dịch vụ Internet được chính thức cung cấp tại Việt Nam vào năm nào?
+A) 	1995
+B)	1996
+C) 	1997
+D)	1998
+Đáp án 	C
+Câu 113	WWW là viết tắt của?
+A) 	World wide wed
+B)	World Wide Web
+C) 	Word Wide Web
+D)	World Wild Wed
+Đáp án 	B
+Câu 114	Chương trình dùng để xem các trang Web được gọi là gì?
+A) 	Trình duyệt web
+B)	Bộ duyệt web
+C) 	Chương trình xem web
+D)	Phần mềm xem web
+Đáp án 	A
+Câu 115	Thiết bị nào cần thiết để kết nối mạng Internet?
+A) 	Modem
+B)	Switch
+C) 	Firewall
+D)	USB
+Đáp án 	A
+Câu 116	Đâu không phải là trình duyệt Web?
+A) 	Mozilla Firefox
+B)	Google Chrome
+C) 	Safari
+D)	Adobe Flash
+Đáp án 	D
+Câu 117	Tiêu đề của một thư điện tử được bắt đầu bằng "RE:" có nghĩa là gì?
+A) 	Thư rác
+B)	Thư mới
+C) 	Thư hồi đáp
+D)	Thư chuyển tiếp
+Đáp án 	C
+Câu 118	Tiêu đề của một thư điện tử được bắt đầu bằng "FW:" có nghĩa là gì?
+A) 	Thư rác
+B)	Thư mới
+C) 	Thư hồi đáp
+D)	Thư chuyển tiếp
+Đáp án 	D
+Câu 119	Lợi thế của việc sử dụng thư điện tử là gì?
+A) 	Tốc độ chuyển thư nhanh
+B)	Độ an toàn dữ liệu cao hơn
+C) 	Luôn đến được tay người nhận
+D)	Có thể gửi và nhận thư không cần kết nối internet
+Đáp án 	A
+Câu 120	Chương trình Microsoft Outlook dùng để làm gì?
+A) 	Soạn thảo văn bản
+B)	Gửi, nhận Email
+C) 	Duyệt web
+D)	Thiết lập bảng tính
+Đáp án 	B
+Câu 121	Hệ thống thư điện tử Gmail của Google cho phép đính kèm tệp tin có dung lượng tối đa là bao nhiêu?
+A) 	10 MB
+B)	15 MB
+C) 	20 MB
+D)	25 MB
+Đáp án 	D
+Câu 122	Trong khi soạn thảo email nếu muốn gửi kèm file chúng ta nhấn vào nút?
+A) 	Send
+B)	Copy
+C) 	Attachment
+D)	Save
+Đáp án 	C
+Câu 123	Để truy cập vào một trang Web chúng ta cần phải biết?
+A) 	Hệ điều hành đang sử dụng
+B)	Tên miền của trang Web
+C) 	Trang web đó của nước nào
+D)	Tên máy chủ Web Server
+Đáp án 	B
+Câu 124	Đâu là phát biểu đúng về Email?
+A) 	Là phương thức truyền tin từ máy này đến máy khác trên mạng
+B)	Là dịch vụ cho phép truy cập đến hệ thống máy tính khác trên mạng
+C) 	Là dịch vụ cho phép ta gửi và nhận thư điện tử
+D)	Là hình thức hội thoại trực tiếp trên Internet
+Đáp án 	C
+Câu 125	Những chương trình nào dùng để duyệt Web?
+A) 	Internet Explorer
+B)	Mozilla Firefox
+C) 	Google Chrome
+D)	MS Excel
+Đáp án 	ABC
+Câu 126	Để bảo vệ dữ liệu quan trong trên một máy tính thì dữ liệu cần được?
+A) 	Khóa đĩa mềm
+B)	Đặt mật khẩu truy cập trên hệ điều hành
+C) 	Lưu trữ trên Ổ cứng di động
+D)	Mã hóa dữ liệu
+Đáp án 	D
+Câu 127	Với thư điện tử, phát biểu nào sau đây là sai?
+A) 	Có thể gửi 1 thư đến 10 địa chỉ khác nhau
+B)	Một người có thể gửi cho chính mình nhiều lần
+C) 	Hai người có thể có địa chỉ thư giống nhau
+D)	Tệp đính kèm theo thư có thể chứa virus
+Đáp án 	C
+Câu 128	Khi tìm kiếm trên Google để tìm kiếm các trang Web nói về hoa Phong Lan, người dùng nên gõ cụm từ nào?
+A) 	Phong lan
+B)	“hoa phong lan”
+C) 	“phonglan”
+D)	Phong+lan
+Đáp án 	B
+Câu 129	Tường lửa là gì?
+A) 	Một hệ thống được xây dựng để đảm bảo an ninh cho công ty
+B)	Một hệ thống là phần cứng hoặc phần mềm có mục đích chống lại sự xâm nhập từ Internet
+C) 	Một hệ thống báo cháy
+D)	Một hệ thống bảo mật thông tin 
+Đáp án 	B
+Câu 130	Khi gửi một email cho một địa chỉ A và muốn bí mật gửi cho một địa chỉ B thì người dùng lựa chọn cách nào sau đây?
+A) 	To A,B
+B)	To A; cc B
+C) 	To B; Bcc A
+D)	To A, Bcc B
+Đáp án 	D
+Câu 131	Địa chỉ nào không phải là địa chỉ trang Web?
+A) 	www.dntu.edu.vn
+
+B)	Mail.dntu.edu.vn
+C) 	phonglan@dntu.edu.vn
+
+D)	Fit.dntu.edu.vn
+Đáp án 	C
+Câu 132	Địa chỉ nào là địa chỉ Email?
+A) 	Phonglan
+B)	Phonglan.com
+C) 	phonglan@dntu.edu.vn
+
+D)	dntu.edu.vn@phonglan
+
+Đáp án 	C
+Câu 133	Để xem được trang Web, máy tính cần phải cài đặt gì?
+A) 	MS-Word 2010
+B)	MS-Excel 2010
+C) 	Outlook 2010
+D)	Trình duyệt Web 
+Đáp án 	D
+Câu 134	URL là từ viết tắt của?
+A) 	Untried Resource Location
+B)	Uniform Resource Locator
+C) 	United Resource Locator
+D)	Uniform Resue Locator
+Đáp án 	B
+Câu 135	"Online" có nghĩa là?
+A) 	Đang tải
+B)	Không tải
+C) 	Trực tuyến
+D)	Không trực tuyến
+Đáp án 	C
+Câu 136	"Ofline" có nghĩa là?
+A) 	Đang tải
+B)	Không tải
+C) 	Trực tuyến
+D)	Không trực tuyến
+Đáp án 	D
+Câu 137	Virus máy tính không thể lây qua việc?
+A) 	Sao chép file từ USB sang máy khác
+B)	Nhận file đính kèm trong thư điện thử
+C) 	Tải file từ Internet về máy
+D)	Quét từ máy quét (Scaner) vào máy tính 
+Đáp án 	D
+Câu 138	Trình duyệt nào được xuất bản bởi Google?
+A) 	Internet Explorer
+B)	Opera
+C) 	Chrome
+D)	Firefox
+Đáp án 	C
+Câu 139	SMS là viết tắt của từ nào?
+A) 	Service Management System
+B)	Short Message Service
+C) 	Server Messaging Service
+D)	Service Messging Service
+Đáp án 	B
+Câu 140	Mật khẩu nào sau đây mà Hacker khó tấn công nhất?
+A) 	12345678
+B)	1234567a
+C) 	Abc12345
+D)	Abcd12@!.
+Đáp án 	D
+Câu 141	Virus có thể lây lan qua?
+A) 	Mạng máy tính
+B)	Đĩa CD
+C) 	USB
+D)	Thẻ nhớ Flash
+Đáp án 	ACD
+Câu 142	Loại file nào có thể phát tán được Virus?
+A) 	EXE
+B)	COM
+C) 	BAT
+D)	TXT
+Đáp án 	ABC
+Câu 143	Chương trình nào là chương trình diệt Virus?
+A) 	Microsoft Office
+B)	Outlook Express
+C) 	Kaspersky
+D)	Winrar
+Đáp án 	C
+Câu 144	Các cách  nào có thể phát tán Virus máy tính?
+A) 	Qua USB, thẻ nhớ
+B)	Qua sao chép file
+C) 	Qua các phần mềm Crack
+D)	Tất cả các đáp án trên
+Đáp án 	D
+Câu 145	Chương trình nào sau đây không phải là chương trình diệt Virus?
+A) 	Kaspersky
+B)	Norton AntiVirus
+C) 	BKAV
+D)	Winrar
+Đáp án 	D
+Câu 146	Phương pháp nào có thể phòng tránh được Virus?
+A) 	Update các bản vá lỗ hổng hệ thống
+B)	Cài đặt phần mềm Antivirus
+C) 	Cảnh giác với những đường link hay thư điện tử lạ
+D)	Duyệt các trang web không an toàn
+Đáp án 	ABC
+Câu 147	Trojan là một phương thức tấn công kiểu gì?
+A) 	Can thiệp trực tiếp vào máy nạn nhân để lấy các thông tin quan trọng
+B)	Đánh cắp dữ liệu của nạn nhân truyền trên mạng
+C) 	Tấn công làm tê liệt hệ thống mạng của nạn nhân
+D)	Điều khiển máy tính nạn nhân từ xa thông qua phần mềm cài sẵn trong máy nạn nhân
+Đáp án 	D
+Câu 148	Tên miền dntu.edu.vn là tên miền của quốc gia nào?
+A) 	Việt Nam
+B)	Anh
+C) 	Nhật Bản
+D)	Mỹ
+Đáp án 	A
+Câu 149	Trong các thuật ngữ về Công nghệ thông tin, ISP là viết tắt của:
+A) 	Internet Service Provider
+B)	International Specialty Products
+C) 	Internet Server Provider
+D)	International Sports Properties
+Đáp án 	A
+Câu 150	Việc chứng thực một thông điệp điện tử bằng ……là để cho người nhận thông điệp đó hay bên thứ ba biết được nguồn gốc của thông điệp đó?
+A) 	Mã khoá bí mật
+B)	Mã khoá công cộng
+C) 	Chữ kí số
+D)	Cơ quan chứng thực
+Đáp án 	C
+
+TRƯỞNG ĐƠN VỊ	CÁN BỘ RA ĐỀ 1
+
+
+
+	CÁN BỘ RA ĐỀ 2
+
+
+
+
+
+
+
+

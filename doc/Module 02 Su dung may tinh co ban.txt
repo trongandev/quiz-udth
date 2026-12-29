@@ -1,0 +1,932 @@
+TRƯỜNG ĐH CÔNG NGHỆ ĐỒNG NAI
+TRUNG TÂM NGOẠI NGỮ-TIN HỌC	ĐỀ THI CHUẨN KỸ NĂNG SỬ DỤNG
+CÔNG NGHỆ THÔNG TIN
+SỐ LƯỢNG: 150 CÂU
+MODULE 02:
+SỬ DỤNG MÁY TÍNH CƠ BẢN
+
+Câu 1	Phần mềm ứng dụng nào dùng để tạo bài thuyết trình?
+A) 	Word
+B)	Excel
+C) 	Photoshop
+D)	Powerpoint
+Đáp án 	D
+Câu 2	Nhiệm vụ của Hệ điều hành là gì? (Chọn 2 đáp án)
+A) 	Diệt virus
+B)	Quản lý tiến trình
+C) 	Tạo tệp tin
+D)	Quản lý bộ nhớ máy tính
+Đáp án 	BD
+Câu 3	Để xem thông tin phiên bản của Hệ điều hành cài đặt trên máy tính người dùng chọn thao tác nào sau đây?
+A) 	Nhấn chuột phải vào My Computer chọn Properties
+B)	Nhấn chuột phải vào Computer chọn Properties
+C) 	Nhấn chuột phải vào Computer chọn Properties
+D)	Nhấn chuột phải vào Computer chọn Manager
+Đáp án 	C
+Câu 4	Mục tiêu chính của Hệ điều hành là gì?
+A) 	Dùng để quản lý các tệp tin
+B)	Tách người dùng khỏi sự phức tạp của phần cứng
+C) 	Chia sẻ file
+D)	Làm máy tính nhanh hơn
+Đáp án 	B
+Câu 5	Phát biểu nào là đúng khi nói về tùy chọn Change trong công cụ Uninstall a Program?
+A) 	Thay đổi một chương trình bao gồm các tùy chọn cài đặt và gỡ bỏ của một ứng dụng
+B)	Khi chỉnh sửa một chương trình nó trở thành nguyên bản trong Windows 7
+C) 	Khi thay đổi chương trình nó không xuất hiện trong cửa sổ danh sách của chương trình
+D)	Tất cả thay đổi hiển thị trong cửa sổ của chương trình
+Đáp án 	A
+Câu 6	Để xem thông tin chi tiết về hệ thống của máy tính cài Windows 7, người dùng lựa chọn thao tác nào sau đây?
+A) 	Accessories → Systems Information
+B)	Accessories →System Tools → Systems Information
+C) 	Accessories →Windows → Systems Information
+D)	Accessories →Ease of Access → Systems Information
+Đáp án 	B
+Câu 7	Lựa chọn các bước thực hiện để hiển thị bàn phím ảo? (Chọn 2 đáp án)
+A) 	Accessories →Ease of Access → On Screen Keyboard
+B)	Accessories →Ease of Access → On-Screen Keyboard
+C) 	Vào run gõ osk
+D)	Vào run gõ On Screen Keyboard
+Đáp án 	BC
+Câu 8	Phím ESC có chức năng gì?
+A) 	Hủy bỏ (cancel) một hoạt động đang thực hiện
+B)	Tạo khoảng cách giữa các ký tự
+C) 	Xóa ký tự trắng
+D)	Vào Bios khi khởi động máy tính
+Đáp án 	A
+Câu 9	Phím Print Screen có chức năng gì?
+A) 	Chụp một vùng được lựa chọn
+B)	Chụp toàn bộ màn hình Desktop
+C) 	Chụp toàn bộ màn hình đang hiển thị
+D)	Chụp toàn bộ một trang Web
+Đáp án 	C
+Câu 10	Chuột máy tính thuộc nhóm thiết bị nào?
+A) 	Thiết bị xuất
+B)	Thiết bị nhập
+C) 	Thiết bị nhập xuất
+D)	Thiết bị không dây
+Đáp án 	B
+Câu 11	Hệ điều hành Windows 7 được lưu trữ ở đâu trong máy tính?
+A) 	Hard disk
+B)	USB
+C) 	Đĩa mềm
+D)	CD/DVD
+Đáp án 	A
+Câu 12	Để thực hiện tạm dừng một bài hát đang phát bằng Windows Media Player người dùng chọn thao tác nào?
+A) 	Nhấn phím ESC
+B)	Nhấn Pause
+C) 	Nhấn phím Ctrl + ESC
+D)	Nhấn phím Delete
+Đáp án 	B
+Câu 13	Chọn các phát biểu đúng khi nói về tệp tin? (Chọn 3 đáp án)
+A) 	Nén tệp tin là việc làm giảm dung lượng tệp tin gốc mà không làm mất dữ liệu của tệp tin gốc
+B)	Nén tệp tin giúp tăng không gian lưu trữ 
+C) 	Nén tệp tin giúp giảm băng thông đường truyền trên mạng
+D)	Nén tệp tin giúp bảo mật dữ liệu, tránh virut
+Đáp án 	ABC
+Câu 14	Lựa chọn bảng mã để gõ tiếng Việt với phông chữ là Times New Roman.
+A) 	TCVN3
+B)	VNI
+C) 	Unicode
+D)	Tất cả đều đúng
+Đáp án 	C
+Câu 15	Trong bảng điều khiển phần mềm Unikey. Bảng mã chọn là Unicode thì kiểu gõ lựa chọn để gõ tiếng Việt là gì?
+A) 	Tự định nghĩa
+B)	VNI
+C) 	VIQR
+D)	Telex
+Đáp án 	D
+Câu 16	Lựa chọn các cách tắt máy tính đúng? (Chọn 2 đáp án)
+A) 	Tắt công tắc trên thùng máy
+B)	Nhấn nút Start, chọn Shut down
+C) 	Nhấn Alt+F4, chọn Shut down
+D)	Nhấn Esc
+Đáp án 	BC
+Câu 17	Để thay đổi mật khẩu cho máy tính cài hệ điều hành Windows 7  người dùng chọn cách nào sau đây?  
+A) 	Control Panel -> User account -> Remove your password
+B)	Control Panel -> User account -> Change your password
+C) 	Control Panel -> Account -> Change your password
+D)	Control Panel -> Account -> Reset password
+Đáp án 	B
+Câu 18	Chọn các phát biểu đúng? 
+A) 	Chuột máy tính và touchpad có chức năng gần như nhau
+B)	Để chọn một mục, di chuyển con trỏ chuột đến sau đó nhấn chuột phải
+C) 	Để kích hoạt một ứng dụng, nhấn đúp chuột trái.
+D)	Để tạo hiển thị một trình đơn tắt với nhiều tùy chọn cho thư mục. Di chuyển con trỏ chuột đến thư mục sau đó nhấn chuột phải 
+Đáp án 	ACD
+Câu 19	Khi sử dụng touchpad để kéo một tệp tin sang vị trí mới trên màn hình Desktop người dùng thao tác như thế nào?
+A) 	Chọn tệp tin và di tay trên touchpad đến vị trí mới
+B)	Chọn tệp tin sau đó giữ phím Ctrl rồi di tay trên touchpad đến vị trí mới
+C) 	Chọn tệp tin sau đó giữ phím Alt rồi di tay trên touchpad đến vị trí mới
+D)	Nhấn chuột phải lên tệp tin sau đó giữ phím Ctrl rồi di tay trên touchpad đến vị trí mới
+Đáp án 	B
+Câu 20	Để gỡ bỏ một ứng dụng, từ nút Start người dùng lựa chọn vào mục nào?
+A) 	Computer
+B)	All Programs
+C) 	Control Panel
+D)	Default Programs
+Đáp án 	C
+Câu 21	Các tệp tin hệ thống có phần đuôi mở rộng là gì?
+A) 	.dll
+B)	.exe
+C) 	.sys
+D)	.txt
+Đáp án 	C
+Câu 22	Các tệp tin văn bản có phần đuôi mở rộng là gì?(Chọn 2 đáp án)
+A) 	.doc
+B)	.pdfx
+C) 	.pptx
+D)	.rtf
+Đáp án 	AD
+Câu 23	Tệp tin nén có các phần mở rộng là? (Chọn 2 đáp án)
+A) 	.rar
+B)	.rarx
+C) 	.zip
+D)	.zipx
+Đáp án 	AC
+Câu 24	Chọn các đáp án đúng khi nói về WinRAR (Chọn 2 đáp án)
+A) 	Add to archive...: Mở chương trình WinRAR để tạo tập tin nén với nhiều lựa chọn khác.
+B)	Compress and email...: Tạo nhanh tập tin nén, lấy tên của chính đối tượng được chọn và sau đó gởi tập tin nén này thông qua Email.
+C) 	Add to "tên_tập_tin.rar": Tạo nhanh tập tin nén và lấy tên của chính đối tượng được chọn.
+D)	Compress to "tên_tập_tin.rar" and email: Mở chương trình WinRAR để tạo tập tin nén và sau đó gởi tập tin nén này thông qua Email.
+Đáp án 	AC
+Câu 25	Phiên bản MS-Office 2013 hỗ trợ lưu các định dạng mở rộng nào? (Chọn 3 đáp án)
+A) 	*.pdf
+B)	*.rtf
+C) 	*.avi
+D)	*.txt
+Đáp án 	ABD
+Câu 26	Chuyển đổi định dạng từ pdf sang word dùng Solid Converter PDF người dùng chọn mục nào?
+A) 	 
+B)	Tất cả đều sai
+C) 	 
+D)	 
+Đáp án 	D
+Câu 27	Chọn các đáp án đúng.
+A) 	TCVN3: Là bảng mã theo tiêu chuẩn (cũ) của Việt Nam.
+
+B)	Font là tập hợp hoàn chỉnh các chữ cái, các dấu câu, các con số, và các ký tự đặc biệt, theo một kiểu loại, định dạng (thường hoặc đậm nét), hình dáng (thẳng hoặc nghiêng) và kích cỡ phù hợp và có thể phân biệt khác nhau
+C) 	Unicode: Là bộ mã chuẩn quốc tế được thiết kế để dùng làm bộ mã duy nhất cho tất cả các ngôn ngữ khác nhau trên thế giới
+D)	Unicode cho phép gõ tiếng Việt ở tất cả các phông chữ
+Đáp án 	ABC
+Câu 28	Chọn các phông chữ hỗ trợ gõ tiếng Việt với bảng mã Unicode (Chọn 2 đáp án)
+A) 	Tahoma
+B)	Time New Roman
+C) 	VnTime
+D)	VNI-Times
+Đáp án 	AB
+Câu 29	Các phông chữ “.Vnarial, .Vntime, .VnarialH, .VntimeH”  sử dụng bảng mã nào để gõ tiếng Việt?(Chọn 2 đáp án)
+A) 	Unicode
+B)	VNI
+C) 	TCVN3
+D)	ABC
+Đáp án 	CD
+Câu 30	Đâu là các lựa chọn cấu hình Unikey 4.0 khởi động cùng máy tính (Chọn 2 đáp án)
+A) 	Show this dialog box at startup
+B)	Auto-run UniKey at boot time
+C) 	Enable spell check
+D)	Enable macro 
+Đáp án 	AB
+Câu 31	Để chuyển đổi các bảng mã với Unikey 4.0 người dùng lựa chọn mục nào?
+A) 	Convert
+B)	Toolkit
+C) 	Chuyển mã
+D)	Nhấn Crtl+F
+Đáp án 	B
+Câu 32	Để lưu một tên mới cho một tệp tin MS-Word đang chỉnh sửa người dùng thực hiện như thế nào?
+A) 	Nhấn tổ hợp phím Ctrl +S
+B)	Vào File chọn Save
+C) 	Vào File chọn Save As
+D)	Nhấn phím S
+Đáp án 	C
+Câu 33	Chọn các phát biểu đúng (Chọn 3 đáp án)
+A) 	Chuột trái (left button) dùng để chọn, mở hay kích chạy một ứng dụng
+B)	Chuột phải (right button) dùng mở một số trình menu lệnh
+C) 	Nút cuộn có tác dụng kéo màn hình lên xuống hay phóng to thu nhỏ ứng dụng
+D)	Trong một số chương trình xử lý ảnh nút cuộn có tác dụng phóng to thu nhỏ 
+Đáp án 	ABD
+Câu 34	Để phân loại nội dung theo kiểu trong một thư mục, người dùng chọn cột nào?
+A) 	Name
+B)	Size
+C) 	Type
+D)	Title
+Đáp án 	C
+Câu 35	Sắp xếp các bước sử dụng máy tính đúng cách và an toàn:
+1.	Kiểm tra các kết nối về cáp nối dây cấp nguồn cho máy tính
+2.	Nhấn nút Power trên thùng máy tính
+3.	Bật công tắc cắm nguồn cho máy tính
+4.	Di chuột để thao tác trên màn hình
+A) 	1-2-3-4
+B)	1-3-2-4
+C) 	1-4-3-2
+D)	3-1-2-4
+Đáp án 	B
+Câu 36	Để bật máy tính người dùng sử dụng cách nào sau đây?
+A) 	Nhấn nút Power trên thùng máy tính
+B)	Nhấn nút Restart trên thùng máy tính
+C) 	Cắm dây nguồn vào ổ điện
+D)	Mở lắp thùng máy tính
+Đáp án 	A
+Câu 37	Chọn các đáp án đúng (Chọn 2 đáp án)
+A) 	Bàn phím thật và bàn phím ảo giống nhau
+B)	Bàn phím thật có nhiều nút hơn bàn phím ảo
+C) 	Bàn phím ảo có nhiều nút hơn bàn phím thật
+D)	Bàn phím ảo không có dãy phím chức năng
+Đáp án 	BD
+Câu 38	Sắp xếp các bước để tắt máy tính đúng cách:
+1.	Nhấn Shutdow
+2.	Tắt các chương trình ứng dụng đang dùng
+3.	Vào Menu Start
+4.	Tắt công tắc nguồn máy tính.
+A) 	4 – 3 – 1 – 2 
+B)	1 – 2 – 3 – 4
+C) 	2 – 3 – 1 – 4
+D)	3 – 2 – 1 – 4
+Đáp án 	C
+Câu 39	Lựa chọn các cách tắt máy tính đúng cách? (Chọn 2 đáp án)
+A) 	Nhấn Start chọn Shutdown
+B)	Nhấn Ctrl+Alt+Delete hai lần
+C) 	Nhấn tổ hợp phím Alt+F4, chọn Shutdown
+D)	Nhấn tổ hợp phím Window+Esc
+Đáp án 	AC
+Câu 40	Phím Backspace có các tác dụng gì? (Chọn 3 đáp án)
+A) 	Xóa một ký tự ở phía trái của con trỏ chuột 
+B)	Quay trở lại bước trước trong cửa sổ Windows Explorer
+C) 	Lui dấu nháy về phía trái một ký tự
+D)	Dừng chương trình cài đặt
+Đáp án 	ABC
+Câu 41	Phím có chức năng thu nhỏ toàn bộ cửa sổ xuống thanh Taskbar để hiển thị màn hình Desktop? (Chọn 2 đáp án)
+A) 	Nhấn tổ hợp phím Windows + D
+B)	Nhấn tổ hợp phím Windows + T
+C) 	Nhấn tổ hợp phím Windows + E
+D)	Nhấn tổ hợp phím Windows +M
+Đáp án 	AD
+Câu 42	Trong cửa sổ Screen Resolution, để thay đổi độ phân giải của màn hình người dụng chọn mục nào?
+A) 	Display
+B)	Orientation
+C) 	Resolution
+D)	Screen
+Đáp án 	C
+Câu 43	Để kích hoạt nút Start người dùng chọn các cách nào? (Chọn 3 đáp án)
+A) 	Nhấn chuột vào nút Start
+B)	Nhấn phím Window trên bàn phím
+C) 	Nhấn Alt+S
+D)	Nhấn Ctrl +Esc trên bàn phím
+Đáp án 	ABD
+Câu 44	Để xem các chương trình được cài đặt trên máy tính. Với tùy chọn từ nút Start
+A) 	Document
+B)	Seach
+C) 	Danh sách các mục trong Quick Start
+D)	All Program
+Đáp án 	D
+Câu 45	Chọn các đáp án đúng khi nói về chế độ Sleep trên máy tính? (Chọn 3 đáp án)
+A) 	Chế độ Sleep không có trên máy tính để bàn
+B)	Ram vẫn hoạt động khi chọn chế độ Sleep
+C) 	CPU không hoạt động khi chọn chế độ Sleep
+D)	Có thể sạc điện thoại qua cổng USB khi chọn chế độ Sleep cho máy tính
+Đáp án 	ABD
+Câu 46	Chọn đáp án đúng khi người dùng lựa chọn chế độ Sleep trên máy tính xách tay? (Chọn 2 đáp án)
+A) 	Vẫn sử dụng nguồn điện
+B)	Tắt hoàn toàn, không sử dụng nguồn điện
+C) 	Dữ liệu trên Ram vẫn còn
+D)	Dữ liệu trên Ram lưu vào ổ cứng
+Đáp án 	AC
+Câu 47	Để khóa màn hình máy tính đang sử dụng người dùng có thể chọn các cách nào? (Chọn 2 đáp án) 
+A) 	Nhấn nút Start, chọn log off
+B)	Nhấn phím Window + L
+C) 	Nhấn nút Start, chọn Lock
+D)	Nhấn nút Start, chọn Sleep
+Đáp án 	BC
+Câu 48	Chọn các phát biểu đúng (Chọn 3 đáp án)
+A) 	Chế độ Sleep tiết kiệm điện hơn chế độ Hibernate
+B)	Chế độ Hibernate tiết kiệm điện hơn chế độ Sleep
+C) 	Chế độ Sleep có thể sạc được pin cho điện thoại qua cổng USB
+D)	Chế độ Sleep khởi động lại nhanh hơn chế độ Hibernate
+Đáp án 	BCD
+Câu 49	Để chuyển sang tài khoản người dùng khác mà không cần đăng xuất khỏi tài khoản hiện hành. Người dùng lựa chọn cách nào sau đây?
+A) 	Chọn Lock
+B)	Chọn Switch user
+C) 	Chọn Log off
+D)	Chọn Restart
+Đáp án 	B
+Câu 50	Khi người dùng chọn chế độ Log off trên máy tính. Điều đó có nghĩa là gì?
+A) 	Chuyển sang tài khoản người dùng khác mà không cần đăng xuất khỏi tài khoản hiện hành
+B)	Khóa nhanh màn hình máy tình người dùng lại, quay trở lại màn hình đăng nhập, các ứng dụng không bị đóng lại.
+C) 	Khởi động lại máy tính
+D)	Đóng tất cả các mục đang mở, đăng xuất ra khỏi tài khoản người dùng hiện tại, và trở về màn hình đăng nhập.
+Đáp án 	D
+Câu 51	Khi người dùng lựa chọn chế độ Hibernate trên máy tính. Điều đó có nghĩa là gì? (Chọn 2 đáp án)
+A) 	Tắt máy tính
+B)	Lưu trạng thái làm việc của máy tính vào Ram, rồi tắt máy tính
+C) 	Lưu trạng thái làm việc của máy tính vào ổ cứng, rồi tắt máy tính
+D)	Phải bật nguồn để khởi động máy tính
+Đáp án 	CD
+Câu 52	Để thay đổi tùy chỉnh của màn hình Desktop trong Windows 7. Người dùng có thể lựa chọn các cách nào sau đây? (Chọn 2 đáp án)
+A) 	Nhấn chuột phải lên trên Desktop, chọn Properties
+B)	Nhấn chuột phải lên trên Desktop, chọn Personalize
+C) 	Nhấn chuột phải lên trên Desktop, chọn Screen resolution
+D)	Vào Start, Control Panel chọn Appearance and Pesonalization, chọn Personalize
+Đáp án 	BD
+Câu 53	Chọn các đáp án đúng (Chọn 3 đáp án)
+A) 	My Themes:  Các chủ đề đã tùy biến, đã lưu hoặc tải về
+B)	Aero Themes: Các chủ đề đã tùy biến, đã lưu hoặc tải về
+C) 	Installed Themes: Các chủ đề được tạo bởi các nhà sản xuất máy tính hoặc các nhà cung cấp ngoài Microsoft
+D)	Aero Themes: Các chủ đề bao gồm các hiệu ứng Aero glass và nhiều chủ đề bao gồm một bản trình chiếu màn hình nền.
+Đáp án 	ACD
+Câu 54	Trong Windows 7, nhóm “Basic and High Contrast Themes” là gì?
+A) 	Các chủ đề được tạo bởi các nhà sản xuất máy tính hoặc các nhà cung cấp ngoài Microsoft
+B)	Các chủ đề bao gồm các hiệu ứng Aero glass và nhiều chủ đề bao gồm một bản trình chiếu màn hình nền.
+C) 	Các chủ đề đã tùy biến, đã lưu hoặc tải về
+D)	Các chủ đề được thiết kế để cải thiện hiệu suất của máy tính hoặc làm cho các đối tượng dễ nhìn thấy hơn
+Đáp án 	D
+Câu 55	Chủ đề không bao gồm các hiệu ứng Aero glass?
+A) 	My Themes
+B)	Aero Themes
+C) 	Basic and High Contrast Themes
+D)	Installed Themes
+Đáp án 	C
+Câu 56	Chọn các đáp án đúng (Chọn 3 đáp án)
+A) 	Taskbar Buttons: Nút hiển thị cho mỗi chương trình ứng dụng đang mở và một số ứng dụng được xây dựng sẵn trong Windows. 
+B)	Show desktop button: Nhấp chuột vào nó để ngay lập tức thu nhỏ tất cả cửa sổ đang mở trên Desktop
+C) 	Notification Area: Làm cho tất cả các cửa sổ đang mở trở nên trong suốt
+D)	Start Button: Nhấn vào đây để mở trình đơn và chọn đối tượng để mở các chương trình, tìm các tập tin, hoặc tắt máy
+Đáp án 	ABD
+Câu 57	Để thay đổi màu cho đường viền cửa sổ người dùng sử dụng tùy chọn nào?
+A) 	Window Color
+B)	Change Color
+C) 	Change Window Color
+D)	Display
+Đáp án 	A
+Câu 58	Các cách có thể để kích hoạt Help trên Window 7 (Chọn 3 đáp án)
+A) 	Nhấn tổ hợp phím Alt + F1
+B)	Nhấn nút   (Help) trong bất kì hộp thoại
+C) 	Nhấn vào Start, chọn Help and Support
+D)	Nhấn phím F1
+Đáp án 	BCD
+Câu 59	Chọn đáp án đúng về thanh công cụ ở trên cùng của mỗi cửa sổ Help  
+A) 	Arrows: Cho phép bạn đến lại các bước thông qua hệ thống Help.
+B)	Browse Help: Hiển thị vị trí hiện tại trong mục lục
+C) 	Options - Thiết lập tùy chọn khác
+D)	Learn about other support options: Đi đến trang web của Microsoft để được hỗ trợ nhiều hơn nữa
+Đáp án 	ABD
+Câu 60	Cách xóa biểu tượng trên màn hình Desktop (Chọn 3 đáp án)
+A) 	Nhấn chuột vào biểu tượng muốn xóa, nhấn phím delete
+B)	Nhấn chuột phải chọn Move to Recycle Bin
+C) 	Nhấn chuột phải vào biểu tượng muốn xóa, chọn Delete
+D)	Nhấn và giữ chuột trái, di biểu tượng tới thùng rác.
+Đáp án 	ACD
+Câu 61	Chọn các đáp án đúng?
+A) 	Extra Large Icons: Hiển thị các tệp tin và thư mục bằng các biểu tượng rất lớn
+B)	Large Icons: Hiển thị các tệp tin và thư mục bằng các biểu tượng trung bình
+C) 	Detail: Liệt kê nôi dung của các thư mục đang mở và cung cấp thông tin chi tiết về các tệp tin và thư mục bên trong nó, bao gồm tên, kiểu, cỡ và ngày tháng chỉnh sửa
+D)	Content: Hiển thị một số thuộc tính và nội dung tham chiếu của tệp tin
+Đáp án 	ACD
+Câu 62	Để chọn toàn bộ tệp tin và thư mục trong ổ đĩa D, người dùng nhấn tổ hợp phím nào sau đây?
+A) 	Ctrl + A
+B)	Window+A
+C) 	Alt+Ac
+D)	Shift+A
+Đáp án 	A
+Câu 63	Để thực hiện tìm kiếm ở chế độ nâng cao trên máy tính người dùng thực hiện như thế nào?
+A) 	Từ Menu Start nhập từ khóa vào ô tìm kiếm 
+B)	Từ Menu Start nhập từ khóa vào ô tìm kiếm sau đó click chuột vào “See more result”
+C) 	Từ Control Panel nhập từ khóa vào ô tìm kiếm “Search see more result”
+D)	Từ Control Panel nhập từ khóa vào ô tìm kiếm sau đó click chuột vào “See more result”
+Đáp án 	B
+Câu 64	Trong hình sau, vị trí của Taskbar Notification Area là vị trí số mấy?
+ 
+A) 	4
+B)	5
+C) 	6
+D)	4;5 và 6
+Đáp án 	C
+Câu 65	Để đóng một cửa sổ ứng dụng đang làm việc người dùng sử dụng tổ hợp phím nào sau đây?
+A) 	Alt+F4
+B)	Alt+Esc
+C) 	Window+F4
+D)	Ctrl +F4
+Đáp án 	A
+Câu 66	Để hiển thị icon Computer trên màn hình Desktop người dùng có thể lựa chọn cách nào sau đây? (Chọn 2 đáp án)
+A) 	Vào Start, nhấn chuột phải vào Computer, chọn Show on Desktop
+B)	Vào Start, nhấn chuột phải vào Computer, chọn Send to Desktop
+C) 	Vào Desktop icons, đánh dấu chọn Computer, nhấn Apply
+D)	Vào All Programs, kéo Computer ra ngoài Desktop
+Đáp án 	AC
+Câu 67	Chọn đáp án đúng khi người dùng chọn Minimize? (Chọn 2 đáp án)
+A) 	Tạm thời đóng cửa sổ
+B)	Thu nhỏ lại cửa sổ
+C) 	Đóng cửa sổ lại
+D)	Thay cửa sổ bằng một nút trên thanh tác vụ
+Đáp án 	BD
+Câu 68	Để hiển thị cửa sổ ra toàn màn hình người dùng lựa chọn cách nào?
+A) 	Restore Down
+B)	Maximize
+C) 	Mininize
+D)	Nhấn Alt+M
+Đáp án 	B
+Câu 69	Để hiển thị thanh menu trong cửa sổ Windows Explorer người dùng nhấn phím nào?
+A) 	Nhấn Ctrl 
+B)	Nhấn Alt
+C) 	Nhấn Shift
+D)	Nhấn Window
+Đáp án 	B
+Câu 70	Để tắt một ứng dụng đang bị treo người dùng lựa chọn cách nào sau?
+A) 	Nhấn chuột vào dấu X trên góc phải của ứng dụng
+B)	Nhấn nút Thoát trên ứng dụng
+C) 	Vào Windows task manager, chọn ứng dụng bị treo nhấn End Task
+D)	Nhấn chuột phải vào ứng dụng dưới thanh Task bar chọn Close Windows
+Đáp án 	C
+Câu 71	Phát biểu nào sau đây là đúng khi người dùng lựa chọn Switch user trên máy tính?
+A) 	Chuyển sang tài khoản người dùng khác mà không cần đăng xuất khỏi tài khoản hiện hành
+B)	Chuyển sang tài khoản người dùng khác và đăng xuất khỏi tài khoản hiện hành
+C) 	Đóng tất cả các mục đang mở, đăng xuất ra khỏi tài khoản người dùng hiện tại, và trở về màn hình đăng nhập.
+D)	Đăng xuất ra khỏi tài khoản người dùng hiện tại
+Đáp án 	A
+Câu 72	Phát biểu nào sau đây là đúng về chế độ Hibernate trên máy tính?
+A) 	Các thiết bị nhập xuất như màn hình, ổ đĩa, bàn phím, chuột... dừng hoạt động (đỡ tốn điện), còn CPU và RAM vẫn hoạt động
+B)	Chế độ ngủ đông đóng băng tất cả máy tính
+C) 	Lưu toàn bộ trạng thái làm việc của máy vào ổ cứng rồi tắt máy
+D)	Chỉ có trên các thiết bị di động và dùng pin
+Đáp án 	C
+Câu 73	Để thiết lập không hiển thị icon Recycle Bin trên màn hình Desktop, người dùng lựa chọn cách nào sau đây?
+A) 	Nhấn chọn Recycle Bin trong cửa sổ Desktop Icon Settings
+B)	Nhấn bỏ chọn Recycle Bin trong cửa sổ Desktop Icon Settings
+C) 	Xóa Recycle Bin trong cửa sổ Desktop Icon Settings
+D)	Ẩn Recycle Bin trong cửa sổ Desktop Icon Settings
+Đáp án 	B
+Câu 74	Để thiết lập kích thước hiển thị cho các icon trên màn hình Desktop lớn nhất, người dùng lựa chọn mục nào trong thẻ View? 
+A) 	Largr icons
+B)	Medium icons
+C) 	Small icons
+D)	Big icons
+Đáp án 	A
+Câu 75	Trong các phần mềm sau, phần mềm nào là phần mềm ứng dụng?
+A) 	Windows XP
+B)	Microsoft Word
+C) 	Linux
+D)	Unix
+Đáp án 	B
+Câu 76	Lựa chọn biểu tượng của máy in được cài đặt trên máy tính
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	D
+Câu 77	Chọn đáp án đúng khi nói về máy in trong hình
+ 
+A) 	Máy in mặc định
+B)	Máy in được chia sẻ qua mạng
+C) 	Máy in có địa chỉ IP 172.16.105.225
+D)	Có thể in từ máy in này
+Đáp án 	BCD
+Câu 78	Một máy in có trạng thái như trong hình có ý nghĩa gì ?
+ 
+A) 	Máy in mặc định
+B)	Trạng thái offline (không kết nối với máy tính)
+C) 	Máy in chia sẻ qua mạng
+D)	Máy in bị lỗi
+Đáp án 	AB
+Câu 79	Để xóa bỏ một máy in trên máy tính người dùng có thể lựa chọn các phương án nào? (Chọn 2 đáp án)
+A) 	Chọn máy in, nhấn Delete
+B)	Chọn máy in, nhấn Remove devices
+C) 	Chọn máy in, nhấn Remove print
+D)	Nhấn chuột phải lên máy in, chọn Remove devices
+Đáp án 	BD
+Câu 80	Để thêm một máy in chia sẻ qua mạng, người dùng cần điều gì?(Chọn 2 đáp án)
+A) 	Kết nối đến được địa chỉ IP của máy in
+B)	Kết nối đến được địa chỉ IP của máy tính có máy in chia sẻ
+C) 	Máy in chia sẻ qua mạng phải được bật
+D)	Có driver của máy in chia sẻ qua mạng
+Đáp án 	AB
+Câu 81	Để thiết lập một máy in mặc định trên máy tính người dùng phải thực hiện như thế nào?
+A) 	Nhấn chuột phải vào máy in, chọn set default printer.
+B)	Chọn máy in, sau đó nhấn Add default printer.
+C) 	Nhấn chuột phải vào máy in, chọn Set as default printer.
+D)	Nhấn Ctrl+P, sau đó chọn máy in 
+Đáp án 	C
+Câu 82	Lựa chọn các cách có thể cài driver cho một máy in đang được kết nối với máy tính. (Chọn 3 đáp án)
+A) 	Vào manager, chọn update driver cho máy in 
+B)	Vào Devices and Printers, chọn Add a print
+C) 	Chạy file setup.exe trong thư mục driver của máy in
+D)	Nhấn Start, chọn Add a print
+Đáp án 	ABC
+Câu 83	Để xóa một lệnh in trong danh sách các lệnh đang in, người dùng lựa chọn cách nào sau đây? 
+A) 	Nhấn chuột phải lên lệnh in trong hàng đợi, chọn Cancel
+B)	Nhấn chuột phải lên lệnh in trong hàng đợi, chọn Reset
+C) 	Nhấn chuột phải lên lệnh in trong hàng đợi, chọn Delete
+D)	Nhấn chuột phải lên lệnh in trong hàng đợi, chọn Remove
+Đáp án 	A
+Câu 84	Để cài đặt máy in trên máy tính cần các thiết bị nào? (Chọn 3 đáp án)
+A) 	Máy in
+B)	Dây kết nối USB hoặc LPT
+C) 	Đĩa Driver của máy in
+D)	Cadtridge
+Đáp án 	ABC
+Câu 85	Các cổng có thể kết nối máy tính với máy in? (Chọn 2 đáp án)
+A) 	COM
+B)	USB
+C) 	LPT
+D)	Serial
+Đáp án 	BC
+Câu 86	Các cách có thể để cài đặt máy in vào máy tính?
+A) 	Chạy tệp tin cài đặt máy in
+B)	Vào Devices and Printers, nhấn Add a local printer
+C) 	Vào manager, update driver cho máy in vừa kết nối
+D)	Vào Control Panel, chọn Add a printer
+Đáp án 	ABC
+Câu 87	Các bước để thực hiện chia sẻ máy in qua mạng là? 
+A) 	Nhấn chuột phải vào máy in chọn Sharing
+B)	Nhấn chuột phải vào máy in chọn Properties, nhấn Sharing
+C) 	Nhấn chuột phải vào máy in chọn Printer Properties, nhấn Sharing
+D)	Nhấn chuột phải vào máy in chọn Printing Preferences
+Đáp án 	C
+Câu 88	Để in một tài liệu ra 6 bản, người dùng nhấn Ctrl+P  sau đó chọn mục nào?
+A) 	Pages nhập số 6
+B)	Print properties
+C) 	Copies nhập sô 6
+D)	Chọn 6 page per sheet
+Đáp án 	C
+Câu 89	Để chọn in một tài liệu trên MS-Word, người dùng có thể sử dụng các cách nào sau? (Chọn 3 đáp án)
+A) 	Ctrl + P
+B)	Nhấn File, chọn Print
+C) 	Nhấn Quick Print 
+D)	Alt+P
+Đáp án 	ABC
+Câu 90	Để thay đổi thứ tự in ấn hay độ ưu tiên trên máy in, người dùng chọn mục nào sau đây?
+A) 	Kéo thả văn bản trong hàng đợi
+B)	Canel Printing
+C) 	Delete 
+D)	Properties
+Đáp án 	D
+Câu 91	Điều gì là đúng khi sử dụng phần mềm diệt virus miễn phí? (Chọn 2 đáp án)
+A) 	Không cần nhập key 
+B)	Không được update dữ liệu
+C) 	Không phải trả phí
+D)	Không xác định thời gian hết hạn
+Đáp án 	CD
+Câu 92	Chọn các phần mềm diệt virus miễn phí? (Chọn 2 đáp án)
+A) 	Kaspersky
+B)	Bkav
+C) 	Microsoft Security Essentials (MSE)
+D)	CMC Antivirus
+Đáp án 	CD
+Câu 93	Chức năng của phần mềm diệt Virus là gì?  (Chọn 3 đáp án)
+A) 	Bảo vệ dữ liệu
+B)	Phát hiện virus
+C) 	Bảo vệ phần cứng máy tính
+D)	Loại bỏ phần mềm độc hại
+Đáp án 	ABD
+Câu 94	Phần mềm Microsoft Security Essentials là phần mềm gì? (Chọn 2 đáp án)
+A) 	Phần mềm offline
+B)	Bảo vệ máy tính theo thời gian thực
+C) 	Phần mềm bản quyền
+D)	Phần mềm của Microsoft phát triển
+Đáp án 	BD
+Câu 95	Khi cài phần mềm Microsoft Security Essentials. Thời gian sử dụng của phần mềm là bao lâu? 
+A) 	12 tháng
+B)	6 tháng
+C) 	36 tháng
+D)	Không xác định thời gian sử dụng
+Đáp án 	D
+Câu 96	Những đặc điểm của phần mềm diệt virus có bản quyền là gì? (Chọn 2 đáp án)
+A) 	Người sử dụng phải trả phí
+B)	Có xác định thời gian hết hạn
+C) 	Không cần phải cập nhật dữ liệu 
+D)	Sử dụng key bản quyền cho nhiều máy
+Đáp án 	AB
+Câu 97	Để quét ổ đĩa C trên máy tính với Microsoft Security Essentials. Trong tùy chọn quét người dụng chọn mục nào?
+A) 	Nhanh
+B)	Đầy đủ
+C) 	Tùy chỉnh
+D)	Quét toàn bộ máy tính
+Đáp án 	C
+Câu 98	Trong cửa sổ Change keyboards or other input methods để thêm kiểu gõ cho bàn phím chọn thẻ nào sau đây?
+A) 	General
+B)	Language Bar
+C) 	Advand key setting
+D)	Input keyboards
+Đáp án 	A
+Câu 99	Ngôn ngữ mặc định của bàn phím sau khi cài đặt lại Hệ điều hành Windows 7 cho máy tính là gì? (Chọn 2 đáp án)
+A) 	English
+B)	Vietnamese
+C) 	England
+D)	US
+Đáp án 	AD
+Câu 100	Để chuyển đổi chế độ gõ bàn phím sang tiếng Việt và ngược lại người dùng có thể lựa chọn các cách nào sau? (Chọn 2 đáp án)
+A) 	Ctrl+Shift
+B)	Alt+Z
+C) 	Alt+Shift
+D)	Window+Z
+Đáp án 	AB
+Câu 101	Để xóa dữ liệu trong thùng rác, người dùng có thể lựa chọn các cách nào sau đây? (Chọn 3 đáp án)
+A) 	Trên thanh lệnh, nhấn chuột vào Empty the Recycle Bin
+B)	Chọn icon thùng rác trên màn hình desktop nhấn Shift + Delete
+C) 	Nhấn chuột phải vào khoảng trống của cửa sổ thùng rác, chọn Empty Recycle Bin
+D)	Nhấn chuột phải vào biểu tượng thùng rác trên màn hình, chọn Empty Recycle Bin
+Đáp án 	ACD
+Câu 102	Để xóa tạm thời một thư mục trên máy tính người dùng có thể sử dụng các cách nào sau đây? (Chọn 3 đáp án)
+A) 	Nhấn Delete
+B)	Nhấn Shift+Delete
+C) 	Nhấn và giữ chuột trái, di thư mục tới thùng rác.
+D)	Click chuột phải lên thư mục chọn Delete
+Đáp án 	ACD
+Câu 103	Khi thực hiện xóa một tệp tin xuất hiện thông báo như trong hình. Điều này có nghĩa là gì?  
+ 
+A) 	Tệp tin đang mở
+B)	Không thể xóa 
+C) 	Tệp tin bị lỗi
+D)	Thùng rác đầy
+Đáp án 	A
+Câu 104	Để khôi phục tệp tin có tên là cntt.docx vừa xóa người dùng phải thực hiện như thế nào?
+A) 	Mở thùng rác, tìm và chọn tệp tin cntt.doc. Nhấn chuột phải chọn Restore
+B)	Mở thùng rác, tìm và chọn tệp tin cntt.docx. Nhấn chuột phải chọn Restore
+C) 	Mở thùng rác, nhấn Ctrl+Z
+D)	Mở thùng rác, tìm và chọn tệp tin cntt.docx. Nhấn Ctrl+Z
+Đáp án 	B
+Câu 105	Hành động người dùng chọn một tệp tin, sau đó nhấn một lần chuột vào tệp tin có ý nghĩa gì? 
+A) 	Mở tệp tin 
+B)	Đặt lại tên cho tệp tin
+C) 	Xem thông tin của tệp tin 
+D)	Ẩn tệp tin
+Đáp án 	B
+Câu 106	Các cách để thay đổi tên cho một thư mục trên máy tính cài đặt Hệ điều hành Windows 7? (Chọn 2 đáp án)
+A) 	Chọn thư mục, sau đó nhấn một lần trong thư mục
+B)	Chọn thư mục, nhấn phím F2
+C) 	Nhấn chuột phải vào thư mục chọn Rename
+D)	Nhấn 2 lần liên tiếp vào thư mục
+Đáp án 	BC
+Câu 107	Các ký tự không thể sử dụng để đặt tên cho tệp tin hay thư mục? (Chọn 2 đáp án) 
+A) 	?
+B)	\
+C) 	*
+D)	.
+Đáp án 	ABC
+Câu 108	Lựa chọn ký tự có thể dùng để đặt tên cho thư mục (Chọn 2 đáp án)
+A) 	#
+B)	$
+C) 	*
+D)	|
+Đáp án 	AB
+Câu 109	Chọn nhóm các ký tự có thể sử dụng để đặt tên cho tệp tin?
+A) 	@  # $ \ |
+B)	+ - _ x 
+C) 	\ / : * “ <  > |
+D)	# $ . ? [ ]
+Đáp án 	B
+Câu 110	Để chọn tất cả các tệp tin và thư mục trong thư mục CNTT người dùng có thể lựa chọn các thao tác nào sau đây? (Chọn 3 đáp án)
+A) 	Nhấn tổ hợp phím Ctrl+A
+B)	Nhấn chuột vào tập tin hay thư mục đầu tiền trong danh sách, nhấn phím Ctrl sau đó đưa con trỏ chuột đến tệp tin hay thư mục cuối cùng
+C) 	Nhấn chuột vào tập tin hay thư mục đầu tiền trong danh sách, nhấn phím Shift sau đó đưa con trỏ chuột đến tệp tin hay thư mục cuối cùng
+D)	Nhấn chuột vào Organize, chọn Select All
+Đáp án 	ACD
+Câu 111	Để đổi tên thư mục CNTT thành HTTT, người dùng có thể  thực hiện như thế nào? (Chọn 2 đáp án)
+A) 	Di chuyển vào thư mục CNTT, nhấn F2 gõ HTTT
+B)	Nhấn chuột chọn thư mục CNTT, nhấn F2, gõ HTTT
+C) 	Nhấn chuột phải vào thư mục CNTT chọn Rename, gõ HTTT
+D)	Nhấn đúp chuột trái vào thư mục CNTT, gõ HTTT
+Đáp án 	BC
+Câu 112	Phát biểu đúng về phần đuôi mở rộng của tệp tin.
+A) 	Có thể chỉ ra kiểu của tệp tin đó
+B)	Cung cấp dung lượng của tệp tin đó
+C) 	Là phần mã hóa tệp tin đó
+D)	Phần đuôi mở rộng của tệp tin luôn luôn được hiển thị
+Đáp án 	A
+Câu 113	Chọn tệp tin nén có tên là CNTT. (Chọn 2 đáp án)
+A) 	CNTT.rip
+B)	CNTT.rars
+C) 	CNTT.rar
+D)	CNTT.zip
+Đáp án 	CD
+Câu 114	Chọn phát biểu đúng về tệp tin ẩn.
+A) 	Tệp tin ẩn là tệp tin chỉ đọc
+B)	Tệp tin ẩn chỉ hiển thị khi tất cả các tệp tin ẩn hiển thị
+C) 	Tệp tin ẩn là tệp tin riêng tư
+D)	Tệp tin ẩn được lưu trữ trên đĩa CD
+Đáp án 	B
+Câu 115	Phát biểu nào là đúng? (Chọn 2 đáp án)
+A) 	Khi di chuyển tệp tin sử dụng lệnh Cut và Paste
+B)	Khi di chuyển tệp tin sử dụng lệnh Copy và Paste
+C) 	Khi sao chép tệp tin sử dụng lệnh Cut và Paste
+D)	Khi sao chép tệp tin sử dụng lệnh Copy và Paste
+Đáp án 	AD
+Câu 116	Trên màn hình Desktop để thay đổi độ phân giải của màn hình người dùng lựa chọn cách nào sau đây? 
+A) 	Nhấn chuột phải chọn Properties
+B)	Nhấn chuột phải chọn Personalize
+C) 	Nhấn chuột phải chọn Gadgets
+D)	Nhấn chuột phải chọn Screen resolution
+Đáp án 	D
+Câu 117	Đường dẫn (path) đúng cho tệp tin cntt.docx trong thư mục CNTT trong ổ D là?
+A) 	D\CNTT\cntt.doc
+B)	D:CNTT\cntt.docx
+C) 	D:\CNTT\cntt.docx
+D)	D:\CNTT\cntt.doc
+Đáp án 	C
+Câu 118	Tên của tệp tin tối đa có bao nhiêu ký tự?
+A) 	8 và không có ký tự đặc biệt
+B)	65 và không có ký tự đặc biệt
+C) 	127 và không có ký tự đặc biệt
+D)	255 và không có ký tự đặc biệt
+Đáp án 	D
+Câu 119	Để xóa tạm thời một tệp tin, người dùng lựa chọn cách nào dưới đây?
+A) 	Chọn tệp tin cần xóa, nhấn Shift+Delete
+B)	Chọn tệp tin cần xóa, nhấn Ctrl+Delete
+C) 	Chọn tệp tin, kích trái phải chọn Delete
+D)	Chọn tệp tin nhấn phím Delete
+Đáp án 	D
+Câu 120	Cách xóa vĩnh viễn một tệp tin trên máy tính. Người dùng thực lựa chọn cách nào sau đây?
+A) 	Chọn tệp tin cần xóa, nhấn Shift+Delete
+B)	Chọn tệp tin nhấn phím Delete
+C) 	Chọn tệp tin cần xóa, nhấn Ctrl+Delete
+D)	Chọn tệp tin cần xóa, nhấn Alt+Delete
+Đáp án 	A
+Câu 121	Để khôi phục một tệp tin vừa xóa tạm thời. Người dùng phải thực hiện như thế nào?
+A) 	Di chuyển vào thùng rác (Recycle Bin), tìm tệp tin vừa xóa. Nhấn chuột phải lên tệp tin chọn Undo
+B)	Di chuyển vào thùng rác (Recycle Bin), tìm tệp tin vừa xóa. Nhấn chuột phải lên tệp tin chọn Restore.
+C) 	Di chuyển vào thùng rác (Recycle Bin), tìm tệp tin vừa xóa. Nhấn chuột phải lên tệp tin chọn Cut, sau đó di chuyển đến vị trí lưu trữ. Nhấn Ctrl+V
+D)	Nhấn tổ hợp phím Ctrl + Z
+Đáp án 	B
+Câu 122	Để xóa một thư mục tạm thời. Người dùng có thể sử dụng các cách nào sau đây? (Chọn 3 đáp án)
+A) 	Chọn thư mục, sau đó nhấn phím Delete
+B)	Nhấn chuột phải lên thư mục chọn Delete
+C) 	Nhấn và giữ chuột trái, di biểu tượng tới thùng rác.
+D)	Nhấn chuột trái lên thư mục chọn Delete
+Đáp án 	ABC
+Câu 123	Các cách có thể để mở một cửa số Windows Explorer là? (Chọn 3 đáp án)
+A) 	Nhấp chuột vào Start và sau đó nhấn chuột vào Computer.
+B)	Nhấp chuột vào Start, All Programs, Accessories, sau đó nhấn chuột vào Windows Explorer.
+C) 	Nhấp chuột vào Start, gõ: elp vào hộp Search, và nhấnp chuột vào Windows Explorer.
+D)	Nhấn tổ hợp phím Windows + E.
+Đáp án 	ABD
+Câu 124	Xem thông tin đầy đủ về một tệp tin, người dùng lựa chọn cách nào dưới đây?
+A) 	Di chuột lên vị trí của tệp tin
+B)	Nhấn chuột phải lên tệp tin chọn Properties
+C) 	Nhấn chuột trái lên tệp tin chọn Properties
+D)	Nhấn chọn tệp tin, nhấn phím F12
+Đáp án 	B
+Câu 125	Để ẩn một tệp tin trong thư mục, người dùng lựa chọn cách nào dưới đây?
+A) 	Nhấn chuột phải chọn Properties, đánh dấu Hiden. Ok
+B)	Nhấn chuột phải chọn Properties, đánh dấu Hidden. Ok
+C) 	Nhấn chuột phải chọn Properties, đánh dấu Read-only. Ok
+D)	Nhấn chuột phải chọn Properties, chọn Advanced và đánh dấu Hidden. Ok
+Đáp án 	B
+Câu 126	Khi xóa một biểu tượng shortcut của một thư mục. Điều đó có nghĩa là gì?
+A) 	Xóa luôn thư mục đó
+B)	Chỉ xóa tạm thời thư mục đó
+C) 	Chỉ xóa icon shortcut, thư mục không bị xóa
+D)	Xóa vĩnh viễn thư mục đó
+Đáp án 	C
+Câu 127	Để tạo một thư mục mới, người dùng có thể sử dụng các cách nào dưới đây? (Chọn 2 đáp án)
+A) 	Nhấn chuột phải chọn New-> Folder
+B)	Trên thanh lệnh, Nhấp chuột vào  
+C) 	Nhấn lên một thư mục bất kỳ, nhấn Ctrl+N
+D)	Trong cửa sổ Windows, vào   chọn Create -> Folder
+Đáp án 	AB
+Câu 128	Lựa chọn các cách có thể đổi tên cho một thư mục trên máy tính cài Hệ điều hành Windows 7. (Chọn 3 đáp án)
+A) 	Nhấn chuột vào biểu tượng thư mục để chọn nó và nhấn phím F12.
+B)	Nhấn chuột vào biểu tượng thư mục, sau đó nhấn chuột vào tên thư mục để kích hoạt chế độ chỉnh sửa.
+C) 	Trên thanh lệnh, nhấp chuột vào    và sau đó nhấn chuột vào Rename.
+D)	Nhấn chuột phải lên thư mục chọn Rename.
+Đáp án 	BCD
+Câu 129	Để chia sẻ một tệp tin cntt.docx trong mạng Lan. Người dùng có thể lựa chọn các cách nào sau đây? (Chọn 2 đáp án)
+A) 	Nhấn chuột phải lên tệp tin cntt.docx, chọn Properties. Nhấn tab Sharing, nhấn chọn Share this Folder ->ok
+B)	Di chuyển tệp tin và thư mục đã được chia sẻ
+C) 	Không thể chia sẻ tệp tin
+D)	Di chuyển tệp tin vào thư mục mới
+Đáp án 	BC
+Câu 130	Để tạo một shortcut cho thư mục CNTT trên màn hình Desktop người dùng lựa chọn cách nào sau đây?
+A) 	Nhấn chuột phải lên thư mục, chọn new shortcut
+B)	Nhấn chuột phải lên thư mục CNTT, chọn Send to Desktop
+C) 	Nhấn chuột phải lên thư mục CNTT, chọn Creat to Desktop
+D)	Nhấn chuột phải lên thư mục CNTT, chọn Move to Desktop
+Đáp án 	B
+Câu 131	Khi thấy một thư mục như sau, điều đó có ý nghĩa gì?
+ 
+A) 	Đổi tên thư mục
+B)	Đổi tên thư mục và mở thư mục
+C) 	Thư mục sẽ bị xóa
+D)	Sao chép tệp tin
+Đáp án 	A
+Câu 132	Chọn các phát biểu đúng. (Chọn 3 đáp án)
+A) 	Để khôi phục tập tin hay thư mục trong thùng rác. Nhấn chuột chọn tệp tin hay thư mục sau đó nhấn chuột phải chọn Restore.
+B)	Để khôi phục tập tin hay thư mục trong thùng rác. Nhấn chuột chọn tệp tin hay thư mục sau đó chọn Restore this item.
+C) 	Muốn khôi phục tất cả các thư mục, nhấn chuột vào Restore all items.
+D)	Muốn khôi phục tất cả các thư mục, nhấn chuột vào Restore select all items.
+Đáp án 	ABC
+Câu 133	Chế độ xem trong hình dưới là gì?
+ 
+A) 	List
+B)	Content
+C) 	Detail
+D)	Tiles
+Đáp án 	D
+Câu 134	Hãy lựa chọn chế độ xem hiển thị các tập tin hay thư mục bằng các biểu tượng cỡ trung bình, có tên tệp tin ở bên phải biểu tượng, định dạng và kích cỡ tệp tin. 
+A) 	List
+B)	Content
+C) 	Tiles
+D)	Detail
+Đáp án 	C
+Câu 135	Tùy chọn Screen Saver trên Hệ điều hành Windows 7 có chức năng gì?
+A) 	Chọn chế độ bảo vệ màn hình
+B)	Chế độ xem màn hình
+C) 	Hiệu ứng ảnh chạy trên màn hình
+D)	Khóa màn hình bằng hiệu ứng ảnh
+Đáp án 	A
+Câu 136	Hãy lựa chọn các cách bật chế độ gõ chữ in Hoa trên máy tính? (Chọn 2 đáp án)
+A) 	Num Lock
+B)	Caps Lock 
+C) 	Giữ phím Shift và gõ chữ cái
+D)	Giữ phím Ctrl và gõ chữ cái
+Đáp án 	BC
+Câu 137	Phông chữ Tahoma sử dụng cho bảng mã nào?
+A) 	VNI
+B)	ABC
+C) 	Unicode
+D)	TCVN3
+Đáp án 	C
+Câu 138	Phông chữ VNTime sử dụng bảng mã nào để gõ tiếng Việt? (Chọn 2 đáp án)
+A) 	ABC
+B)	VNI
+C) 	Unicode
+D)	TCVN3
+Đáp án 	AD
+Câu 139	Khi người dùng sao chép tệp tin cntt.ppt vào thư mục CNTT. Trong thư mục CNTT đã có tệp tin cntt.ppt. Hệ thống sẽ đưa ra các lựa chọn gì cho người dùng?
+A) 	Copy and Replace
+B)	Don’t copy
+C) 	Copy, but keep both files
+D)	Cả ba đáp án trên
+Đáp án 	D
+Câu 140	Xuất hiện có thông báo “Don’t copy” khi sao chép một têp tin. Điều đó có nghĩa là gì?
+A) 	Đã có một tệp tin giống tệp tin sao chép
+B)	Thực hiện ghi đè dữ liệu lên tệp tin giống tệp tin sao chép
+C) 	Không cho sao chép tệp tin
+D)	Thực hiện xóa tệp tin đã có và sao chép tệp tin
+Đáp án 	A
+Câu 141	Khi xuất hiện lựa chọn “Copy, but keep both files”. Điều đó có nghĩa là gì?
+A) 	Thực hiện sao chép tệp tin vào thư mục
+B)	Giữ cả hai tệp tin và Window tạo ra tệp tin mới có đánh số ở cuối tệp tin.
+C) 	Không cho sao chép tệp tin vào thư mục
+D)	Giữ nguyên tệp tin trong thư mục, và đổi tên tệp tin sao chép bằng cách đánh số ở cuối tệp tin
+Đáp án 	D
+Câu 142	Khi lựa chọn Copy and Replace. Điều đó có nghĩa là gì?
+A) 	Dữ liệu trong tệp tin mới sẽ chèn vào tệp tin đang có
+B)	Xóa cả 2 tệp tin
+C) 	Giữ lại tệp tin đã có và đổi tên tệp tin sao chép
+D)	Đổi tên tệp tin đã có và sao chep tệp tin mới vào trong thư mục
+Đáp án 	A
+Câu 143	Để thực hiện tìm kiếm tất cả tệp tin có đuôi .pdf trong ổ đĩa C người dùng có thể lựa chọn các cách nào dưới đây? (Chọn 2 đáp án)
+A) 	Nhấn Start, nhập từ khóa “*.pdf” vào ô tìm kiếm
+B)	Vào ổ đĩa  C, nhập từ khóa “*.pdf” vào ô tìm kiếm
+C) 	Vào ổ đĩa C, nhập từ khóa “pdf” vào ô tìm kiếm
+D)	Nhấn Start, nhập từ khóa “pdf” vào ô tìm kiếm
+Đáp án 	AB
+Câu 144	Để thực hiện tìm kiếm toàn bộ file có đuôi là txt trên máy tính. Người dùng thực hiện như thế nào?
+A) 	Nhấn Start, nhập từ khóa “*.txt” vào ô tìm kiếm sau đó Click chuột vào “See more result” 
+B)	Vào Computer, nhập từ khóa “*.txt” vào ô tìm kiếm
+C) 	Nhấn Start, nhập từ khóa “txt” vào ô tìm kiếm sau đó Click chuột vào “See more result” 
+D)	Vào Computer,  nhập từ khóa “txt” vào ô tìm kiếm
+Đáp án 	B
+Câu 145	Để tìm kiếm các tệp tin, thư mục có chữ CNTT. Người dùng có thể lựa chọn các cách nào sau đây? (Chọn 3 đáp án)
+A) 	Nhập từ khóa “cntt” vào ô tìm kiếm
+B)	Nhập từ khóa “CNTT” vào ô tìm kiếm
+C) 	Nhập từ khóa “*CNTT*” vào ô tìm kiếm
+D)	Nhập từ khóa “*.CNTT” vào ô tìm kiếm
+Đáp án 	ABC
+Câu 146	Để tìm kiếm tất cả các tệp tin chỉnh sửa ngày 27/07/2016. Người dùng phải thực hiện như thế nào?
+A) 	Nhập từ khóa “27/07/2016” vào ô tìm kiếm
+B)	Đưa con trỏ chuột vào ô tìm kiếm, nhấn chọn datemodefile là ngày 27/07/2016
+C) 	Nhấn Start, nhập từ khóa “*27/07/2016” vào ô tìm kiếm 
+D)	Đưa con trỏ chuột vào ô tìm kiếm, nhấn chọn Date modefile là ngày 27/07/2016
+Đáp án 	D
+Câu 147	Để xóa một tệp tin ẩn trong ổ đĩa C, người dùng cần phải làm gì?
+A) 	Chọn tệp tin ẩn, nhấn phím Delete
+B)	Chọn tệp tin ẩn, nhấn phím Shift+Delete
+C) 	Không xóa được
+D)	Nhấn Delete
+Đáp án 	C
+Câu 148	Để luôn hiển thị phần mở rộng của tệp tin trong danh sách. Trong mục Advanced settings người dùng cần chọn gì?
+A) 	Show hidden files, folders, and drivers
+B)	Hide protected operating system files (Recommended)
+C) 	Hide empty driver in the Computer folder
+D)	Hide extensions for known file types
+Đáp án 	D
+Câu 149	Đâu là một thư mục short cut?
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	C
+Câu 150	Đâu là biểu tượng icon Computer trên màn hình Desktop?
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	C
+
+TRƯỞNG ĐƠN VỊ	CÁN BỘ RA ĐỀ 1	CÁN BỘ RA ĐỀ 2
+
+
+
+		
+
+
+
+

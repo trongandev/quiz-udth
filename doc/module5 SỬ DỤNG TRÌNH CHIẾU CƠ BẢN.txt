@@ -1,0 +1,938 @@
+Câu 1	Thao tác nào sau đây dùng để thêm lệnh thường dùng vào  Quick Access Toolbar?
+A) 	Nhấn chuột phải vào lệnh đó trên thanh Ribbon/ chọn Add to Quick Access Toolbar
+B)	Nhấn chuột phải vào thanh  Quick Access Toolbar / chọn Add to Quick Access Toolbar
+C) 	Chọn Insert/ chọn Add to Quick Access Toolbar
+D)	Cả 3 cách trên đều sai
+Đáp án 	A
+Câu 2	Chức năng Ribbon là gì?
+A) 	Chức năng của Ribbon là sự kết hợp của thanh thực đơn và các thanh công cụ, được trình bày trong các ngăn (tab) chứa nút và danh sách lệnh.
+B)	Chức năng của Ribbon là sự kết hợp của thanh thực đơn và các nút lệnh.
+C) 	Dùng để chứa các lệnh tắt của các lệnh thông dụng nhất.
+D)	Thể hiện tên của chương trình đang chạy là PowerPoint và tên của bài trình diễn hiện hành
+Đáp án 	A
+Câu 3	Để chuyển qua giữa các chế độ View ta làm thế nào?
+A) 	Nhấn tổ hợp phím Shift + Tab
+B)	Chọn tab View, hoặc chọn view buttons ở bên phải phía dưới của màn hình.
+C) 	Nhấn tổ hợp phím Alt+ Tab
+D)	Cả 3 cách trên đều đúng
+Đáp án 	B
+Câu 4	Để sử dụng chế độ trình chiếu toàn màn hình, các Slide sẽ lần lượt xuất hiện theo thứ tự của chúng thì phải làm thế nào?
+A) 	Tab View/ chọn Slide Sorter View
+B)	Tab View/ chọn Normal View
+C) 	Tab View/ chọn Slide Show
+D)	Tab View/ chọn Notes Page
+Đáp án 	C
+Câu 5	Người dùng làm gì để sử dụng chế độ thêm ghi chú vào Slide?
+A) 	Tab View/ chọn Slide Sorter View
+B)	Tab View/ chọn Normal View
+C) 	Tab View/ chọn Slide Show
+D)	Tab View/ chọn Notes Page
+Đáp án 	D
+Câu 6	Để bắt đầu trình chiếu từ Slide hiện hành, người dùng nhấn phím …
+A) 	Alt+F5
+B)	Shift+F5
+C) 	Ctrl+F5
+D)	F5
+Đáp án 	B
+Câu 7	Để gọi hộp thoại Zoom, người dùng có thể thực hiện những cách nào? (chọn 2 đáp án)
+A) 	Chọn tab View/ Chọn Zoom
+B)	Nhấn tổ hợp phím Alt+W+Q
+C) 	Nhấn tổ hợp phím Crt+W+Q
+D)	Crt+Z
+Đáp án 	AB
+Câu 8	Để hiển thị thanh thước ngang và dọc ta thực hiện các thao tác nào?
+A) 	Thẻ View/ trong nhóm Show chọn Ruler
+B)	Chọn tab ReView/ chọn Ruler
+C) 	Chọn tab ReView/ trong nhóm Show  chọn Ruler
+D)	Cả 3 cách trên đều sai
+Đáp án 	A
+Câu 9	Người dùng có thể tắt bớt thanh thước dọc bằng cách …
+A) 	Không thể bỏ thanh thước dọc.
+B)	Vào File/ chọn Options/  chọn  Advance và tới mục Display bỏ chọn Show Vertical Ruler
+C) 	Vào nút File / chọn Options/  tới mục Display bỏ chọn Show Vertical Ruler
+D)	Nếu bỏ thanh thước dọc thì sẽ bỏ luôn cả thanh thước ngang.
+Đáp án 	B
+Câu 10	Trong MS-PowerPoint, để bật/tắt chức năng hiện đường lưới trên slide, người dùng cần làm gì?
+A) 	Nhấn tổ hợp phím <Shift + F9>.
+B)	Thẻ View/ chọn nhóm Show  chọn Gridline
+C) 	Thẻ Home/ chọn nhóm Drawing/ chọn Arrange/ chọn Align/ chọn View Gridlines
+D)	Cả 3 cách trên đều đúng
+Đáp án 	D
+Câu 11	Để kiểm tra bài trình diễn trên màn hình ở chế độ tông màu xám, người dùng …
+A) 	Chọn tab View trên thanh Ribbon/ chọn Greyscale 
+B)	Chọn tab ReView trên thanh Ribbon/ Pure Black and White
+C) 	Chọn tab View trên thanh Ribbon/ Pure Black and White
+D)	Chọn tab ReView trên thanh Ribbon/ chọn Greyscale
+Đáp án 	A
+Câu 12	Để kiểm tra bài trình diễn trên màn hình ở chế độ tông màu đen và trắng, người dùng …
+A) 	Chọn tab View trên thanh Ribbon/ chọn Greyscale 
+B)	Chọn tab ReView trên thanh Ribbon/ chọn Pure Black and White
+C) 	Chọn tab View trên thanh Ribbon/ chọn Black and White
+D)	Chọn tab ReView trên thanh Ribbon/ chọn Greyscale
+Đáp án 	C
+Câu 13	Khi mở nhiều cửa sổ cùng một lúc bằng cách nhân bản hoặc do mở nhiều tập tin PowerPoint, người dùng có thể chọn chức năng sắp xếp để các cửa sổ sẽ được dàn ra trên màn hình và không bị chồng lên nhau, bằng cách …
+A) 	Chọn thẻ View trên thanh Ribbon/ chọn Arrange All
+B)	Chọn thẻ View trên thanh Ribbon/ chọn Cascade
+C) 	Chọn thẻ View trên thanh Ribbon/ chọn Move Split
+D)	Chọn thẻ View trên thanh Ribbon/ chọn View Slide by Slide
+Đáp án 	A
+Câu 14	Khi mở nhiều cửa sổ cùng một lúc bằng cách nhân bản hoặc do mở nhiều tập tin PowerPoint, người dùng có thể chọn chức năng sắp xếp để các cửa sổ theo cách xếp chồng lên nhau, mỗi cửa sổ chỉ thấy thanh tiêu đề, bằng cách …
+A) 	Chọn thẻ View trên thanh Ribbon/ chọn Arrange All
+B)	Chọn thẻ View trên thanh Ribbon/ chọn Cascade
+C) 	Chọn thẻ View trên thanh Ribbon/ chọn Move Split
+D)	Chọn thẻ View trên thanh Ribbon/ chọn View Slide by Slide
+Đáp án 	B
+Câu 15	Để chuyển đổi qua lại giữa các cửa sổ làm việc của Power Point, người dùng …
+A) 	Chọn thẻ View trên thanh Ribbon/ chọn Switch Windows / chọn tên tập tin PowerPoint cần xem.
+B)	Chọn thẻ  View trên thanh Ribbon/ chọn Switch To Windows / chọn tên tập tin PowerPoint cần xem.
+C) 	Chọn thẻ ReView trên thanh Ribbon/ chọn Switch Windows / chọn tên tập tin PowerPoint cần xem.
+D)	Chọn thẻ  ReView trên thanh Ribbon/ chọn Switch To Windows / chọn tên tập tin PowerPoint cần xem.
+Đáp án 	A
+Câu 16	Để sử dụng chức năng trợ giúp trên Power Point, người dùng …
+A) 	Nhấn tổ hợp phím Alt+F5
+B)	Nhấn tổ hợp phím Alt+F1
+C) 	Nhấn phím F1
+D)	Nhấn tổ hợp phím Shift +F1
+Đáp án 	C
+Câu 17	Khi lưu bài trình diễn, tên của tập tin diễn có thể dài tối là bao nhiêu?
+A) 	125 kí tự
+B)	225 kí tự
+C) 	255 kí tự
+D)	525 kí tự
+Đáp án 	C
+Câu 18	Để thiết lập thư mục lưu mặc định trong Power Point, người dùng …
+A) 	Chọn thẻ  File/ Options/ Save/ nhập tên đường dẫn mặc định tại hộp Default file location
+B)	Chọn thẻ File/ Options// Advanced/ nhập tên đường dẫn mặc định tại hộp Default file location
+C) 	Chọn Tool/ Option/ Save/ nhập tên đường dẫn mặc định tại hộp Save AutoRecover information
+D)	Chọn File/ Save/ nhập tên đường dẫn mặc định tại hộp Default file location
+Đáp án 	A
+Câu 19	Để kết thúc việc trình chiếu trên Power Point sử dụng phím nào?
+A) 	F10
+B)	ESC
+C) 	END
+D)	ENTER
+Đáp án 	B
+Câu 20	Để đặt mật khẩu tệp tin trình diễn trên Power Point, người dùng …
+A) 	Chọn thẻ File/ Save As/ Tools/ General Options
+B)	Chọn thẻ Add-Ins/ Protect Document 
+C) 	Chọn thẻ File/Save As/ Protect Document
+D)	Chọn thẻ Add-Ins/Tools/ Protect Document
+Đáp án 	A
+Câu 21	Để che dấu/ hiển thị thanh Ribbon, người dùng …
+A) 	Nhấn chuột phải lên Tab bất kỳ hoặc lên vùng trống trên thanh menu và chọn Minimize the Ribbon.
+B)	Chọn thẻ View/ đánh dấu mục Show/Hide Ribbon
+C) 	Chọn thẻ File/ chọn Power Point Option/ đánh dấu mục Show/Hide Ribbon
+D)	Chọn thẻ File/ chọn Power Point Option/  chọn  Minimize the Ribbon.
+Đáp án 	A
+Câu 22	Để che dấu/ hiển thị thanh Ribbon, người dùng cần làm gì?
+A) 	Giữ Alt và nhấn phím F1
+B)	Giữ Ctrl và nhấn phím F1
+C) 	Giữ Shift và nhấn phím F1
+D)	Giữ Ctrl+Shift và nhấn phím F1
+Đáp án 	B
+Câu 23	Khi đang làm việc với MS-PowerPoint, muốn chèn thêm một Slide mới, người dùng cần làm gì?
+A) 	Chọn thẻ Insert/ chọn New Slide 
+B)	Chọn thẻ File/ chọn New Slide
+C) 	Chọn thẻ Home/ trong nhóm Slides chọn New Slide
+D)	Chọn thẻ Design/ trong nhóm Slides chọn New Slide
+Đáp án 	C
+Câu 24	Khi đang làm việc với MS-PowerPoint, muốn thiết lập lại bố cục (trình bày về văn bản, hình ảnh, biểu đồ…) của Slide, người dùng cần làm gì?
+A) 	Chọn thẻ Home trên thanh Ribbon/chọn nhóm Slides/  nhấn chọn Layout
+B)	Chọn thẻ Design trên thanh Ribbon/ chọn nhóm Slides/ nhấn chọn Layout
+C) 	Chọn  thẻ Insert trên thanh Ribbon/ chọn nhóm Slides/ nhấn chọn Layout
+D)	Chọn thẻ Format trên thanh Ribbon/ chọn nhóm Slides/ nhấn chọn Layout
+Đáp án 	A
+Câu 25	Trong MS-PowerPoint, muốn thiết lập hiệu ứng chuyển tiếp giữa các Slide, người dùng cần làm gì?
+A) 	Chọn thẻ Transitions  trong nhóm Transition To This Slide nhấn chuột vào kí hiệu mũi tên hướng xuống để tìm đến hiệu ứng mong muốn.
+B)	Chọn thẻ Home trong nhóm Transition To This Slide nhấn chuột vào kí hiệu mũi tên hướng xuống để tìm đến hiệu ứng mong muốn.
+C) 	Chọn thẻ Animations trong nhóm Transition To This Slide nhấn chuột vào kí hiệu mũi tên hướng xuống để tìm đến hiệu ứng mong muốn.
+D)	Cả 3 cách trên đều sai
+Đáp án 	A
+Câu 26	Muốn tạo một Slide Master trong PowerPoint, người dùng cần làm gì?
+A) 	Chọn thẻ Design trên thanh  Ribbon/ chọn Slide Master
+B)	Chọn thẻ File/ chọn New/ chọn Slide Master
+C) 	Chọn thẻ Design trên thanh Ribbon/ chọn nhóm Slide/ chọn Slide Master
+D)	Chọn thẻ View trên thanh Ribbon/ chọn nhóm Master Views nhấn chọn Slide Master
+Đáp án 	D
+Câu 27	Khi làm việc với Ms PowerPoint, muốn xóa bỏ hiệu ứng trình diễn cho một đối tượng, người dùng cần làm gì?
+A) 	Chọn đối tượng đó đã được thiết lập hiệu ứng (theo số thứ tự 0,1,2,…) trong hộp Custom Animation, rồi nhấn chuột phải  chọn Delete.
+B)	Chọn đối tượng đó đã được thiết lập hiệu ứng (theo số thứ tự 0,1,2,…) trong hộp Custom Animation, rồi nhấn chuột phải  chọn Remove.
+C) 	Chọn thẻ Format Chọn đối tượng đó đã được thiết lập hiệu ứng nhấn chuột phải   chọn Remove.
+D)	Dùng chuột chọn hiệu ứng đó  nhấn chuột phải  Chọn Cut.
+Đáp án 	B
+Câu 28	Khi làm việc với MS-PowerPoint, muốn thiết lập hiệu ứng cho văn bản, hình ảnh,… người dùng cần làm gì? 
+A) 	Chọn văn bản, hình  ảnh đó  vào thẻ Animation trên thanh Ribbon chọn   
+B)	Chọn văn bản, hình ảnh đó  vào tab Animation trên thanh Ribbon chọn nhóm Slide Animation Chọn   
+C) 	Chọn văn bản, hình ảnh đó  R_nhấn  chọn Add Slide Animation  Chọn nút 
+D)	Chọn văn bản, hình ảnh đó  R_nhấn  chọn menu lệnh Add Effect  Chọn nút 
+Đáp án 	A
+Câu 29	Khi đang làm việc với MS-PowerPoint, muốn xóa bỏ một Slide, người dùng cần làm gì?
+A) 	Chọn Slide cần xóa bỏ trong khung Sildes bên trái cửa số PowerPoint  nhấn phím Delete trên bàn phím.
+B)	Chọn Slide cần xóa bỏ trong khung Slides bên trái cửa số PowerPoint  R_nhấn  chọn Delete Slide
+C) 	Chọn Slide cần xóa bỏ trong khung Slides bên trái cửa số PowerPoint  chọn thẻ Home nhấn chọn Cut trong nhóm Clipboard
+D)	Cả ba cách đều đúng
+Đáp án 	D
+Câu 30	Để chèn ClipArt vào Slide trong MS-Power Point, người dùng cần làm gì?
+A) 	Chọn thẻ Inserttrong nhóm Images  chọn ClipArt   cửa số ClipArt hiện ra, nhập từ khóa trong hộp Search for với những chủ đề gợi ý phân loại nhấn Go  Chọn một ClipArt thích hợp để chèn vào slide.
+B)	Chọn thẻ Hometrong nhóm Object nhấn chọn ClipArt  Chọn một ClipArt thích hợp để chèn vào slide.
+C) 	Chọn thẻ Inserttrong nhóm Object nhấn chọn ClipArt  Chọn một ClipArt thích hợp để chèn vào slide.
+D)	Chọn thẻ Inserttrong nhóm Illustrations nhấn chọn Pictrure Chọn một ClipArt thích hợp để chèn vào slide.
+Đáp án 	A
+Câu 31	Để chèn Picture vào Slide, người dùng cần làm gì?
+A) 	Chọn thẻ Inserttrong nhóm Images  Nhấn chọn biểu tượng Picture trong placeholder cửa số Picture hiện ra, nhập từ khóa trong hộp Search for với những chủ đề gợi ý phân loại nhấn Go  Chọn một Picture thích hợp để chèn vào slide.
+B)	Chọn thẻ Hometrong nhóm Object nhấn chọn Picture  Chọn một Picture  thích hợp để chèn vào slide.
+C) 	Chọn thẻ Inserttrong nhóm Object nhấn chọn Picture  Chọn một Picture thích hợp để chèn vào slide.
+D)	Chọn thẻ Inserttrong nhóm Images  nhấn chọn Pictrure Chỉ đường dẫn đến nơi chứa ảnh cần chèn và chọn ảnh thích hợp để chèn vào slide.
+Đáp án 	D
+Câu 32	Đề chèn âm thanh vào slide, người dùng cần làm gì?
+A) 	Tại phần nội dung(placeholder), nhấn vào biểu tượng Insert Sound  chọn đường dẫn nơi chứa tệp âm thanh  chọn 1 tệp âm thanh  nhấn OK
+B)	Chọn thẻ Insert Chọn object  chọn Insert Sound tại nhóm Media  chọn đường dẫn nơi chứa tệp âm thanh  chọn 1 tệp âm thanh  nhấn OK
+C) 	Chọn thẻ Insert chọn Audio tại nhóm Media  chọn đường dẫn nơi chứa tệp âm thanh  chọn 1 tệp âm thanh  nhấn OK
+D)	Tại phần nội dung(placeholder), nhấn vào biểu tượng Insert Clip Art  chọn đường dẫn nơi chứa tệp âm thanh  chọn 1 tệp âm thanh  nhấn OK
+Đáp án 	C
+Câu 33	Để chèn Video vào slide, người dùng cần làm gì?
+A) 	Tại phần nội dung(placeholder), nhấn vào biểu tượng Insert  Movie  chọn đường dẫn nơi chứa file video  chọn file video cần chèn  nhấn OK
+B)	Tại phần nội dung(placeholder), nhấn vào biểu tượng Insert  Video Clip chọn đường dẫn nơi chứa file video  chọn file video cần chèn  nhấn OK
+C) 	Chọn thẻ Insert chọn video tại nhóm Media  chọn đường dẫn nơi chứa file video  chọn file video cần chèn  nhấn OK
+D)	Chọn thẻ Insert chọn Video clip tại nhóm Media Clips  chọn đường dẫn nơi chứa file video  chọn file video cần chèn  nhấn OK
+Đáp án 	C
+Câu 34	Để chèn bảng vào slide, người dùng cần làm gì?
+A) 	Chọn thẻ Insertchọn Table  di chuột chọn số ô cho bảng.
+B)	Tại phần nội dung(placeholder), nhấn vào biểu tượng Insert Table  di chuột chọn số ô cho bảng nhấn Insert
+C) 	Chọn thẻ Designchọn Table  di chuột chọn số ô cho bảng nhấn OK
+D)	Từ thanh Ribbon chọn thẻ Insertchọn Object  chọn Insert Table di chuột chọn số ô cho bảng nhấn OK
+Đáp án 	A
+Câu 35	Để chèn biểu đồ vào slide, người dùng cần làm gì?
+A) 	Chọn thẻ Insertchọn Chart  chọn kiểu biểu đồ ưng ýchọn OK.
+B)	Tại phần nội dung(placeholder), nhấn vào biểu tượng Insert SmartArt Chart  chọn kiểu biểu đồ ưng ýchọn OK
+C) 	Từ thanh Ribbon chọn thẻ Insertchọn Object  chọn Chart  chọn kiểu biểu đồ ưng ýchọn OK
+D)	Từ thanh Ribbon chọn thẻ Insertchọn Object  chọn Insert Chart  chọn kiểu biểu đồ ưng ýchọn OK
+Đáp án 	A
+Câu 36	Để chèn sơ đồ hình cây (SmartArt) vào slide, người dùng cần làm gì?
+A) 	Tại Placeholder, chọn biểu tượng Insert SmartArt Graphic  chọn một kiểu sơ đồ thích hợp  nhấn OK để chèn vào slide
+B)	Chọn tab Insert  nhấn vào biểu tượng SmartArt  chọn một kiểu sơ đồ thích hợp  nhấn OK để chèn vào slide
+C) 	Copy một sơ đồ đã được vẽ ở word rồi paste tại nơi cần chèn sơ đồ (không nằm trong vùng văn bản).
+D)	Cả ba cách trên đều đúng
+Đáp án 	D
+Câu 37	Để làm hình nền trong suốt cho ảnh, người dùng cần làm gì?
+A) 	Chọn ảnh  chọn thẻ Format  trong nhóm Adjust chọn Remove background
+B)	Chọn ảnh  chọn thẻ Design  trong nhóm Adjust chọn Nocolor  chọn Remove background
+C) 	Chọn ảnh  R_nhấn chọn Format picture  trong nhóm Color chọn Nocolor  chọn Set Transparent color
+D)	Cả ba cách trên đều sai
+Đáp án 	A
+Câu 38	Để tạo nút nhấn giúp bài thuyết trình trở về Slide đầu tiên, ta chọn nút nào?
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	B
+Câu 39	Để chèn một slide từ bài thuyết trình khác, người dùng cần làm gì?
+A) 	Chọn thẻ Home  Nhấn mũi tên trên New Slide  chọn Duplicate Selected Slides
+B)	Chọn thẻ Insert Nhấn chọn Slide  nhấn chọn Browse để tìm bài thuyết tình có slide người dùng muốn chèn.
+C) 	Chọn thẻ Home  Nhấn mũi tên trên New Slide  chọn Reuse Slides  nhấn chọn Browse để tìm bài thuyết tình có slide người dùng muốn chèn.
+D)	Chọn thẻ Insert  Nhấn mũi tên trên New Slide  chọn Reuse Slides  nhấn chọn Browse để tìm bài thuyết tình có slide người dùng muốn chèn.
+Đáp án 	C
+Câu 40	Để chọn chủ đề cho bài thuyết trình, người dùng cần làm gì?
+A) 	Chọn tab Design  nhấn nút More mũi tên bên phải của nhóm Themes  nhấn chuột vào chủ đề ưng ý.
+B)	Chọn tab Format  nhấn nút More mũi tên bên phải của nhóm Themes  nhấn chuột vào chủ đề ưng ý.
+C) 	Chọn tab Design  nhấn chọn chủ đề Themes 
+D)	Cả ba cách đều đúng
+Đáp án 	A
+Câu 41	Lựa chọn nào sau đây sẽ cho áp dụng mẫu chủ đề với những Slide được chọn:
+A) 	Apply to all Slides
+B)	Apply to selected Slides
+C) 	Set as default Theme
+D)	Apply to this Slides
+Đáp án 	B
+Câu 42	Để tạo bài trình diễn trống, người dùng cần làm gì?
+A) 	Chọn thẻ Home Chọn New Chọn Blank Template Nhấn Creat
+B)	Chọn thẻ File  Chọn New Chọn Blank Presentation Nhấn Creat
+C) 	Chọn thẻ File  Chọn New Chọn Installed Templates  Nhấn Creat
+D)	Cả ba cách đều sai
+Đáp án 	B
+Câu 43	Để tạo bài trình diễn trống, ta nhấn tổ hợp phím:
+A) 	Ctrl +N
+B)	Ctrl+N+B
+C) 	Alt+N
+D)	Alt+N+B
+Đáp án 	A
+Câu 44	Để tạo bài trình diễn từ mẫu có sẵn, người dùng cần làm gì?
+A) 	Chọn thẻ File Chọn New Chọn Blank Template Nhấn Creat
+B)	Chọn thẻ File  Chọn New Chọn Sample Templates  Nhấn Creat
+C) 	Ctrl+N
+D)	Chọn thẻ File  Chọn New Chọn Blank Presentation Nhấn Creat
+Đáp án 	B
+Câu 45	Để dùng các mẫu thiết kế của người dùng tạo hoặc các mẫu sưu tầm đang lưu trên đĩa, ta làm như sau:
+A) 	Chọn thẻ File chọn New chọn My Templates chọn mẫu mong muốn Nhấn OK
+B)	Chọn thẻ File  chọn New chọn My Agendus chọn mẫu mong muốn Nhấn OK
+C) 	Chọn thẻ File  chọn Illustration chọn Templates chọn mẫu mong muốn Nhấn OK
+D)	Cả ba cách đều sai
+Đáp án 	A
+Câu 46	Để tạo bài thuyết trình từ một tập tin có sẵn, ta làm như sau:
+A) 	Chọn thẻ File  chọn New chọn My Templates … Nhấn OK
+B)	Chọn thẻ File  chọn New Chọn Microsoft Office Online … Nhấn Creat
+C) 	Chọn thẻ File  chọn New chọn New from Existing … Nhấn Creat
+D)	Chọn thẻ File  chọn New Chọn Installed Templates … Nhấn Creat
+Đáp án 	C
+Câu 47	Để lưu bài trình diễn lần đầu tiên, người dùng cần làm gì?
+A) 	Nhấn thẻ File Save
+B)	Nhấn tổ hợp phím Ctrl+S
+C) 	Nhấn vào biểu tượng   trên thanh Quick Access Toolbar
+
+D)	Cả ba cách đều đúng
+Đáp án 	D
+Câu 48	Để lưu bài trình diễn đang mở với một tên khác, người dùng cần làm gì?
+A) 	Nhấn thẻ File Save
+B)	Nhấn tổ hợp phím Ctrl+S
+C) 	Nhấn thẻ File Save As
+D)	Nhấn vào biểu tượng   trên thanh Quick Access Toolbar
+
+Đáp án 	C
+Câu 49	Để đặt mật khẩu cho phép mở tập tin MS-PowerPoint, người dùng cần làm gì?
+A) 	Vào File Info Protect Presentation Nhập mật mã vào và nhấn nút OK Xác nhận lại mật mã một lần nữa và nhấn nút OK để hoàn thành.
+B)	Vào File PowerPoint Options Save Nhập mật mã vào vào ô Password to Open và nhấn nút OK Xác nhận lại mật mã một lần nữa và nhấn nút OK để hoàn thành.
+C) 	Vào File  PowerPoint Option Save Nhập mật mã vào vào ô Password to Open, nhập lại một làn nữa để xác nhận sau đó nhấn nút OK
+D)	Vào File  Check for Issues Nhập mật mã vào và nhấn nút OK Xác nhận lại mật mã một lần nữa và nhấn nút OK để hoàn thành.
+Đáp án 	A
+Câu 50	Để chuyển MS-PowerPoint sang định dạng PDF và XPS, người dùng có thể lựa chọn các cách nào sau đây?
+A) 	Vào File  Save (nếu lưu lần đầu) tại hộp Save as type chọn PDF (*.pdf)
+B)	Vào File  Save As  chọn PDF or XPS tại hộp Save as type chọn PDF (*.pdf)
+C) 	Vào File  Chọn Create PDF/XPS Document
+D)	Vào File  tại hộp Save as type chọn PDF (*.pdf)
+Đáp án 	AB
+Câu 51	Để bắt đầu trình chiếu từ slide đầu tiên, người dùng lựa chọn các cách nào sau đây?
+A) 	Vào tab Slide Show từ thanh Ribbon chọn From Begginning
+B)	Nhấn phím F5
+C) 	Nhấn tổ hợp phím Alt+F5
+D)	Nhấn tổ hợp phím Ctrl+F5
+Đáp án 	AB
+Câu 52	Để bắt đầu trình chiếu từ slide hiện hành, người dùng lựa chọn các cách nào sau đây?
+A) 	Vào tab Slide Show từ thanh Ribbon chọn From Beginning
+B)	Vào tab Slide Show từ thanh Ribbon chọn From Current Slide
+C) 	Nhấn F5
+D)	Cả ba cách đều đúng
+Đáp án 	B
+Câu 53	Trong khi trình chiếu, để chuyển nhanh đến một slide xác định, người dùng lựa chọn các cách nào sau đây?
+A) 	Nhấn chuột phải lên màn hình trình chiếu Go to slide  chọn slide cần di chuyển đến
+B)	Nhấn tổ hợp phím Ctrl+G nhập số slide cần chuyển đến  nhấn nút Go
+C) 	Nhấn chọn nút Slide trên màn hình  Chọn Slide cần di chuyển đến  Nhấn nút Go to Slide
+D)	Nhấn chọn nút Slide trên màn hình  Nhập số Slide cần chuyển đến  Nhấn nút Go to Slide
+Đáp án 	A
+Câu 54	Trong khi trình chiếu, để hiển thị màn hình màu đen, người dùng lựa chọn các cách nào sau đây?
+A) 	Nhấn phím W
+B)	Nhấn tổ hợp phím Ctrl +B
+C) 	Nhấn phím B
+D)	Nhấn tổ hợp phím  Ctrl+W
+Đáp án 	C
+Câu 55	Trong khi trình chiếu, để hiển thị màn hình màu trắng, người dùng lựa chọn các cách nào sau đây?
+A) 	Nhấn phím W
+B)	Nhấn tổ hợp phím Ctrl +B
+C) 	Nhấn phím B
+D)	Nhấn tổ hợp phím  Ctrl+W
+Đáp án 	A
+Câu 56	Trong khi trình chiếu, muốn chuyển đến Slide liền trước, người dùng lựa chọn các cách nào sau đây?
+A) 	Nhấn ENTER
+B)	Nhấn chuột trái
+C) 	Nhấn Home
+D)	Nhấn PageUp
+Đáp án 	D
+Câu 57	Trong khi trình chiếu, muốn chuyển đến Slide kế tiếp, ta thực hiện :
+A) 	Nhấn Pagedown
+B)	Nhấn chuột trái
+C) 	Nhấn Home
+D)	Nhấn PageUp
+Đáp án 	A
+Câu 58	Trong khi trình chiếu, muốn chuyển về Slide đầu tiên, ta thực hiện :
+A) 	Nhấn chuột phải chọn Home
+B)	Nhấn PageUp
+C) 	Nhấn Home
+D)	Nhấn Ctrl+ Home
+Đáp án 	C
+Câu 59	Trong khi trình chiếu, muốn chuyển về Slide cuối cùng, người dùng cần làm gì?
+A) 	Nhấn chuột phải chọn End
+B)	Nhấn Pagedown
+C) 	Nhấn End
+D)	Nhấn Ctrl+ End
+Đáp án 	C
+Câu 60	Trong chế độ soạn thảo, khi nhấn tổ hợp phím Alt +H tức là người dùng đang chọn tab:
+A) 	Format
+B)	Home
+C) 	Add-Ins
+D)	File
+Đáp án 	B
+Câu 61	Có thể thêm chức năng Spelling vào thanh Quick Access Toolbar được không?
+A) 	Có
+B)	Không
+C) 	Chỉ có thể thêm các chức năng mặc định vào Quick Access Toolbar 
+D)	Không có cách nào để thêm một nút chức năng vào Quick Access Toolbar
+Đáp án 	A
+Câu 62	Trong chế độ soạn thảo với MS-PowerPoint, khi nhấn tổ hợp phím Alt +W tức là người dùng đang chọn tab:
+A) 	Review
+B)	View
+C) 	Add-Ins
+D)	Design
+Đáp án 	B
+Câu 63	Trong chế độ soạn thảo với MS-PowerPoint, khi nhấn tổ hợp phím Alt +G tức là người dùng đang chọn tab:
+A) 	Insert
+B)	View
+C) 	Add-Ins
+D)	Design
+Đáp án 	D
+Câu 64	Trong chế độ soạn thảo với MS-PowerPoint, khi nhấn tổ hợp phím Alt +S tức là người dùng đang chọn tab:
+A) 	Save
+B)	Slide Show
+C) 	Insert
+D)	Save As
+Đáp án 	B
+Câu 65	Trong chế độ soạn thảo với MS-PowerPoint, khi nhấn tổ hợp phím Alt +F tức là người dùng đang chọn tab:
+A) 	Format
+B)	Home
+C) 	Animations
+D)	File
+Đáp án 	D
+Câu 66	Để thay đổi các tùy chọn thiết lập/ hủy bỏ chế độ kiểm tra lỗi chính tả trong MS-PowerPoint, người dùng có thể lựa chọn cách nào sau đây?
+A) 	Tools Options  Spelling and grammar
+B)	File  Options Proofing
+C) 	File  Options Advanced
+D)	File  Options General
+Đáp án 	B
+Câu 67	Để thiết lập tính năng AutoCorrect Options, người dùng có thể lựa chọn cách nào sau đây?
+A) 	File  Options Proofing
+B)	File  Options Advanced
+C) 	File  Options Popular
+D)	Từ thanh Ribbon Format  AutoCorrect Options
+Đáp án 	A
+Câu 68	Để thay đổi tên người tạo tệp, người dùng có thể lựa chọn cách nào sau đây?
+A) 	File  Options  General
+B)	File  Options Add-Ins
+C) 	Từ thanh Ribbon Format  Administrator
+D)	File  Options Proofing
+Đáp án 	A
+Câu 69	Một tệp tin có chứa mẫu được tạo trước và có thể được sử dụng cho một bài thuyết trình được gọi là gì?
+A) 	Auto Style
+B)	Wizard
+C) 	Pre-formating
+D)	Template
+Đáp án 	D
+Câu 70	Cách nào sau đây được sử dụng để khởi động MS-PowerPoint 
+A) 	Start/ Microsoft Office/ Microsoft PowerPoint 
+B)	Start/All Programs/ Microsoft Office/ Microsoft PowerPoint 
+C) 	Start/ All Programs/ Microsoft PowerPoint 
+D)	Start/ Programs / Microsoft PowerPoint 
+Đáp án 	B
+Câu 71	Tùy chọn nào dưới đây có thể được chọn để thiết lập bài trình chiếu lặp đi lặp lại liên tục
+A) 	Loop continuously until Esc
+B)	Repeat Continuously
+C) 	Loop more
+D)	None
+Đáp án 	A
+Câu 72	Để kích hoạt chế độ Use Presenter View, người dùng cần phải có
+A) 	Trình chiếu phải được thiết lập với slide cuối cùng có nền đen
+B)	Quyền quản trị hệ thống
+C) 	Màn hình thứ hai hoặc máy chiếu kết nối với máy tính của người dùng
+D)	Trình chiếu phải được thiết lập với slide đầu tiên có nền đen
+Đáp án 	C
+Câu 73	Phần mở rộng tệp tin mặc định của MS-PowerPoint là gì?
+A) 	.ppt
+B)	.pps
+C) 	.potx
+D)	.pptx
+Đáp án 	D
+Câu 74	Trong Ms-PowerPoint, tùy chọn nào dưới đây cho phép thiết lập thời gian cho mỗi đối tượng trong PowerPoint Presentation?
+A) 	Slide show, Slide transition
+B)	View, slide sorter
+C) 	Slide show, custom animation
+D)	Slide show, custom transition
+Đáp án 	C
+Câu 75	Trong MS-PowerPoint, master slide có chức năng gì
+A) 	Chỉ dùng để thiết lập đầu trang, chân trang slide
+B)	Thiết lập các nội dung mà người dùng muốn chúng hiển thị trên tất cả các slide như logo, font chữ
+C) 	Chỉ dùng để đánh số slide
+D)	Thêm tóm tắt bài trình bày
+Đáp án 	B
+Câu 76	Trong MS-PowerPoint, thẻ nào cho phép thiết lập hiệu ứng chuyển tiếp giữa các slide?
+A) 	Transitions
+B)	Slide Show
+C) 	Design
+D)	Animations
+Đáp án 	A
+Câu 77	Trong MS-Microsot PowerPoint, tổ hợp phím Ctrl + D được dùng để
+A) 	Thêm mới slide sau slide đang chọn
+B)	Nhân bản slide đang chọn
+C) 	Xóa slide đang chọn
+D)	Ẩn slide đang chọn
+Đáp án 	B
+Câu 78	Trong MS-PowerPoint có thể tạo bản trình diễn mới từ:
+A) 	Sử dụng một bài trình diễn trống (Blank presentation)
+B)	Sử dụng một bài trình diễn mẫu có sẵn (Sample templates)
+C) 	Sử dụng một bài trình diễn dựa trên trình diễn đã tồn tại
+D)	Tất cả các đáp án trên
+Đáp án 	D
+Câu 79	Một trang trình diễn trong MS-PowerPoint được gọi là gì?
+A) 	Một Document
+B)	Một Slide
+C) 	Một File
+D)	Một Point
+Đáp án 	B
+Câu 80	MS-PowerPoint có các chế độ trình diễn nào?
+A) 	Normal
+B)	Slide Sorter
+C) 	Notes Page
+D)	Reading Show
+Đáp án 	ABC
+Câu 81	MS-PowerPoint không có chế độ trình diễn nào?
+A) 	Normal
+B)	Slide Sorter
+C) 	Reading View
+D)	Reading Show
+Đáp án 	D
+Câu 82	Đâu không phải là phần mềm trình chiếu?
+A) 	LibreOffice Impress 
+B)	OpenOffice Impress
+C) 	Microsoft PowerPonit
+D)	Microsoft Access
+Đáp án 	D
+Câu 83	Những điều nên làm để có một bản thuyết trình tốt
+A) 	Sử dụng đề mục hoa thị hoặc số để thể hiện các bước của một nội dung, trình tự
+B)	Đưa biểu đồ vào slide để hiển thị mô hình hoặc xu hướng của dữ liệu
+C) 	Chèn hình ảnh ở nhiều dạng khác nhau
+D)	Thêm nhiều hiệu ứng đặc biệt trên slide
+Đáp án 	ABC
+Câu 84	Chọn câu trả lời đúng cho việc xây dựng trình tự của trang thuyết trình
+A) 	Slide tiêu đề -> Slide mục lục chương trình  -> Các slide nội dung -> slide tổng kết 
+B)	Slide mục lục chương trình  -> Slide tiêu đề ->  Các slide nội dung -> slide tổng kết
+C) 	Slide tiêu đề -> Các slide nội dung -> Slide mục lục chương trình  -> slide tổng kết
+D)	Slide tiêu đề -> Các slide nội dung -> slide tổng kết ->Slide mục lục chương trình  
+Đáp án 	A
+Câu 85	Nhập văn bản trong một bản thuyết trình thì có thể nhập vào đâu?
+A) 	Nhập văn bản trong thẻ Outline
+B)	Nhập văn bản vào khung Slide
+C) 	Nhập văn bản vào Animations
+D)	Không có đáp án nào ở trên là đúng
+Đáp án 	AB
+Câu 86	Khi tạo một bản thuyết trình, lựa chọn nào dưới đây để tạo một bản thuyết trình trống chỉ có tiêu đề của slide; người dùng tự thêm nội dung và áp dụng các hiệu ứng theo ý mình
+A) 	My Templates
+B)	From an Existing Presentation
+C) 	Installed Templates
+D)	Blank Presentation
+Đáp án 	D
+Câu 87	Khi tạo một bản thuyết trình, lựa chọn nào dưới đây để chọn một bản thuyết trình đã được thiết kế sẵn với những hiệu ứng về màu sắc, font chữ , hình ảnh….; người dùng có thể nhập văn bản và thay đổi thiết kế
+A) 	Installed Templates
+B)	From an Existing Presentation
+C) 	My Templates
+D)	Blank Presentation
+Đáp án 	A
+Câu 88	Khi tạo một bản thuyết trình, lựa chọn nào dưới đây để chọn sử dụng mẫu trình chiếu mà người dùng hoặc một ai đó trong tổ chức của người dùng tạo ra
+A) 	My Templates
+B)	From an Existing Presentation
+C) 	Installed Templates
+D)	Blank Presentation
+Đáp án 	A
+Câu 89	Tùy chọn nào hiển thị thông tin trên bản trình chiếu mà chứa ba khung: Outline, Slide và Notes
+A) 	Normal
+B)	Slide Sorter
+C) 	Reading View
+D)	Slide Show
+Đáp án 	A
+Câu 90	Hãy cho biết cách hiển thị nào sau đây hiển thị theo dạng liệt kê tất cả các slide của bài cùng một lúc trong PowerPoint?
+ 
+A) 	Normal
+B)	Slide Sorter
+C) 	Notes Page
+D)	Slide Show
+Đáp án 	B
+Câu 91	Hãy cho biết cách hiển thị nào sau đây hiển thị cả phần ghi chú của slide trong MS-PowerPoint?
+ 
+A) 	Normal
+B)	Slide Sorter
+C) 	Notes Page
+D)	Slide Show
+Đáp án 	C
+Câu 92	Hãy cho biết cách hiển thị nào sau đây là cách hiển thị dạng trình chiếu trong MS-PowerPoint?
+ 
+A) 	Normal
+B)	Slide Sorter
+C) 	Notes Page
+D)	Reading View
+Đáp án 	D
+Câu 93	Hãy cho biết lựa chọn nào sau đây xây dựng định dạng nội dung cho tất cả các slide trong MS-PowerPoint?
+ 
+A) 	Reading View
+B)	Slide Master
+C) 	Handout Master
+D)	Notes Master
+Đáp án 	B
+Câu 94	Hãy cho biết lựa chọn nào sau đây xây dựng định dạng nội dung ghi chú cho tất cả các slide trong MS-PowerPoint?
+ 
+A) 	Reading View
+B)	Slide Master
+C) 	Handout Master
+D)	Notes Master
+Đáp án 	D
+Câu 95	Hãy cho biết muốn thêm nút điều khiển quay trở về slide đầu tiên trong MS-PowerPoint, ta chọn cách nào sau đây:
+A) 	Insert/Picture
+B)	Insert/Clip Art
+C) 	Insert/Shapes
+D)	Insert/Chart
+Đáp án 	C
+Câu 96	Hãy cho biết trong MS-PowerPoint hỗ trợ các dạng âm thanh nào?
+A) 	*.AVI, *.WMV, *. MP4
+B)	*. MP4, *.MP3, *.WAV
+C) 	*. MP3, *.M4P, *.M4A
+D)	*.AVI,  *.MP4, *.WAV
+Đáp án 	B
+Câu 97	Hãy cho biết trong PowerPoint hỗ trợ các dạng video nào?
+A) 	*.AVI, *.WMV, *.ASF
+B)	*.AVI, *.MP3, *.WAV
+C) 	*.AVI, *.M4P, *.M4A
+D)	*.AVI,  *.MP4, *.WAV
+Đáp án 	A
+Câu 98	Ảnh H1 nằm trên ảnh H2 trên cùng một slide, để hiện ảnh H2 cần ẩn đi ảnh H1. Hỏi để ẩn ảnh H1 ta cần chọn hiệu ứng nào trong các hiệu ứng sau đây?
+ 
+
+A) 	Entrance
+B)	Emphasis
+C) 	Exit
+D)	Motion Paths
+Đáp án 	C
+Câu 99	Muốn thêm một ảnh từ một thư mục có sẵn trong máy tính ta chọn cách nào sau đây:
+A) 	Insert/Picture
+B)	Insert/Clip Art
+C) 	Insert/Shapes
+D)	Insert/Chart
+Đáp án 	A
+Câu 100	Muốn thêm một sơ đồ vào slide ta chọn cách nào sau đây:
+A) 	Insert/Picture
+B)	Insert/Clip Art
+C) 	Insert/Shapes
+D)	Insert/SmartArt
+Đáp án 	D
+Câu 101	Hãy cho biết muốn thêm một bảng vào slide ta chọn cách nào sau đây:
+A) 	Insert/Picture
+B)	Insert/Table
+C) 	Insert/Shapes
+D)	Insert/SmartArt
+Đáp án 	B
+Câu 102	Hãy cho biết muốn thêm một đường cong vào slide ta chọn cách nào sau đây:
+A) 	Insert/Picture
+B)	Insert/Table
+C) 	Insert/Shapes
+D)	Insert/SmartArt
+Đáp án 	C
+Câu 103	Hãy cho biết muốn thêm chữ nghệ thuật vào slide ta chọn cách nào sau đây:
+A) 	Insert/Picture
+B)	Insert/Clip Art
+C) 	Insert/Shapes
+D)	Insert/Word Art
+Đáp án 	D
+Câu 104	Hãy cho biết để đổi màu dòng văn bản hiện ra ta chọn hiệu ứng nào trong các hiệu ứng sau đây?
+ 
+
+A) 	Entrance
+B)	Emphasis
+C) 	Exit
+D)	Motion Paths
+Đáp án 	B
+Câu 105	Hãy cho biết để hiển thị dòng văn bản chạy từ bên trái sang bên phải của slide, ta chọn hiệu ứng nào trong các hiệu ứng sau đây?
+ 
+
+A) 	Entrance
+B)	Emphasis
+C) 	Exit
+D)	Motion Paths
+Đáp án 	A
+Câu 106	Hãy cho biết để dòng văn bản chạy ra theo một đường do người dùng xây dựng, ta chọn hiệu ứng nào trong các hiệu ứng sau đây?
+ 
+
+A) 	Entrance
+B)	Emphasis
+C) 	Exit
+D)	Motion Paths
+Đáp án 	D
+Câu 107	Hãy cho biết để hiển thị dòng văn bản chạy từ bên trái sang bên phải của slide, ta chọn hiệu ứng nào trong các hiệu ứng sau đây?
+ 
+ 
+A) 	Entrance
+B)	Emphasis
+C) 	Exit
+D)	Motion Paths
+Đáp án 	A
+Câu 108	Hãy cho biết để tạo hiệu ứng con ong bay đến bông hoa như hình dưới đây ta chọn hiệu ứng nào?
+ 
+A) 	Entrance
+B)	Emphasis
+C) 	Exit
+D)	Motion Paths
+Đáp án 	D
+Câu 109	Hãy cho biết để tạo hiệu ứng chữ bay từ dưới lên trong MS-PowerPoint thì chọn hiệu ứng nào sau đây:
+ 
+
+A) 	Fade
+B)	Shape
+C) 	Wheel
+D)	Fly In
+Đáp án 	D
+Câu 110	Để sử dụng trợ giúp trong MS-PowerPoint, có thể sử dụng lệnh gì dưới đây?
+A) 	Nhấn phím F1
+B)	Kích chuột vào biểu tượng   ở góc bên phải màn hình
+C) 	Nhấn phím F2
+D)	Nhấn phím F3
+Đáp án 	AB
+Câu 111	Để định dạng văn bản về font chữ, màu chữ, kích cỡ chữ, chọn nhóm nào dưới đây trong thẻ Home
+A) 	Font
+B)	Paragraph
+C) 	Drawing
+D)	Slides
+Đáp án 	A
+Câu 112	Để định dạng căn lề văn bản (Left, Centered, Right…) chọn nhóm nào dưới đây trong thẻ Home
+A) 	Font
+B)	Paragraph
+C) 	Bullet
+D)	Slides
+Đáp án 	B
+Câu 113	Để đối tượng Shape có sẵn thay đổi màu nền, chọn phương án nào đúng dưới đây:
+ 
+A) 	Shape Fill
+B)	Shape Outline
+C) 	Shape Effects
+D)	Shape Stroke
+Đáp án 	A
+Câu 114	Để đối tượng Shape có sẵn thay đổi màu viền, chọn phương án nào đúng dưới đây:
+ 
+A) 	Shape Fill
+B)	Shape Outline
+C) 	Shape Effects
+D)	Shape Stroke
+Đáp án 	B
+Câu 115	Để đối tượng Shape thay đổi hiệu ứng, chọn phương án nào đúng dưới đây:
+ 
+A) 	Shape Fill
+B)	Shape Outline
+C) 	Shape Effects
+D)	Shape Stroke
+Đáp án 	C
+Câu 116	Các kiểu danh sách được sử dụng để định dạng văn bản (Chọn 2)
+A) 	Bullets
+B)	Numbering
+C) 	Increase Indent
+D)	Decrease Indent
+Đáp án 	AB
+Câu 117	Kiểu danh sách không có thứ tự là kiểu nào dưới đây
+A) 	Bullets
+B)	Numbering
+C) 	Increase Indent
+D)	Decrease Indent
+Đáp án 	A
+Câu 118	Thụt lề trái của văn bản về phía bên trong sử dụng chức năng nào dưới đây
+A) 	Bullets
+B)	Numbering
+C) 	Increase Indent
+D)	Decrease Indent
+Đáp án 	C
+Câu 119	Thụt lề trái của văn bản về phía bên ngoài sử dụng chức năng nào dưới đây
+A) 	Bullets
+B)	Numbering
+C) 	Increase Indent
+D)	Decrease Indent
+Đáp án 	D
+Câu 120	Trong Ms-Power Point để thêm tên của biểu đồ người dùng chọn mục nào?
+ 
+A) 	Chart Title
+B)	Axis Titles
+C) 	Legend
+D)	Data Lables
+Đáp án 	A
+Câu 121	Để thay đổi kiểu biểu đồ hiển thị, tùy chọn chức năng gì dưới đây là đúng?
+A) 	Thẻ Design nhóm công cụ ngữ cảnh Chart Tools -> chọn nhóm Type -> chọn Change Chart Type 
+B)	Thẻ Home -> chọn nhóm Type -> chọn Change Chart Type
+C) 	Thẻ Layout -> chọn nhóm Type -> chọn Change Chart Type
+D)	Thẻ Format -> chọn nhóm Type -> chọn Change Chart Type
+Đáp án 	A
+Câu 122	Trong Powerpoint, người dùng có một  textbox trên màn hình, con trỏ ở vị trí như hình dưới
+ 
+Khi người dùng chọn công cụ BOLD, ký tự nào sẽ bị ảnh hưởng
+A) 	Ký tự ‘d’ trong từ ‘and’ 
+B)	Ký tự ‘n’ trong từ ‘and’
+C) 	Cả từ ‘and’
+D)	Không ký từ nào cả
+Đáp án 	C
+Câu 123	Những thẻ nào không xuất hiện ở thực đơn bên trái của bản trình chiếu khi bản thuyết trình được mở 
+A) 	Outline
+B)	Slides
+C) 	Notes
+D)	Không có đáp án nào trên
+Đáp án 	C
+Câu 124	Để mở ứng dụng Microsoft PowerPoint chọn
+A) 	Chọn Start -> Programs -> All Programs -> Microsoft PowerPoint
+B)	Nhấn Ctrl + R và gõ ppoint.exe và sau đó nhấn Enter
+C) 	Chọn Start -> Run và gõ powerpnt sau đó nhấn Enter
+D)	Tất cả đáp án trên
+Đáp án 	C
+Câu 125	Tại một Slide hiện hành ta bấm delete (trên bàn phím) lệnh này sẽ...
+A) 	Thêm slide
+B)	Thêm slide hiện thời
+C) 	Xóa slide
+D)	Không thực hiện
+Đáp án 	C
+Câu 126	Thêm 1 slide rỗng ta dùng tổ hợp phím nào sau đây ?
+A) 	ALT+W+N
+B)	ALT+I+N
+C) 	ALT+T+N
+D)	ALT+F+N
+Đáp án 	B
+Câu 127	Muốn chữ "Powerpoint" trong một văn bản định dạng thành "Powerpoint" ta:
+A) 	Chỉ bôi đen chữ Power nhấn tổ hợp phím CTRL+U.
+B)	Nhấn tổ hợp phím CTRL+U+B
+C) 	Đưa con trỏ văn bản đến chữ "Powerpoint" và nhấn tổ hợp phím CTRL+U rồi CTRL + B (hoặc ngược lại)
+D)	Nhấn tổ hợp phím CTRL+B
+Đáp án 	C
+Câu 128	Hãy cho biết để tạo hiệu ứng từng chữ xoay tròn và hiện ra trong PowerPoint thì chọn hiệu ứng nào sau đây:
+ 
+
+A) 	Flip
+B)	Float
+C) 	Pinwheel
+D)	Spiral In
+Đáp án 	C
+Câu 129	Điểm xử lý nào trên ảnh đã được chọn cho phép người dùng thay đổi kích thước của hai bên ảnh cùng một lúc
+A) 	Một trong các điểm xử lý ở góc
+B)	Điểm xử lý ở giữa phía trên hoặc dưới
+C) 	Điểm xử lý nằm ở giữa phía trái hoặc phải
+D)	Hình tròn màu xanh lá cây
+Đáp án 	A
+Câu 130	Mục đích của việc tạo ghi chú vào bản trình chiếu
+A) 	Vì ghi chú của diễn giả giúp nhắc nhở người dùng về những gì người dùng muốn nói khi người dùng trình diễn mỗi silde
+B)	Vì nhắc nhở các tác vụ người dùng vẫn muốn thực hiện trong khi tạo/chỉnh sửa bản trình chiếu
+C) 	Vì đó là một cách tổ chức suy nghĩ của người dùng khi người dùng làm việc trên bản trình chiếu
+D)	Tất cả các đáp án trên
+Đáp án 	D
+Câu 131	Để thêm một biểu đồ vào trong slide, chọn đáp án nào dưới đây ?
+A) 	SmartArt
+B)	Chart
+C) 	ClipArt
+D)	Shape
+Đáp án 	A
+Câu 132	Nhóm Create Graphic xuất hiện khi chọn thẻ gì dưới đây
+ 
+A) 	Layout
+B)	Slide Show
+C) 	Design trong thanh công cụ mở rộng của SmartArt Tools
+D)	Format trong thanh công cụ mở rộng của SmartArt Tools
+Đáp án 	C
+Câu 133	Để thay đổi độ rộng của hàng và cột trong bảng, trong thẻ Layout, người dùng chọn nhóm thẻ nào dưới đây (Chọn 2)
+A) 	Cell Size
+B)	Alignment
+C) 	Table Size
+D)	Arrange
+Đáp án 	AC
+Câu 134	Hiệu ứng trong Animation mà: Các đối tượng áp dụng hiệu ứng sẽ xuất hiện trên slide hoặc có xu hướng di chuyển từ bên ngoài slide vào trong slide
+A) 	Hiệu ứng Entrance
+B)	Hiệu ứng Exit
+C) 	Hiệu ứng Emphasis
+D)	Hiệu ứng Motion Paths
+Đáp án 	A
+Câu 135	Hiệu ứng trong Animation mà: Nhấn mạnh nội dung áp dụng hiệu ứng
+A) 	Hiệu ứng Entrance
+B)	Hiệu ứng Exit
+C) 	Hiệu ứng Emphasis
+D)	Hiệu ứng Motion Paths
+Đáp án 	C
+Câu 136	Trong Ms.Power Point, tùy chọn thay đổi tham số cho sự xuất hiện slide hay sử dụng nhấp chuột để chuyển trang, trong nhóm lệnh Timing của thẻ?
+ 
+A) 	Transitions
+B)	Animation
+C) 	Slide show
+D)	Review
+Đáp án 	A
+Câu 137	Tối đa có thể in được bao nhiêu slide trên một trang
+A) 	1
+B)	3
+C) 	6
+D)	9
+Đáp án 	D
+Câu 138	Để chọn chức năng kiểm tra chính tả trong PowerPoint chọn thẻ nào dưới đây ?
+A) 	Review
+B)	View
+C) 	Insert
+D)	Developer
+Đáp án 	A
+Câu 139	Nhóm Language nằm trong thẻ gì dưới đây
+ 
+A) 	Review
+B)	View
+C) 	Slide Show
+D)	Developer
+Đáp án 	A
+Câu 140	  Spelling có chức năng gì trong PowerPoint
+A) 	Chức năng tạo ghi chú
+B)	Chức năng tìm kiếm, kiểm tra lỗi và chỉnh sửa lỗi chính tả
+C) 	Chức năng thay đổi ngôn ngữ 
+D)	Chức năng thay đổi font chữ của văn bản
+Đáp án 	B
+Câu 141	Lệnh Group có chức năng gì ?
+ 
+A) 	Để tạo nhóm các đối tượng riêng lẻ thành 1 nhóm
+B)	Để chuyển đối tượng lên trên các đối tượng khác
+C) 	Để chuyển đối tượng xuống dưới cùng
+D)	Để Căn lề các đối tượng
+Đáp án 	A
+Câu 142	Tùy chọn danh sách dưới đây thuộc nhóm :
+ 
+A) 	Increase Indent
+B)	Bullets 
+C) 	Numbering
+D)	Decrease Indent
+Đáp án 	B
+Câu 143	 
+Tùy chọn danh sách dưới đây thuộc nhóm :
+A) 	Increase Indent
+B)	Bullets 
+C) 	Numbering
+D)	Decrease Indent
+Đáp án 	C
+Câu 144	In ấn tài liệu dành cho diễn giả (người thuyết trình) thường ở dạng nào dưới đây (Chọn 2)
+A) 	Notes Page
+B)	Outline
+C) 	Handout
+D)	Slide
+Đáp án 	A,B
+Câu 145	In ấn tài liệu dành cho người nghe thuyết trình thường ở dạng nào dưới đây (Chọn 2)
+A) 	Notes Page
+B)	Outline
+C) 	Handout
+D)	Slide
+Đáp án 	C,D
+Câu 146	Hiệu ứng dưới đây nằm trong nhóm lệnh nào ?
+ 
+
+A) 	Transitions
+B)	Animation
+C) 	Slide show
+D)	Review
+Đáp án 	A
+Câu 147	Hiệu ứng dưới đây nằm trong nhóm lệnh nào ?
+ 
+
+A) 	Transitions
+B)	Animation
+C) 	Slide show
+D)	Review
+Đáp án 	B
+Câu 148	Những lựa chọn nào sau đây là sai (chọn 2)?
+A) 	Insert Above: Chèn dòng ngay dưới ô đang chọn
+B)	Insert Below: Chèn dòng ngay trên ô đang chọn
+C) 	Insert Left: Chèn cột bên trái ô đang chọn
+D)	Insert Right: Chèn bên phải ô đang chọn
+Đáp án 	AB
+Câu 149	Trong Ms.Power Point, để di chuyển đối tượng Shape lên trên một vị trí chọn ?
+A) 	Move Up
+B)	Move Down
+C) 	Promote
+D)	Demote
+Đáp án 	A
+Câu 150	Trong Ms.Power Point, làm thế nào để đảo chiều các đối tượng Shape trong SmartArt?
+A) 	Right to left
+B)	Move Up
+C) 	Move Down
+D)	Promote
+Đáp án 	A

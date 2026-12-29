@@ -1,0 +1,911 @@
+Câu 1	Chọn các đáp án đúng phát biểu về chương trình MS-Excel?
+A) 	Excel là một chương trình ứng dụng dùng để tính toán đại số, phân tích dữ liệu
+B)	Excel là một chương trình ứng dụng dùng để truy cập các nguồn dữ liệu khác nhau
+C) 	Thế mạnh của phần mềm Excel là vẽ đồ thị và các sơ đồ
+D)	Excel là phần mềm miễn phí
+Đáp án 	ABC
+Câu 2	Cửa sổ MS-Excel thuộc loại nào?
+A) 	Cửa sổ ứng dụng
+B)	Cửa sổ tư liệu
+C) 	Cửa sổ thư mục
+D)	Cửa sổ danh sách
+Đáp án 	A
+Câu 3	Một bảng tính MS-Excel gồm bao nhiêu cột và dòng?
+A) 	16384 cột, 1048576 dòng
+B)	256 cột, 65536 dòng
+C) 	255 cột, 5536 dòng
+D)	1048576 cột, 16384dòng
+Đáp án 	A
+Câu 4	Một Workbook mặc định thường có 3 Sheet, muốn thay đổi số Sheet  đó người dùng lựa chọn cách nào sau đây?
+A) 	File \Excel Options\ General
+B)	Home \Excel Options\ General
+C) 	View \Excel Options\ General
+D)	Page layout \Excel Options\ General
+Đáp án 	A
+Câu 5	Trong bảng tính MS-Excel, giao của một hàng và một cột được gọi là gì?
+A) 	Dữ liệu
+B)	Ô
+C) 	Trường
+D)	Công thức
+Đáp án 	B
+Câu 6	Thanh tiêu đề trong MS-Excel có tính năng gì?
+A) 	Cung cấp các nút thao tác nhanh.
+B)	Cho biết tên chương trình ứng dụng, tên tệp tin.
+C) 	Gồm ô Name Box hiển thị tọa độ ô soạn thảo và nội dung dữ liệu của ô.
+D)	Cung cấp các nhóm lệnh làm việc với bảng tính gồm các thẻ (Tab)
+Đáp án 	B
+Câu 7	Thanh truy cập nhanh Quick Access Toolbar mặc định có 3 công cụ có sẵn, đó là?
+A) 	Save, Undo, Redo
+B)	Save, New, Preview
+C) 	Undo, Redo , New
+D)	New, Preview, Undo
+Đáp án 	A
+Câu 8	Trong MS-Excel có các chế độ làm việc theo thứ tự nào sau đây?
+A) 	Ready - Edit – Point
+B)	Ready - Edit 
+C) 	Ready – Enter
+D)	Ready - Enter - Edit – Point
+Đáp án 	D
+Câu 9	Để khởi động chương trình MS-Excel, người dùng thực hiện cách nào sau đây?
+A) 	Nhấn nút Start, Chọn Programs, chọn Microsoft Office, chọn Microsoft Excel.
+B)	Nhấn tổ hợp phím Ctrl + O
+C) 	Nhấn nút Start, Chọn Programs, chọn Microsoft Excel.
+D)	Nhấn tổ hợp phím Ctrl + E
+Đáp án 	A
+Câu 10	Trong MS-Excel, để mở một bảng tính đã có, người dùng thực hiện cách nào sau đây?
+A) 	Nhấn tổ hợp phím Ctrl + O
+B)	Vào menu Home chọn Open
+C) 	Vào menu Home chọn Open File
+D)	Vào menu File chọn Open
+Đáp án 	AD
+Câu 11	Muốn chọn nhiều tệp tin không kề nhau để mở các file đó trong MS-Excel, người dùng thực hiện cách nào sau đây?
+A) 	Chọn tệp tin đầu tiên muốn mở, giữ phím Ctrl sau đó nhấn chuột vào các tệp tin khác
+B)	Chọn tệp tin đầu tiên muốn mở, giữ phím Shift sau đó nhấn chuột vào các tệp tin khác
+C) 	Chọn tệp tin đầu tiên muốn mở, giữ phím Alt  sau đó nhấn chuột vào các tệp tin khác
+D)	Chọn tệp tin đầu tiên muốn mở, giữ phím Ctrl + Alt  sau đó nhấn chuột vào các tệp tin khác
+Đáp án 	A
+Câu 12	Để che giấu/ hiển thị thanh Ribbon trong MS-Excel, người dùng lựa chọn cách nào sau đây?
+A) 	Chọn nút File chọn Convert
+B)	Nhấn tổ hợp phím Ctrl + H
+C) 	Nhấn chọn vào mũi tên xổ xuống ở cuối thanh Quick access toolbar
+D)	Nhấn chuột phải vào vùng trống trên Ribbon và chọn Minimize the Ribbon
+Đáp án 	D
+Câu 13	Để lưu bảng tính vào bộ nhớ ngoài, người dùng lựa chọn cách nào sau đây?
+A) 	Chọn File chọn Save
+B)	Nhấn nút Save trên thanh công cụ truy cập nhanh
+C) 	Nhấn tổ hợp phím tắt Ctrl + S.
+D)	Tất cả đều đúng
+Đáp án 	D
+Câu 14	Để lưu bảng tính theo đường dẫn mặc định, người dùng lựa chọn cách nào sau đây?
+A) 	Chọn File  Excel Option  Save  Browser
+B)	Chọn Home  Save  Browser
+C) 	Chọn File   Save  Browser
+D)	Chọn File   Save  As Browser
+Đáp án 	A
+Câu 15	Sử dụng chức năng trợ giúp trong MS-Excel, người dùng nhấn phím gì?
+A) 	F1
+B)	F2
+C) 	F4
+D)	F5
+Đáp án 	A
+Câu 16	Để chuyển trạng thái hiện hành giữa các bảng tính trong MS-Excel, người dùng lựa chọn cách nào sau đây?
+A) 	Mở thực đơn lệnh View chọn biểu tượng Switch Windows, và nhấn chọn tên bảng tính
+B)	Mở thực đơn lệnh View chọn biểu tượng View slide by slide, và nhấn chọn tên bảng tính
+C) 	Mở thực đơn lệnh View chọn biểu tượng   Arrange all, và nhấn chọn tên bảng tính
+D)	Mở thực đơn lệnh File chọn biểu tượng Switch Windows, và nhấn chọn tên bảng tính
+Đáp án 	A
+Câu 17	Để phóng to, thu nhỏ bảng tính người dùng lựa chọn thao tác sau đây?
+A) 	Vào View  chọn Zoom 
+B)	Kích chọn vào thanh trạng thái góc phải dưới màn hình, chọn Zoom In hoặc Zoom Out 
+C) 	Vào Review  chọn Zoom out
+D)	Vào Review  chọn Zoom in
+Đáp án 	AB
+Câu 18	Để thu gọn bảng tính chỉ bằng một thao tác duy nhất, người dùng lựa chọn cách nào sau đây?
+A) 	Nhấn chuột vào nút Minimize
+B)	Nhấn chọn File, chọn Close
+C) 	Nhấn chọn Close trên góc phải màn hình
+D)	Nhấn tổ hợp phím Alt + F4
+Đáp án 	A
+Câu 19	Tập tin khuôn mẫu (Template) trong Excel, có định dạng đuôi là gì?
+A) 	.xlsx
+B)	.xltx
+C) 	.htm
+D)	.txt
+Đáp án 	A
+Câu 20	Trong khi làm việc với MS-Excel, muốn lưu bảng tính hiện thời vào đĩa, người dùng lựa chọn cách nào sau đây?
+A) 	Chọn File  chọn  Save 
+B)	Vào menu Home chọn Save
+C) 	Vào menu Insert chọn Save
+D)	Vào menu  Data chọn Save
+Đáp án 	A
+Câu 21	Để đổi tên một sheet đang tồn tại bên trong MS-Excel, người dùng lựa chọn cách nào sau đây?
+A) 	Vào menu Home/ Open
+B)	Vào menu Home /Save As
+C) 	Vào menu Home /Save
+D)	Nhấn chuột phải vào vị trí tên sheet, chọn Rename
+Đáp án 	D
+Câu 22	Trong MS-Excel, để đóng một bảng tính, người dùng lựa chọn cách nào sau đây?
+A) 	Chọn File chọn Exit 
+B)	Chọn nút File chọn Close
+C) 	Vào menu Home chọn Close
+D)	Vào menu Home chọn Close File
+Đáp án 	B
+Câu 23	Để cố định dòng tiêu đề 1 và cột tiêu đề 1 khi cuộn màn hình như hình minh họa, người dùng đặt con trỏ tại ô nào dưới đây?
+ 
+A) 	Ô A1
+B)	Ô B2
+C) 	Ô A2
+D)	Ô B1
+Đáp án 	B
+Câu 24	Trong các địa chỉ sau đây, địa chỉ nào là địa chỉ tuyệt đối (theo cả hàng và cột)?
+A) 	B$1:D$10
+B)	$B1:$D10
+C) 	B$1$:D$10$
+D)	$B$1:$D$10
+Đáp án 	D
+Câu 25	Trong MS-Excel, địa chỉ tuyệt đối là gì?
+A) 	Thay đổi tọa độ khi sao chép công thức.
+B)	Không thay đổi tọa độ khi sao chép công thức.
+C) 	Có thể thay đổi hoặc không thay đổi tọa độ khi sao chép công thức
+D)	Thay đổi tọa độ khi thực hiện tính tổng
+Đáp án 	B
+Câu 26	Để thay đổi qua lại giữa các loại địa chỉ tương đối, tuyệt đối người dùng sử dụng phím nào? 
+A) 	F1
+B)	F4
+C) 	F2
+D)	F6
+Đáp án 	B
+Câu 27	Khi đang làm việc với MS-Excel, người dùng có thể di chuyển từ sheet này sang sheet khác bằng cách sử dụng các phím hoặc các tổ hợp phím nào?
+A) 	Page Up, Page Down
+B)	Ctrl + Page Up, Ctrl+ Page Down
+C) 	Alt + Page Up, Alt+ Page Down
+D)	Shirt + Page Up, Shirt+ Page Down
+Đáp án 	B
+Câu 28	Để chuyển đổi giữa các bảng tính đang mở, người dùng sử dụng tổ hợp phím nào?
+A) 	Ctrl + Tab
+B)	Alt + Tab
+C) 	Shift + Tab
+D)	Windows + Tab
+Đáp án 	B
+Câu 29	Phím nào trên bàn phím cho phép người dùng di chuyển con trỏ chuột từ trường này sang trường khác
+A) 	Enter
+B)	Tab
+C) 	Space bar
+D)	Enter hoặc Tab
+Đáp án 	B
+Câu 30	Trong bảng tính MS-Excel, để sửa dữ liệu trong một ô tính mà không cần nhập lại, người dùng lựa chọn cách nào sau đây?
+A) 	Nhấn chuột chọn ô tính cần sửa, rồi nhấn phím F2
+B)	Nhấn chuột chọn ô tính cần sửa, rồi nhấn phím F4
+C) 	Nhấn chuột chọn ô tính cần sửa, rồi nhấn phím F10
+D)	Nhấn chuột chọn ô tính cần sửa, rồi nhấn phím F12
+Đáp án 	A
+Câu 31	Để lấy lại dữ liệu thao tác vừa làm người dùng nhấn chọn gì? (Chọn 2)
+A) 	Ctrl+Z
+B)	Nhấn vào biểu tượng nút Undo
+C) 	Nhấn vào biểu tượng nút Redo
+D)	Alt+Z
+Đáp án 	AB
+Câu 32	Để hủy bỏ thao tác vừa làm người dùng nhấn chọn gì?
+A) 	Ctrl+Z
+B)	Nhấn vào biểu tượng nút Undo
+C) 	Nhấn vào biểu tượng nút Redo
+D)	Shift+Delete
+Đáp án 	C
+Câu 33	Trong MS-Excel phím tắt CTRL + G có chức năng gì?
+A) 	Nhảy tới một ô
+B)	Tìm một ô
+C) 	Thay thế một ô
+D)	Chọn một ô
+Đáp án 	A
+Câu 34	Để thực hiện chức năng tìm kiếm một ô trong MS-Excel người dùng nhấn chọn tổ hợp phím nào? 
+A) 	Ctrl+F
+B)	Ctrl+H
+C) 	Ctrl+E
+D)	Ctrl+A
+Đáp án 	A
+Câu 35	Để sắp xếp cơ sở dữ liệu đang chọn thì sử dụng lệnh nào sau đây?
+A) 	Data  Sort
+B)	Tools  Sort
+C) 	Table  Sort
+D)	Format  Sort
+Đáp án 	A
+Câu 36	Khi sử dụng hàm trong MS-Excel để tính toán, muốn sao chép kết quả tới vị trí khác người dùng lựa chọn cách nào sau đây?
+A) 	Sao chép dữ liệu bình thường
+B)	Sao chép dữ liệu với những thông số ấn định (Pase special)
+C) 	Nhấn Ctrl+C
+D)	Nhấn Ctrl+X
+Đáp án 	B
+Câu 37	Đặc trưng và ứng dụng của phần mềm MS-Excel là gì?
+A) 	Thực hiện được nhiều phép tính từ đơn giản đến phức tạp
+B)	Tổ chức và lưu trữ thông tin dưới dạng bảng như bảng lương, bảng kế toán, bảng thanh toán, bảng thống kê, bảng dự toán ...
+C) 	Khi có thay đổi dữ liệu, bảng tính không tự động tính toán lại theo số liệu mới.
+D)	Thao tác trên bảng tính không thể tạo ra các báo cáo tổng hợp hoặc phân tích có kèm theo các biểu đồ, hình vẽ minh hoạ
+Đáp án 	AB
+Câu 38	Để thực hiện sao chép dữ liệu các ô trên cùng Sheet, người dùng thực hiện như thế nào?
+A) 	Chọn ô cần sao chép, nhấn Ctrl + C, di chuyển đến ô cần dán, nhấn Ctrl +V
+B)	Chọn ô cần sao chép, nhấn chuột phải chọn Copy,  di chuyển đến ô cần dán, nhấn Paste
+C) 	Chọn ô cần sao chép, nhấn chuột phải chọn Copy,  di chuyển đến ô cần dán, nhấn Paste Special - Value
+D)	Chọn ô cần sao chép, nhấn chuột phải chọn Copy,  di chuyển đến ô cần dán, nhấn Paste Special - Data
+Đáp án 	AB
+Câu 39	Để thực hiện xóa dữ liệu trên các ô trên cùng Sheet, người dùng làm thế nào?
+A) 	Chọn các ô cần xóa, nhấn chuột phải, chọn Delete
+B)	Chọn các ô cần xóa, nhấn chuột phải, chọn Delete Cell
+C) 	Nhấn chọn Delete trên bàn phím.
+D)	Nhấn Ctrl +A, nhấn chọn Delete trên bàn phím
+Đáp án 	B
+Câu 40	Chọn phát biểu sai:
+A) 	Có thể điền tự động trong MS-Excel theo chiều tăng dần
+B)	Có thể điền tự động trong MS-Excel theo chiều giảm dần
+C) 	Có thể điền tự động trong MS-Excel theo cấp số cộng
+D)	Không thể điền tự động trong MS-Excel.
+Đáp án 	D
+Câu 41	Sau khi nhập liệu và lựa chọn vùng dữ liệu. Muốn điền tự động theo xu thế cấp số nhân, người dùng sẽ lựa chọn cách nào sau đây?
+A) 	= vùng dữ liệu * cấp số nhân
+B)	= giá trị trong vùng dữ liệu * cấp số nhân
+C) 	Nhấn và giữ chuột phải ở góc phải dưới vùng dữ liệu, kéo đến vị trí mong muốn rồi chọn Growth Trend
+D)	Không thể điền tự động theo cấp số nhân trong Excel được
+Đáp án 	C
+Câu 42	Trong bảng tính Excel, tại ô A2 có sẵn dãy kí tự "1DHCNDN2". Nếu sử dụng nút điền để điền dữ liệu đến các cột B2, C2, D2, E2; thì kết quả nhận được tại ô E2 là:
+A) 	1DHCNDN6
+B)	5DHCNDN6
+C) 	5DHCNDN2
+D)	1DHCNDN2
+Đáp án 	A
+Câu 43	Để chọn một dãy các dòng, hoặc các cột liền kề nhau trong MS-Excel người dùng lựa chọn cách nào sau đây?
+A) 	Nhấn Ctrl
+B)	Nhấn Shift, và nhấn chọn các dòng hoặc cột đó
+C) 	Nhấn Ctrl+A
+D)	Nhấn Shift và phím mũi tên di chuyển 
+Đáp án 	BD
+Câu 44	Để chọn một dãy các dòng, hoặc các cột không liền kề nhau trong MS-Excel người dùng lựa chọn cách nào sau đây?
+A) 	Nhấn Ctrl và nhấn chọn các dòng hoặc cột đó
+B)	Nhấn Shift
+C) 	Nhấn Ctrl+A
+D)	Nhấn Ctrl và phím mũi tên di chuyển 
+Đáp án 	A
+Câu 45	Để hiện một dòng, một cột trong MS-Excel người dùng chọn thao tác nào?
+A) 	Chọn dòng/ cột đó, phải chuột chọn Hide
+B)	Chọn dòng/ cột đó, chọn View - Hide
+C) 	Chọn dòng/ cột đó, phải chuột chọn UnHide
+D)	Chọn dòng/ cột đó, chọn View - UnHide
+Đáp án 	C
+Câu 46	Muốn xoá một hàng trong MS-Excel, người dùng lựa chọn cách nào sau đây?
+A) 	Chọn một ô trong hàng, nhấn chuột trái, chọn Delete
+B)	Chọn một ô trong hàng, nhấn chuột phải, chọn Format Cells
+C) 	Chọn một ô trong hàng, nhấn chuột phải, chọn Clear Content
+D)	Chọn cả hàng, nhấn chuột phải, chọn Delete
+Đáp án 	D
+Câu 47	Để chèn thêm một dòng vào bảng tính người dùng lựa chọn cách nào sau đây?
+A) 	Chọn một ô trong hàng, nhấn chuột phải, chọn Format Cells
+B)	Chọn một hàng, nhấn chuột phải, chọn Insert
+C) 	Nhấn tổ hợp phím Ctrl + H
+D)	Nhấn tổ hợp phím Ctrl + G
+Đáp án 	B
+Câu 48	Để chèn thêm một cột vào bảng tính người dùng lựa chọn cách nào sau đây?
+A) 	Chọn một ô trong cột, nhấn chuột phải chọn Format Cells
+B)	Chọn một cột, nhấn chuột phải chọn Insert
+C) 	Nhấn tổ hợp phím Ctrl + H
+D)	Nhấn tổ hợp phím Ctrl + G
+Đáp án 	B
+Câu 49	Trong MS-Excel, để xoá một hàng và dồn dữ liệu hàng dưới lên, người dùng chọn hàng cần xóa và lệnh nào sau đây?
+A) 	Home, Clear..., All
+B)	Home, Delete..., Entire Row
+C) 	Home, Delete..., Shift Cell Up
+D)	File, Clear..., All
+Đáp án 	C
+Câu 50	Để thay đổi độ rộng một cột trong bảng tính MS-Excel, người dùng lựa chọn cách nào sau đây?
+A) 	Home - Format – Column Width
+B)	Insert - Table – Column
+C) 	Page Layout - Format – Rows
+D)	File - Format – Sheet
+Đáp án 	A
+Câu 51	Để ẩn một dòng, một cột trong bảng tính Excel, người dùng lựa chọn cách nào sau đây?
+A) 	Chọn dòng/ cột đó, nhấn chuột phải, chọn Hide
+B)	Chọn dòng/ cột đó, chọn View - Hide
+C) 	Chọn dòng/ cột đó, nhấn chuột phải, chọn UnHide
+D)	Chọn dòng/ cột đó, chọn View - UnHide
+Đáp án 	A
+Câu 52	Để gỡ bỏ việc cố định tiêu đề, người dùng lựa chọn cách nào sau đây?
+A) 	Chọn lệnh Unfreeze Panes trong thực đơn lệnh View
+B)	Vào menu  View/ chọn nút lệnh Freeze Panes
+C) 	Chọn một ô trong hàng, nhấn chuột phải, chọn Clear Content
+D)	Chọn một ô trong hàng, nhấn chuột phải, chọn Format Cells
+Đáp án 	A
+Câu 53	Muốn chèn thêm một bảng tính, người dùng lựa chọn cách nào sau đây?
+A) 	Nhấn tổ hợp phím Ctrl+I
+B)	Nhấn tổ hợp phím Shift+ F11
+C) 	Nhấn tổ hợp phím Alt + F11
+D)	Nhấn tổ hợp phím Alt + F4
+Đáp án 	B
+Câu 54	Để lưu tên mới một tệp MS-Excel, người dùng lựa chọn cách nào sau đây?
+A) 	Vào menu Home/ Open
+B)	Vào menu File /Save As
+C) 	Vào menu Home /Save
+D)	Nhấn chuột phải vào vị trí tên tệp, chọn Rename
+Đáp án 	B
+Câu 55	Để đổ màu cho sheet tab người dùng chọn thao tác nào sau đây?
+A) 	Nhấn chuột phải vào sheet đó, chọn Tab Color
+B)	Nhấn chọn sheet đó, vào Home –> Format –> Tab Color
+C) 	Vào File –> Format –> Tab Color
+D)	Vào Design –> Format –> Tab Color
+Đáp án 	AB
+Câu 56	Muốn sao chép Sheet từ file Excel này file Excel khác người dùng thực hiện thế nào sau đây?
+A) 	Nhấn chọn Sheet  đó,  nhấn chuột phải chọn Move Or Copy 
+B)	Nhấn chọn Sheet  đó, vào Home –> Format –> Move Or Copy
+C) 	Nhấn chọn Sheet  đó, vào File –> Format –> Move Or Copy
+D)	Nhấn chọn Sheet  đó, vào Layout –> Format –> Move Or Copy
+Đáp án 	AB
+Câu 57	Các toán tử thường được sử dụng trong MS-Excel là gì?
+A) 	Toán tử nối chuỗi &
+B)	Toán tử số học ^, *, /, +,-
+C) 	Toán tử so sánh =, >=,<=, <,>,<>
+D)	Tất cả đều đúng
+Đáp án 	D
+Câu 58	Trong bảng tính MS-Excel, điều kiện trong hàm IF được phát biểu dưới dạng một phép so sánh. Khi cần so sánh khác nhau thì sử dụng kí hiệu nào?
+A) 	#
+B)	<>
+C) 	><
+D)	&
+Đáp án 	B
+Câu 59	Khi thao tác với bảng tính MS-Excel, xuất hiện ##### là do gì?
+A) 	Độ cao của cột không đủ để hiển thị dữ liệu
+B)	Độ cao của dòng không đủ để hiển thị dữ liệu
+C) 	Độ rộng của dòng không đủ để hiển thị dữ liệu
+D)	Độ rộng của cột không đủ để hiển thị dữ liệu
+Đáp án 	D
+Câu 60	Khi thao tác với bảng tính MS-Excel, xuất hiện  #####  muốn sửa lỗi này người dùng lựa chọn cách nào sau đây?
+A) 	Chỉnh độ rộng của cột chứa lỗi đó lớn hơn
+B)	Chỉnh độ rộng của hàng chứa lỗi đó lớn hơn
+C) 	Chỉnh độ cao của cột chứa lỗi đó nhỏ hơn
+D)	Chỉnh độ cao của dòng chứa lỗi đó nhỏ hơn
+Đáp án 	A
+Câu 61	Khi thao tác với bảng tính MS-Excel, xuất hiện #VALUE! là do gì?
+A) 	Người sử dụng dữ liệu hoặc toán tử tham gia vào công thức không đúng yêu cầu của công thức.
+B)	Công thức toán học song lại tính toán trên ô chứa dữ liệu kiểu văn bản
+C) 	Công thức sử dụng dữ liệu là địa chỉ ô chứa công thức khác
+D)	Tất cả đều đúng
+Đáp án 	D
+Câu 62	Trong bảng tính MS-Excel, tại ô A2 có sẵn giá trị số không (0); Tại ô B2 gõ vào công thức =5/A2 thì nhận được kết quả là gì?
+A) 	0
+B)	5
+C) 	#VALUE!
+D)	#DIV/0!
+Đáp án 	D
+Câu 63	Trong MS-Excel, khi viết sai tên hàm trong tính toán, chương trình thông báo lỗi gì?
+A) 	#NAME!
+B)	#VALUE! 
+C) 	#N/A!
+D)	#DIV/0!
+Đáp án 	A
+Câu 64	Trong quá trình thao tác với bảng tính trong MS-Excel, người dùng gặp phải lỗi  #N/A ! là do gì?
+A) 	Không có dữ liệu để tham chiếu
+B)	Dữ liệu không tham chiếu đến được
+C) 	Sai định dạng kiếu dữ liệu
+D)	Viết sai tên hàm
+Đáp án 	A
+Câu 65	Trong quá trình thực hiện tính toán, xuất hiện lỗi #NUM! là do gì?
+A) 	Sử dụng dữ liệu không đúng kiểu số
+B)	Sử dụng dữ liệu không đúng kiểu text
+C) 	Sử dụng dữ liệu không đúng kiểu ngày tháng
+D)	Sử dụng dữ liệu không đúng kiểu logic
+Đáp án 	A
+Câu 66	Trong MS-Excel, một hàm thường bắt đầu bằng gì?
+A) 	Dấu =
+B)	Dấu +
+C) 	Dấu -
+D)	Dấu @
+Đáp án 	A
+Câu 67	Để chèn một hàm vào một ô trong bảng tính người dùng lựa chọn cách nào sau đây?
+A) 	Formular\Insert Function\chọn tên hàm cần sử dụng
+B)	Insert\Function\chọn tên hàm cần sử dụng
+C) 	Pagelayout\Insert\Function\chọn tên hàm cần sử dụng
+D)	Home\Insert  Formular
+Đáp án 	A
+Câu 68	Trong khi nhập dữ liệu trong MS-Excel, khi người dùng chọn vùng số liệu vừa nhập vào, các kết quả tự động hiển thị trên thanh trạng thái được gọi là gì?
+A) 	Tính toán nhanh AutoCalculate
+B)	Thanh cuộn ngang
+C) 	Thanh taskbar
+D)	Thanh cuộn dọc
+Đáp án 	A
+Câu 69	Trong MS-Excel, người dùng sử dụng tên vùng để làm gì?
+A) 	Dễ dàng gợi nhớ mỗi khi khai báo phạm vi cho toạ độ các ô, khối, công thức trong các lệnh
+B)	Vì khi tính toán Excel chỉ sử dụng tên vùng vào công thức
+C) 	Cố định vị trí
+D)	Khai báo giá trị tuyệt đối
+Đáp án 	A
+Câu 70	Trong MS-Excel để tính khoảng thời gian giữa 2 ngày người dùng thực hiện công thức nào sau đây. Biết rằng: A3=18/03/2016, B3=25/04/2017
+A) 	=B3-A3 
+B)	=A3-B3 
+C) 	=DAY(B3)-DAY(A3) 
+D)	=DAY(A3)-DAY(B3) 
+Đáp án 	A
+Câu 71	Cách nào sau đây là đúng khi chỉ lấy ngày hệ thống từ máy tính vào một ô trong bảng tính MS-Excel 
+A) 	CTRL+;
+B)	Sử dụng hàm now()
+C) 	Sử dụng hàm today()
+D)	Sử dụng hàm day()
+Đáp án 	AC
+Câu 72	Tại ô C5 chứa giá trị 21/05/2016. Tại ô C6, nhập hàm Day(C5) sẽ cho kết quả là gì?
+A) 	21
+B)	05
+C) 	5
+D)	#VALUE!
+Đáp án 	A
+Câu 73	Tại ô B6 chứa giá trị  24- Dec-16. Tại D6 nhập hàm Day(B6) sẽ trả ra kết quả là gì?
+A) 	24
+B)	Dec
+C) 	12
+D)	#VALUE!
+Đáp án 	A
+Câu 74	Tại ô G15 chứa giá trị 13/08/2016. Tại ô H15 nhập hàm month(G15) trả ra kết quả là gì?
+A) 	08
+B)	8
+C) 	13
+D)	#VALUE!
+Đáp án 	C
+Câu 75	Tại ô G15 chứa giá trị 08-19-2016. Tại ô H15 nhập hàm Year(G15) trả ra kết quả là gì?
+A) 	2016
+B)	#VALUE!
+C) 	19
+D)	8
+Đáp án 	A
+Câu 76	Tại ô H5 có: =Days360(15/08/2016,01/08/2016) sẽ cho kết quả tại ô H5 là gì?
+A) 	#VALUE!
+B)	14
+C) 	17
+D)	Kết quả khác
+Đáp án 	D
+Câu 77	Tại H5 chứa giá trị 08/15/2016. Tại G5 chứa 08/01/2016, tại F6 gõ vào G5-H5 cho kết quả là:
+A) 	14
+B)	-14
+C) 	#VALUE!
+D)	#Name?
+Đáp án 	B
+Câu 78	Muốn hiển thị được ngày, giờ của hệ thống lên một ô trong Excel người dùng sử dụng hàm gì? Ví dụ(8/15/2016 23:16)
+A) 	=Hour()
+B)	=Today()
+C) 	=Now()
+D)	=Days360()
+Đáp án 	C
+Câu 79	Hàm Days360() dùng để làm gì?
+A) 	Tính khoảng cách ngày giữa hai ô trong Excel
+B)	Tính khoảng cách giờ giữa hai ô trong Excel
+C) 	Tính khoảng cách cả ngày lẫn giờ giữa hai ô trong Excel
+D)	Tính ngày hệ thống
+Đáp án 	A
+Câu 80	Hàm Days360() để tính khoảng thời gian giữa hai khoảng thời gian nào?
+A) 	Ngày bắt đầu và ngày kết thúc
+B)	Ngày kết thúc và ngày bắt đâu
+C) 	Giờ bắt đâu và giờ kết thúc
+D)	Giờ kết thúc và giờ bắt đầu
+Đáp án 	A
+Câu 81	Tại ô H5 chứa giá trị 15/08/2016. Tại ô G5 nhập hàm =day(H5) cho kết quả: #VALUE!. Lỗi là do;
+A) 	Giá trị tại ô G5 hiển thị sai định dạng quy định ngày tháng mà hệ thống quy định
+B)	Viết sai tên hàm
+C) 	Cột H đứng sau cột G, nên hàm không trả ra kết quả của cột đứng trước được
+D)	Kết quả trả ra sai với thực tế
+Đáp án 	A
+Câu 82	Hàm Sum() dùng để tính làm gì ?
+A) 	Tổng các giá trị kiếu số liền kề trong một khối
+B)	Tổng các giá trị kiểu số trong một khối, các giá trị không phải kiểu số tính bằng không.
+C) 	Tổng các giá trị kiểu số trong một khối, nếu trong khối có các ô chứa giá trị kiểu Text, thì sẽ bị báo lỗi #value!
+D)	Trung bình cộng của một khối dữ liệu kiểu số
+Đáp án 	AB
+Câu 83	 
+Khi nhập hàm Sum() tại ô C7 (như hình vẽ). Kết thúc việc nhập công thức, kết quả tính tổng không hiển thị kết quả mà chỉ hiển thị dữ liệu là hàm mà bạn nhập vào như  tại ô C7 là do gì?
+A) 	Bảng tính đang ở chế độ Show Formulas
+B)	Đối số không phải là vùng bạn tính toán
+C) 	Định dạng cột C không phải kiểu Number
+D)	Máy bị virus
+Đáp án 	A
+Câu 84	Hàm AVERAGE() dùng để làm gì?
+A) 	Tính tổng các giá trị kiểu số liền kề trong một khối
+B)	Tính trung bình cộng các giá trị kiểu số trong một khối, ô trống tính bằng 0
+C) 	Tính làm tròn số
+D)	Tính trung bình cộng theo điều kiện
+Đáp án 	B
+Câu 85	 
+Tính trung bình cộng tại ô F3, kết quả trả ra là gì ?
+A) 	8
+B)	8.33
+C) 	8.333333334
+D)	8.0
+Đáp án 	C
+Câu 86	 
+Dựa vào bảng dữ liệu trên, hãy điền công thức tính điểm trung bình cho từng sv tại ô  H2. Biết môn toán tính hệ số 2, môn tin hệ số 3
+A) 	=(F2*2+G2*3)/5
+B)	=AVERAGE(F2:G2)
+C) 	=(F2+G2)/2
+D)	=(F2*3+G2*2)/5
+Đáp án 	A
+Câu 87	Trong ô C4 chứa công thức: =MAX(47,5,4,64,13,56). Kết quả là gì?
+A) 	4
+B)	47
+C) 	64
+D)	56
+Đáp án 	C
+Câu 88	Trong bảng tính Excel, tại ô A2 gõ vào công thức =MAX(30,10,65,5) thì nhận được kết quả tại ô A2 là gì?
+A) 	30
+B)	5
+C) 	65
+D)	110
+Đáp án 	C
+Câu 89	Biểu thức sau trả lại kết quả là bao nhiêu?
+=Min(2,3,7,-9,e)
+A) 	7
+B)	-9
+C) 	#Name? 
+D)	#Value!
+Đáp án 	C
+Câu 90	Hàm nào sai trong các hàm số sau?
+A) 	=MOD(số 1, số 2): hàm cho kết quả là phần dư của phép chia
+B)	=INT(số 1, số 2): hàm cho kết quả là phần nguyên của phép chia
+C) 	=AVERAGE(số 1, số 2, …): hàm cho kết quả là trung bình cộng của dãy số 
+D)	=MIN(số 1, số 2, …): hàm cho kết quả là số nhỏ nhất của dãy số 
+Đáp án 	B
+Câu 91	Trong bảng tính MS-Excel, tại ô G2 có sẵn giá trị số 81; Tại ô H2 gõ vào công thức =SQRT(G2) thì nhận được kết quả là gì?
+A) 	0
+B)	9
+C) 	#VALUE!
+D)	# NAME!
+Đáp án 	B
+Câu 92	Trong MS-Excel, tại ô A2 có giá trị là số 10; ô B2 có giá trị là số 3. Tại ô C2 gõ công thức =MOD(A2,B2) thì nhận được kết quả là gì?
+A) 	10
+B)	3
+C) 	#Value
+D)	1
+Đáp án 	D
+Câu 93	Ô A1 chứa giá trị 4, B1 chứa 36, C1 chứa 6. Nhập vào D1 công thức: =IF(AND(MOD(B1,A1)=0,MOD(B1,C1)=0),INT(B1/A1),IF(A1>C1,A1,C1)).Cho biết kết quả trong ô D1 là gì?
+A) 	4           
+B)	6
+C) 	0         
+D)	9
+Đáp án 	D
+Câu 94	Trong MS-Excel, giả sử ô A1, A2, A3, có chứa lần lượt các số: 234, 235, 236, tại ô A4 ta điền công thức = ROUND(SUM(A1:A3),-1) thì kết quả là gì?
+A) 	710
+B)	649
+C) 	578
+D)	705
+Đáp án 	A
+Câu 95	Hàm =ROUND(123456.789,-3) sẽ cho kết quả là gì?
+A) 	123456.789
+B)	123456
+C) 	123457
+D)	123000
+Đáp án 	D
+Câu 96	Khi nhập công thức =Round(24/5) trong MS-Excel, kết quả trả về là gì?
+A) 	5	
+B)	4
+C) 	4.8
+D)	Thông báo lỗi
+Đáp án 	D
+Câu 97	Trong MS-Excel, kết quả của công thức =INT(1257.879) trả về là gì?
+A) 	1257.0
+B)	1257
+C) 	1258
+D)	Không có đáp án nào đúng
+Đáp án 	B
+Câu 98	Kết quả của biểu thức 
+ABS(3)+SQRT(9)-INT(81,13)+AVERAGE(5;6) là gì?
+A) 	-70
+B)	70
+C) 	-69,5
+D)	Một kết quả khác
+Đáp án 	C
+Câu 99	Chọn kết quả đúng nhất: LEFT(“Đại Học Công Nghệ Đồng Nai”, 7) sẽ trả về là gì?
+A) 	“Đại họ”
+B)	“Đại học”
+C) 	“Đại học S”
+D)	“Đại học Sư”
+Đáp án 	B
+Câu 100	Với công thức =RIGHT(“OFFICE2013”,4) thì kết quả trả về sẽ là gì?
+A) 	“OF”
+B)	“2013” (dạng kí tự số)
+C) 	2013(dạng số)
+D)	“OFFI”
+Đáp án 	B
+Câu 101	Giả sử tại ô A2 chứa chuỗi ký tự “Microsoft Excel”. Hãy cho biết công thức để tách chuỗi ký tự “soft” từ ô A2 là?
+A) 	MID(A2,6,4)
+B)	LEFT(A2,9)
+C) 	RIGHT(A2,10)
+D)	LEFT(A2,6,4)
+Đáp án 	A
+Câu 102	Trong Excel, tại ô A2 có giá trị là số 2016. Tại ô B2 gõ công thức =LEN(A2) thì nhận được kết quả ?
+A) 	#Value 
+B)	0
+C) 	6
+D)	2016
+Đáp án 	C
+Câu 103	Trong bảng tính Excel, tại ô A2 có sẵn dữ liệu là dãy kí tự "Tin hoc van phong IC3 GS4" ; Tại ô B2 gõ vào công thức =LOWER(A2) thì nhận được kết quả là?
+A) 	TIN HOC VAN PHONG IC3 GS4
+B)	Tin hoc van phong IC3 GS4
+C) 	tin hoc van phong ic3 gs4
+D)	Tin Hoc Van Phong IC3 GS4
+Đáp án 	C
+Câu 104	Trong bảng tính Excel, tại ô A2 có sẵn dữ liệu là dãy kí tự "Tin hoc van phong"; Tại ô B2 gõ vào công thức =UPPER(A2) thì nhận được kết quả là?
+A) 	TIN HOC VAN PHONG
+B)	Tin hoc van phong
+C) 	Tin Hoc Van Phong
+D)	Tin hoc van phong
+Đáp án 	A
+Câu 105	Trong bảng tính Excel, tại ô A2 có sẵn dữ liệu là dãy kí tự "Tin hoc van phong"; Tại ô B2 gõ vào công thức =PROPER(A2) thì nhận được kết quả là?
+A) 	Tin hoc van phong
+B)	Tin hoc Van phong
+C) 	TIN HOC VAN PHONG
+D)	Tin Hoc Van Phong
+Đáp án 	D
+Câu 106	Muốn chuyển ký tự số thành số người dùng sử dụng hàm nào sau đây?
+A) 	Value()
+B)	Sum()
+C) 	Count()
+D)	Countif()
+Đáp án 	A
+Câu 107	Ô A1 chứa giá trị số là 7, ô B1 chứa giá trị chuỗi là "ABC". Hàm =AND(A1>5,B1="ABC") sẽ cho kết quả là gì?
+A) 	 TRUE    
+B)	 FALSE
+C) 	 1  
+D)	 2
+Đáp án 	A
+Câu 108	Trong Excel, các hàm AND, OR, NOT là gì?
+A) 	Toán tử.
+B)	Hàm Logic.
+C) 	Quan hệ về Logic.
+D)	Điều kiện
+Đáp án 	B
+Câu 109	Ô A1 chứa giá trị số là 5, ô B1 chứa giá trị chuỗi là "ABC". Hàm =AND(A1>5,B1="ABC") sẽ cho kết quả là gì?
+A) 	 TRUE    
+B)	 FALSE
+C) 	 1  
+D)	 2
+Đáp án 	B
+Câu 110	Các phép so sánh hay các phép toán Logic trong Excel bao giờ cũng cho ra kết quả là?
+A) 	True hoặc False
+B)	True
+C) 	Cả True và False
+D)	False
+Đáp án 	A
+Câu 111	Công thức nào sau đây sai cú pháp:
+A) 	=IF(AND(“Dung”= “Dung”, “Dung”= “Dung”), “Dung”, “Dung”)
+B)	=IF(OR(“Sai”=”Dung”, “Dung”=”Sai”),”Dung”, “Sai”)
+C) 	=IF(1>2, “Dung” , “Sai”)
+D)	=IF(OR(1>2, “Dung”), “Dung”, “Sai”)
+Đáp án 	D
+Câu 112	Kết quả trả về của công thức: =OR(2>3,4<1) sẽ là gì?
+A) 	True
+B)	False
+C) 	Đúng
+D)	Sai
+Đáp án 	B
+Câu 113	Điểm trung bình (ĐTB) cuối năm  là 6.5. Nguyễn Văn A sẽ xếp loại gì nếu biết công thức xếp loại học tập như sau: = IF(ĐTB<5,”YẾU”,IF(ĐTB<6.5,”TB”,IF(ĐTB<8,”KHÁ”,”GIỎI”)))
+A) 	GIỎI
+B)	YẾU
+C) 	TB
+D)	KHÁ
+Đáp án 	D
+Câu 114	Công thức =if(2>3,”Sai”) cho kết quả là gì?
+A) 	False
+B)	“Đúng”
+C) 	True
+D)	“Sai”
+Đáp án 	A
+Câu 115	 
+Tại ô C4 nhập vào công thức =IF(LEFT(B4,2)="Ca","Cafe",IF(LEFT(B4,2)="Ba","Bap","Tra")) (Hình vẽ). Hãy cho biết kết quả trả ra tại ô C4 là gì? (Biết tại ô B4 Mã hàng là : Ca04)
+A) 	Bap
+B)	Ca
+C) 	Tra
+D)	Cafe
+Đáp án 	D
+Câu 116	Nếu thí sinh đạt từ 5 điểm trở lên, thí sinh đó được xếp loại Đạt, ngược lại nếu dưới 5 điểm, thì xếp loại Không đạt. Công thức nào dưới đây thể hiện đúng điều này? (Giả sử ô G6 đang chứa điểm thi)
+A) 	=IF(G6>=5,"Đạt") ELSE ("Không đạt")
+B)	=IF(G6>=5,"Đạt","Không đạt")
+C) 	=IF(G6=<5,"Đạt", "Không đạt")
+D)	Đạt
+Đáp án 	B
+Câu 117	Trong bảng tính Excel, tại ô A2 gõ vào công thức =IF(3>5,100,IF(5<6,200,300)) thì kết quả nhận được tại ô A2 là gì? 	
+A) 	200 
+B)	100
+C) 	300	
+D)	False
+Đáp án 	A
+Câu 118	Thực hiện hàm If như hình minh hoạ, kết quả trả về tại cột Xếp loại như sau:
+ 
+A) 	“Đạt” nếu học lớp A1, “Không Đạt” nếu học lớp A2
+B)	“Đạt” nếu Điểm TB HK1 lớn hơn 5.0, nếu không thì “Không Đạt”
+C) 	“Đạt” nếu Điểm TB HK1 lớn hơn hoặc bằng 5.0, nếu không thì “Không Đạt”
+D)	“Đạt” nếu Điểm TB HK1 nhỏ hơn hoặc bằng 5.0, nếu không thì “Không Đạt”.
+Đáp án 	C
+Câu 119	Trong bảng tính Excel, tại ô A2 gõ vào công thức =IF(3>5,100,IF(5>6,200,300)) thì kết quả nhận được tại ô A2 là gì?	
+A) 	200 
+B)	100
+C) 	300	
+D)	False
+Đáp án 	C
+Câu 120	A1 chứa giá trị 4, B1 chứa 36, C1 chứa 6. Nhập vào D1 công thức: =IF(AND(MOD(B1,A1)<>0,MOD(B1,C1)=0),INT(B1/A1),IF(A1>C1,A1,C1)).Cho biết kết quả trong ô D1 là gì?
+A) 	4           
+B)	6
+C) 	0         
+D)	9
+Đáp án 	B
+Câu 121	Câu nào sau đây là không đúng ? 
+A) 	Có thể chọn khối ô không liên tiếp bằng cách giữ phím Ctrl trong khi chọn 
+B)	=IF(A4 >10; 0,5; 0) là một ví dụ về công thức sử dụng hàm IF. 
+C) 	Có thể di chuyển dữ liệu từ Sheet này qua Sheet khác bằng cách sử dụng tổ hợp lệnh Copy, Paste 
+D)	Excel hiển thị giá trị lỗi “######” khi nó không nhận ra văn bản nhập sai trong công thức 
+Đáp án 	D
+Câu 122	Trong bảng tính Excel, hàm nào sau đây cho phép tính tổng các giá trị kiểu số thỏa mãn một điều kiện cho trước?
+A) 	SUM
+B)	COUNTIF
+C) 	COUNT
+D)	SUMIF
+Đáp án 	D
+Câu 123	Trong Excel, giả sử ô A1, A2, A3, có chứa lần lượt các số: 234, 235, 236, tại ô A4 ta điền công thức = COUNTA(A1:A3) thì kết quả là gì?
+A) 	2
+B)	3
+C) 	4
+D)	0
+Đáp án 	B
+Câu 124	Cho trước cột “Điểm trung bình” có địa chỉ E1:E10. Để đếm số học sinh có điểm trung bình  từ 7 trở lên thì sử dụng công thức nào sau đây:
+A) 	=COUNT(E1:E10)
+B)	=COUNTIF(E1:E10,>=7)
+C) 	=COUNTA(E1:E10,9)
+D)	=COUNTIF(E1:E10,”>=7”)
+Đáp án 	D
+Câu 125	Hàm Hlookup() cho phép tìm kiếm và tham chiếu theo nào?
+A) 	Rows
+B)	Colums
+C) 	Table
+D)	Table và Colums
+Đáp án 	A
+Câu 126	Trong Excel, hàm nào dùng để đếm các ô rỗng trong 1 danh sách?
+A) 	COUNTIF
+B)	COUNTBLANK
+C) 	COUNT	
+D)	COUNTA
+Đáp án 	B
+Câu 127	Trong Excel cho biết kết quả của công thức sau: =COUNTA(C2:C4) Biết rằng: C2=18, C3=X, C4=Binh Duong, C5=6 
+A) 	2
+B)	3
+C) 	4
+D)	Kết quả khác
+Đáp án 	C
+Câu 128	Trong Excel cú pháp hàm COUNTIF nào đúng?
+A) 	COUNTIF(range,criteria)
+B)	COUNTIF(criteria,range)
+C) 	COUNTIF(criteria,range,col_index_num)
+D)	COUNTIF(range,criteria,col_index_num)
+Đáp án 	A
+Câu 129	Để đếm số SV xếp loại Đạt và Không Đạt như hình minh họa, sử dụng hàm COUNTIF tại ô F14 sau đó sao chép công thức sang ô F15. Biểu diễn hàm COUNTIF nào dưới đây đáp ứng được yêu cầu trên:
+ 
+A) 	COUNTIF($G$2:$G$10,E14)
+B)	COUNTIF(G2:G10,E14)
+C) 	COUNTIF(G2:G10,"Đạt");
+D)	COUNTIF($G$2:$G$10,"Không Đạt")
+Đáp án 	A
+Câu 130	Trong Excel cho biết kết quả của công thức sau: =RANK(C3;C3:C6;1); Biết rằng C3=15, C4=2, C5=28,C6=9 
+A) 	3
+B)	2
+C) 	1
+D)	Kết quả khác 
+Đáp án 	B
+Câu 131	Cho trước một bảng dữ liệu ghi kết quả cuộc thi chạy cự ly 100m. Trong đó, cột ghi kết quả thời gian chạy của các vận động viên (tính bằng giây) có địa chỉ từ ô D2 đến ô D12. Để điền công thức xếp vị thứ cho các vận động viên (ô E2) thì dùng công thức nào?( Giả sử sắp xếp theo thứ tự giảm dần)
+A) 	=RANK(D2,D2:D12)
+B)	=RANK(D2,$D$2:$D$12)
+C) 	=RANK(D2,$D$2:$D$12,0)
+D)	=RANK(D2,$D$2:$D$12,1)
+Đáp án 	D
+Câu 132	Hàm Vlookup() cho phép tìm kiếm và tham chiếu theo nào
+A) 	Rows
+B)	Colums
+C) 	Table
+D)	Rows và Colums
+Đáp án 	B
+Câu 133	Trong Excel cú pháp hàm SUMIF nào là đúng?
+A) 	SumIf(range, criteria,[sum_range])
+B)	SumIf(criteria, range,[sum_range])
+C) 	SumIf(range)
+D)	SumIf(range, criteria)
+Đáp án 	A
+Câu 134	Công thức nào sau đây cho kết quả là thông báo lỗi? 
+A) 	=Left(“TAMMINH”) 
+B)	=Mid(A3;4;2) biết rằng A3 chứa dữ liệu “MIDDLE” 
+C) 	=12 + 06 
+D)	=SUMIF(LOAIPHONG,THANHTIEN) với LOAIPHONG, THANHTIEN là tên của các vùng trong bảng tính và THANHTIEN là vùng dữ liệu kiểu số
+Đáp án 	A
+Câu 135	Nhập số 15 vào ô C6. Để ô C6 có giá trị là $15 người dùng lựa chọn cách nào sau đây?
+A) 	Vào thực đơn Home - Number - Currency
+B)	Nhấn chuột phải tại C6, chọn  Format Cells -> Number -> Accounting
+C) 	Chọn ô C6 rồi nhấn chuột vào nút $ trong nhóm Number của thẻ Home
+D)	Nhấn phím $ trên bàn phím
+Đáp án 	ABC
+Câu 136	Để thực hiện định dạng đường viền cho bảng dữ liệu Trong hộp thoại Format Cells, chọn thẻ nào?
+A) 	Alignment
+B)	Font
+C) 	Border
+D)	Pattern
+Đáp án 	C
+Câu 137	Để có thể cuộn chữ thành nhiều dòng trong ô, người dùng lựa chọn cách nào sau đây?
+A) 	Nhấn chuột phải - Format Cells, chọn Wrap Text
+B)	Home, chọn Alignment, chọn Wrap Text
+C) 	Nhấn chuột phải - Format Cells, Chọn Shrink to fit
+D)	Alt + Enter
+Đáp án 	B
+Câu 138	Muốn sao chép định dạng của bảng tính, người dùng lựa chọn cách nào sau đây?
+A) 	Ctrl+Shift+C
+B)	Sử dụng chổi sơn định dạng trên thanh công cụ
+C) 	Giữ Ctrl+di chuột
+D)	Giữ Alt+di chuột
+Đáp án 	B
+Câu 139	Câu nào sau đây là không đúng: 
+A) 	Bấm nút Center sẽ canh giữa văn bản hay số trong ô. 
+B)	Nút Merge and Center trộn nhiều ô đồng thời thực hiện canh giữa 
+C) 	Có thể thay đổi cách canh thẳng hàng trong ô bằng cách vào Home → Format → Format Cells từ menu và bấm chọn thẻ Alignment . 
+D)	Trong một ô chỉ có thể hiển thị một hàng, không thể xuống hàng trong ô. 
+Đáp án 	D
+Câu 140	Thẻ nào sau đây bạn sẽ sử dụng để nối hai ô lại với nhau, đồng thời căn lề giữa của ô nối?
+ 
+A) 	Number
+B)	Alignment
+C) 	Font
+D)	Border
+Đáp án 	B
+Câu 141	Trong bảng tính Excel, thẻ Layout của nhóm Chart Tools  cho phép xác định các thông tin nào sau đây cho biểu đồ?
+A) 	Tiêu đề
+B)	Có đường viền hay không
+C) 	Chú giải cho các trục
+D)	Có màu hay không
+Đáp án 	AC
+Câu 142	MS-Excel hỗ trợ vẽ những kiểu biểu đồ gì?
+A) 	Column, Bar, Pie, Line
+B)	XY, Radar
+C) 	B&W Column
+D)	Tất cả các kiểu biểu đồ trên
+Đáp án 	D
+Câu 143	Để biểu diễn số liệu dạng phần trăm, sử dụng biểu đồ kiểu nào dưới đây là hợp lý nhất?
+A) 	Biểu đồ cột đứng (Column)
+B)	Biểu đồ đường gấp khúc (Line)
+C) 	Biểu đồ phân tán XY (XY Scatter)
+D)	Biểu đồ dạng quạt tròn (Pie)
+Đáp án 	D
+Câu 144	Chọn phát biểu không đúng trong các câu sau: 
+A) 	Ta có thể đặt biểu đồ trên cùng một sheet với dữ liệu hoặc đặt trên một sheet mới. 
+B)	Để tạo biểu đồ, chọn Home → Chart từ menu. 
+C) 	Có thể di chuyển một biểu đồ bằng cách bấm chọn và kéo đến vị trí khác. 
+D)	Có thể thay đổi kích thước của biểu đồ bằng cách bấm chọn và dùng các nút thay đổi kích thước
+Đáp án 	B
+Câu 145	Chọn phát biểu không đúng trong các câu sau: 
+A) 	Có thể đặt biểu đồ trên cùng một sheet với dữ liệu hoặc đặt trên một sheet mới. 
+B)	Để tạo biểu đồ, chọn Insert → Charts 
+C) 	Có thể di chuyển một biểu đồ bằng cách bấm chọn và kéo đến vị trí khác. 
+D)	Có thể thay đổi  kích thước của biểu đồ bằng vào thẻ View
+Đáp án 	D
+Câu 146	Cài đặt nào dưới đây được sử dụng cho việc điều chỉnh để in một trang tính ra Letterhead?
+A) 	Orientation
+B)	Margin
+C) 	Paper
+D)	Layout
+Đáp án 	B
+Câu 147	Muốn thiết lập khổ giấy theo chiều dọc trước khi in, người dùng lựa chọn cách nào sau đây?
+A) 	Page Layout\ Page Setup\ Orientation
+B)	Home\ Page Setup\ Orientation
+C) 	Office Button \ Page Setup\Margin
+D)	View\ Page Setup\Sheet
+Đáp án 	A
+Câu 148	Muốn lựa chọn in một vùng người dùng lựa chọn cách nào sau đây?
+A) 	Office Button \ Print
+B)	Page Layout\ Print Area
+C) 	Print Preview
+D)	CTR+P
+Đáp án 	B
+Câu 149	Muốn căn chỉnh khổ giấy trước khi in người dùng lựa chọn cách nào sau đây?
+A) 	PageLayout \ Page Setup\Sheet
+B)	PageLayout \ Page Setup\Page
+C) 	PageLayout \ Page Setup\Margins
+D)	PageLayout \Page Setup\Header/Footer
+Đáp án 	C
+Câu 150	Để chuẩn bị in một bảng tính Excel ra giấy? Lựa chọn nào sau đây là đúng?
+A) 	Excel bắt buộc phải đánh số trang ở vị trí bên phải đầu mỗi trang
+B)	Có thể khai báo đánh số trang in hoặc không
+C) 	Chỉ đánh số trang in nếu bảng tính gồm nhiều trang
+D)	Vị trí của số trang luôn luôn ở góc dưới bên phải
+Đáp án 	B
+

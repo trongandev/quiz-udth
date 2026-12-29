@@ -1,0 +1,965 @@
+Câu 1	Trong soạn thảo văn bản, người dùng sử dụng phím Enter khi nào?
+A) 	Khi mở văn bản lần đầu tiên và muốn chuyển đến vùng tiêu đề trên
+B)	Khi đến cuối của một đoạn văn bản hoặc khi muốn chèn thêm một dòng trống
+C) 	Khi đến tới chữ cuối cùng của dòng đầu tiên và để chuyển xuống dòng tiếp theo
+D)	Khi đến chữ cuối cùng của mỗi dòng nhưng tại lề phải
+Đáp án 	B
+Câu 2	Phím tắt nào sau đây để đưa con trỏ chuột về vị trí đầu tiên của văn bản?
+A) 	PageDown
+B)	Ctrl+Down Arrow
+C) 	Ctrl+Home
+D)	Home
+Đáp án 	C
+Câu 3	Phím tắt hoặc tổ hợp phím nào sau đây để đưa con trỏ chuột về vị trí đầu dòng của dòng văn bản hiện tại?
+A) 	PageDown
+B)	Ctrl+Down Arrow
+C) 	Ctrl+Home
+D)	Home
+Đáp án 	D
+Câu 4	Phím tắt hoặc tổ hợp phím nào sau đây chuyển con trỏ chuột đến trang tiếp ngay sau trang hiện tại?
+A) 	PageDown
+B)	Ctrl+Down Arrow
+C) 	Ctrl+Home
+D)	Home
+Đáp án 	A
+Câu 5	Phím tắt hoặc tổ hợp phím nào sau đây giúp chuyển con trỏ chuột đến đoạn văn bản tiếp theo bên dưới?
+A) 	PageDown
+B)	Ctrl+Down Arrow
+C) 	Ctrl+Home
+D)	Home
+Đáp án 	B
+Câu 6	Phím nào sau đây sử dụng để chọn các văn bản không liên tiếp?
+A) 	Shift
+B)	Alt
+C) 	Fn
+D)	Ctrl
+Đáp án 	D
+Câu 7	Phím nào sau đây sử dụng để chọn các văn bản liên tiếp?
+A) 	Shift
+B)	Alt
+C) 	Fn
+D)	Ctrl
+Đáp án 	A
+Câu 8	Điều gì được thể hiện khi biểu tượng con trỏ chuột như hình dưới đây?
+ 
+A) 	Cho phép đánh chèn nội dung văn bản mới vào tài liệu tại vị trí đang chọn
+B)	Nội dung văn bản trong bộ nhớ tạm được dán tại vị trí con trỏ chuột
+C) 	Con trỏ chuột chọn và cho phép xóa dữ liệu đang chọn
+D)	Con trỏ chuột trong vùng Thanh lựa chọn (Selection Bar) và cho phép chọn một khối văn bản
+Đáp án 	D
+Câu 9	Đâu là tên mở rộng định danh của tài liệu Word 2010?
+A) 	.doc
+B)	.pdx
+C) 	.docx
+D)	.pdf
+Đáp án 	C
+Câu 10	Lựa chọn tổ hợp phím tắt nào để căn lề giữa cho văn bản?
+A) 	Ctrl + E
+B)	Ctrl + F
+C) 	Ctrl + R
+D)	Ctrl + L
+Đáp án 	A
+Câu 11	Chức năng của Margins trong thực đơn Page Layout là gì?
+A) 	Chọn khổ giấy
+B)	Định dạng lề giấy
+C) 	Chọn chiều trang giấy
+D)	Chọn hướng giấy
+Đáp án 	B
+Câu 12	Trong Microsoft Word, hộp thoại Paragraph có chức năng gì?   
+A) 	Bôi đen đoạn văn bản cần định dạng
+B)	Mở hộp thoại định dạng Font chữ.
+C) 	Điều chỉnh khoảng cách giữa các đoạn, các dòng trên văn bản.
+D)	Gạch chân dưới chân các ký tự
+Đáp án 	C
+Câu 13	Lệnh dán tất cả (Paste All) làm việc từ bộ nhớ tạm của Microsoft Word thực hiện như thế nào?
+A) 	Áp dụng tập hợp các định dạng của tất cả các đối tượng trong bộ nhớ tạm tới các văn bản được lựa chọn
+B)	Làm trống bộ nhớ tạm
+C) 	Dán tất cả mọi thứ trong bộ nhớ tạm theo thứ tự bạn thu thập được chúng
+D)	Dán tất cả mọi thứ trong bộ nhớ tạm trong vị trí hiện tại nhưng chỉ như văn bản gốc
+Đáp án 	C
+Câu 14	Chuyện gì xảy ra khi người dùng thay đổi kích thước phông chữ?
+A) 	Ký tự chỉ điều chỉnh chiều cao
+B)	Thêm khoảng trống vào giữa các ký tự để phù hợp với kích thước font chữ mới
+C) 	Ký tự được điều chỉnh cả chiều cao và chiều rộng
+D)	Ký tự chỉ điều chỉnh chiều rộng
+Đáp án 	C
+Câu 15	Cho đoạn văn bản được đinh dạng như sau. Hãy cho biết đoạn văn bản được định dạng theo kiểu gì?
+ 
+A) 	Đoạn văn bản được căn đều hai bên
+B)	Đoạn văn bản được căn đều hai bên, tên riêng được in đậm
+C) 	Tên riêng được viết hoa, in đậm
+D)	Tên riêng được viết hoa
+Đáp án 	A
+Câu 16	Hãy cho biết biểu tượng sau tương ứng với kiểu điều chỉnh người dùng tab nào?
+ 
+A) 	Left tab
+B)	Right tab
+C) 	Center tab
+D)	Decimal tab
+Đáp án 	A
+Câu 17	Hãy cho biết biểu tượng sau tương ứng với kiểu điều chỉnh người dùng tab nào?
+ 
+A) 	Left tab
+B)	Right tab
+C) 	Center tab
+D)	Decimal tab
+Đáp án 	C
+Câu 18	Hãy cho biết biểu tượng sau tương ứng với kiểu điều chỉnh người dùng tab nào?
+ 
+A) 	Left tab
+B)	Right tab
+C) 	Center tab
+D)	Decimal tab
+Đáp án 	B
+Câu 19	Hãy cho biết biểu tượng sau tương ứng với kiểu điều chỉnh người dùng tab nào?
+ 
+A) 	Left tab
+B)	Right tab
+C) 	Center tab
+D)	Decimal tab
+Đáp án 	D
+Câu 20	Hãy cho biết biểu tượng sau tương ứng với kiểu điều chỉnh người dùng tab nào?
+ 
+A) 	Left tab
+B)	Right tab
+C) 	Bar tab
+D)	Decimal tab
+Đáp án 	C
+Câu 21	Hãy cho biết lí do bạn muốn tùy chỉnh kiểu biểu tượng liệt kê danh sách (bullet style)?
+A) 	Để thay đổi kiểu liệt kê từ dạng số sang dạng biểu tượng
+B)	Để đánh thụt vào đầu dòng so với lề trái
+C) 	Để thay đổi kiểu liệt kê từ dạng biểu tượng sang kiểu số
+D)	Để tạo ra một cách nhìn khác cho tài liệu
+Đáp án 	D
+Câu 22	Lựa chọn nào sau đây dùng thay đổi khoảng cách giữa các dòng văn bản?
+A) 	Paragraph spacing
+B)	Spacing Before
+C) 	Spacing After
+D)	Line spacing
+Đáp án 	D
+Câu 23	Chức năng nào sau đây bạn có thể sử dụng khi cần định dạng một vài khối văn bản, cách chia sẻ các lựa chọn định dạng tương tự?
+A) 	Copy and Paste
+B)	Font dialog box
+C) 	Styles
+D)	Paste and Cut
+Đáp án 	C
+Câu 24	Lựa chọn nào sau đây cho phép bỏ qua các ký tự tìm kiếm, nếu ký tự tìm kiếm là một phần của một từ?
+ 
+A) 	Find whole words only
+B)	Use wildcards
+C) 	Sounds like (English)
+D)	Find all word forms (English)
+Đáp án 	A
+Câu 25	Chức năng nào quyết định kích thước trang giấy mặc định trong hệ thống?
+A) 	Page Layout
+B)	Word Options/ Advanced
+C) 	Printer settings
+D)	Language and Regional settings for your system
+Đáp án 	A
+Câu 26	Mục đích của việc thiết lập lề giấy là gì?
+A) 	Để xác định khoảng cách giữa các cạnh của giấy và phần văn bản in
+B)	Để thay đổi hướng văn bản trên trang
+C) 	Để xác định các loại máy in đã cài đặt trên hệ thống
+D)	Để tập trung tất cả các dòng văn bản theo chiều ngang
+Đáp án 	A
+Câu 27	Phím tắt hoặc tổ hợp phím nào sau đây dùng để chèn ngắt một trang cứng?
+A) 	Enter
+B)	Ctrl+Enter
+C) 	Ctrl+Shift+Enter
+D)	Shift+Enter
+Đáp án 	B 
+Câu 28	Thẻ nào trong Ribbon giúp bạn làm việc với các số trang?
+A) 	Insert
+B)	View
+C) 	Reference
+D)	Page Layout
+Đáp án 	A
+Câu 29	Thẻ nào trong Ribbon giúp bạn làm việc với phần mục lục?
+A) 	Insert
+B)	View
+C) 	Reference
+D)	Page Layout
+Đáp án 	C
+Câu 30	Thẻ nào trong Ribbon giúp bạn chia tài liệu thành nhiều cột khác nhau?
+A) 	Insert
+B)	View
+C) 	Reference
+D)	Page Layout
+Đáp án 	D
+Câu 31	Cách hiển thị nào sau đây hiển thị các cột của văn bản như một cột, cho phép bạn tập trung chỉnh sửa các văn bản thay vì cách bố trí tài liệu?
+A) 	Full Screen Reading
+B)	Print Layout
+C) 	Draft
+D)	Normal
+Đáp án 	C
+Câu 32	Hãy cho biết lựa chọn nào cho phép bạn in các trang cụ thể?
+ 
+A) 	Printer Properties
+B)	Print All Pages
+C) 	Pages
+D)	Print One Sided
+Đáp án 	C
+Câu 33	Một đối tượng được chọn trong tài liệu sẽ có biểu hiện như thế nào?
+A) 	Các đối tượng xuất hiện trong cửa sổ riêng của nó để chỉnh sửa
+B)	Các đối tượng thay đổi sang màu đen và màu trắng nếu nó có màu
+C) 	Xuất hiện vùng chọn có viền xung quanh đối tượng
+D)	Đối tượng được làm nổi bật như khi lựa chọn văn bản
+Đáp án 	C
+Câu 34	Chọn thẻ Ribbon để thêm một đối tượng vào tài liệu?
+A) 	Home
+B)	Insert
+C) 	Page Layout
+D)	References
+Đáp án 	B
+Câu 35	Chọn chức năng để điều hướng văn bản xung quanh bức tranh?
+ 
+A) 	Position
+B)	Wrap Text
+C) 	Align
+D)	Rotate
+Đáp án 	B
+Câu 36	Tùy chọn nào trong Microsoft Word cho phép người dùng tự động tạo ra một bảng?
+A) 	Insert\ Tables\ Draw Table
+B)	Insert\ Tables \ kéo trong bảng để xác định các hàng và cột
+C) 	Insert\ Tables \ Table \Insert Table...
+D)	Insert\ Tables \Quick Tables
+Đáp án 	C 
+Câu 37	Chọn lý do tại sao người dùng nên chỉ định dòng tiêu đề cho bảng dữ liệu? (Chọn 2)
+A) 	Để hiển thị tên của từng cột khi lựa chọn thứ tự sắp xếp
+B)	Để thêm một đường phân cách giữa các tiêu đề hàng và dữ liệu
+C) 	Để thêm một đường phân cách giữa các tiêu đề cột và dữ liệu
+D)	Để không bao gồm hàng tiêu đề cột trong sắp xếp
+Đáp án 	A D
+Câu 38	Sử dụng thẻ nào để thêm lời ghi chú vào tài liệu?
+A) 	Home
+B)	Insert
+C) 	References
+D)	Review
+Đáp án 	D
+Câu 39	Làm thế nào để tạo ra một bản sao của chỉ phần đánh dấu (markup) trong tài liệu?
+A) 	Sử dụng danh sách lệnh Markup từ tùy chọn Print All Pages
+B)	In toàn bộ tài liệu
+C) 	Thay đổi cách hiển thị tài liệu tới cuối cùng và sau đó in tài liệu
+D)	Sử dụng tùy chọn Print từ Reviewing Pane
+Đáp án 	A
+Câu 40	Để đưa con trỏ nhập về cuối dòng hiện tại, nhấn phím hoặc tổ hợp phím nào?
+A) 	Enter
+B)	End
+C) 	Home
+D)	Ctrl+End
+Đáp án 	B
+Câu 41	Để chọn toàn bộ văn bản, nhấn tổ hợp phím nào?
+A) 	Ctrl+S
+B)	Ctrl+A
+C) 	Alt+B
+D)	Crtl+Alt+A
+Đáp án 	B
+Câu 42	Để lựa chọn một khối chữ nhật bất kỳ, người dùng đặt con trỏ tại vị trí phía trên bên trái, sau đó nhấn tổ hợp phím nào?
+A) 	Ctrl+A
+B)	Ctrl+Shift+A
+C) 	Ctrl+Shift+F8
+D)	Ctrl+Shift+C
+Đáp án 	C
+Câu 43	Dấu chấm phẩy (;) có công dụng như thế nào?
+A) 	Để đóng khung những chữ hay mệnh đề có mục đích giải nghĩa hay nhấn mạnh cần được lưu ý.
+B)	Dùng để phân cách giữa các câu, không được dùng đề phân cách các thành phần trong câu.
+C) 	Dùng để chia một câu dài thành nhiều thành phần câu, mỗi phần câu đã diễn hết một ý, nhưng những ý này có liên quan đến nhau
+D)	Dùng để báo hiệu lời trích dẫn, hoặc câu văn có tính liệt kê trong nội dung diễn đạt.
+Đáp án 	C
+Câu 44	Để ẩn/hiển thị thanh Ribbon, có thể sử dụng cách nào: 
+A) 	Nhấn chuột phải lên Người dùng bất kỳ hoặc lên vùng trống trên thanh menu và chọn Minimize the Ribbon.
+B)	Giữ Ctrl và nhấn phím F1 để ẩn hoặc hiển thị
+C) 	Nhấn Alt+F1
+D)	Nhấn Shirt +F1
+Đáp án 	AB
+Câu 45	Để lưu mới một tập tin văn bản người dùng có thể làm cách nào? (Chọn 3 đáp án)
+A) 	Chọn vào biểu tượng  trên góc trái của cửa sổ Word
+B)	Nhấn tổ hợp phím Ctrl + S
+C) 	Chọn vào thẻ File, chọn lệnh Save
+D)	Chọn biểu tượng   trên thanh công cụ
+Đáp án 	ABC
+Câu 46	Muốn chèn một hình ảnh từ một thư mục có sẵn trong máy tính vào Microsoft Word người dùng chọn cách nào sau đây?
+A) 	Insert\Picture
+B)	Insert\Clip Art
+C) 	Insert\ Shapes\Picture
+D)	View\Picture
+Đáp án 	A
+Câu 47	Hiển thị thước theo chiều ngang và dọc văn bản trong Microsoft Word. Người dùng có thể thực hiện bằng cách nào?
+A) 	Microsoft Office Button/Word Options/Display/Ruler.
+B)	Insert/Ruler.
+C) 	View/Ruler.
+D)	Review/Ruler.
+Đáp án 	C
+Câu 48	Khi soạn thảo văn bản, để khai báo thời gian tự lưu văn bản, người dùng sử dụng tùy chọn nào sau đây?
+ 
+A) 	General
+B)	Display
+C) 	Proofing
+D)	Save
+Đáp án 	D
+Câu 49	Khi định dạng văn bản, muốn hiển thị thanh thước đo dạng Centimeters, người dùng sử dụng tùy chọn nào sau đây?
+ 
+A) 	General
+B)	Display
+C) 	Proofing
+D)	Advanced
+Đáp án 	D
+Câu 50	Sử dụng phím tắt nào sau đây để tạo một tài liệu trắng mới?
+A) 	Ctrl+B
+B)	Ctrl+N
+C) 	Shift+N
+D)	F8
+Đáp án 	B
+Câu 51	Sử dụng phím tắt nào sau đây để hiển thị hộp thoại Font?
+A) 	Shift+F5
+B)	F8
+C) 	F4
+D)	Ctrl+D
+Đáp án 	D
+Câu 52	Chọn thẻ nào để tạo được các đường viền như hình vẽ trong word?
+ 
+
+A) 	Insert
+B)	Page Layout
+C) 	View
+D)	Review
+Đáp án 	B
+Câu 53	Để tạo chữ nghệ thuật, lựa chọn tùy chọn nào sau đây?
+ 
+A) 	Text Box
+B)	Quick Parts
+C) 	WordArt
+D)	Drop Cap
+Đáp án 	C
+Câu 54	Muốn chèn số trang vào vị trí giữa của tiêu đề dưới của tài liệu, sử dụng tùy chọn nào sau đây?
+ 
+A) 	Links
+B)	Header
+C) 	Footer
+D)	Page Number
+Đáp án 	D
+Câu 55	Trong phiên bản Microsoft Word 2010 người dùng không thể thực hiện được việc nào?
+A) 	Vẽ bảng biểu trong văn bản
+B)	Chèn ảnh vào trang văn bản
+C) 	Sao chép 1 đoạn văn bản và thực hiện dán nhiều lần để tạo ra nhiều đoạn văn bản mà không phải nhập lại
+D)	Kiểm tra lỗi chính tả tiếng Việt.
+Đáp án 	D
+Câu 56	Chọn phát biểu sai:
+A) 	Khi bạn nhấn chọn xong vị trí số trang cần hiển thị trên văn bản, khung soạn thảo số trang sẽ hiển thị tương tự như khung tiêu đề (Header and Footer). Bạn có thể thay đổi hoặc định dạng lại ký tự trong khung này tương tự như khung tiêu đề. 
+B)	Trong khi chọn header and footer mục Header Position from Top: Không cho phép thay đổi giá trị để định khoảng cách giữa dòng trên cùng đầu tiên của trang văn bản so với tiêu đề trên
+C) 	Office chỉ cho phép chọn các định dạng header and footer có sẵn
+D)	Go to Footer: di chuyển đến tiêu đề dưới để hiệu chỉnh, nếu tiêu đề dưới đang được hiệu chỉnh thì biểu tượng lệnh này sẽ ẩn
+Đáp án 	C
+Câu 57	Muốn tạo được một chữ có dạng như sau : Word  thì chọn mục nào sau khi chọn hộp thoại Font?
+ 
+A) 	Strikethrough
+B)	Double Strikethrough
+C) 	Shadow
+D)	Single
+Đáp án 	B
+Câu 58	Muốn đặt tiêu đề cho các trang chẵn lẻ là khác nhau, người dùng sử dụng chức năng nào sau đây?
+A) 	Page Layout
+B)	File
+C) 	Insert
+D)	View
+Đáp án 	A
+Câu 59	Muốn định nghĩa các từ gõ tắt, người dùng sử dụng tùy chọn nào sau đây?
+ 
+A) 	General
+B)	Display
+C) 	Proofing
+D)	Advanced
+Đáp án 	C
+Câu 60	Đối với các máy in không in được 2 mặt, muốn in các trang chẵn trước, trang lẻ sau hoặc ngược lại. Lựa chọn mục nào sau đây?
+ 
+A) 	Print All Pages
+B)	Print One Sided
+C) 	Collated
+D)	Portrait Orientation
+Đáp án 	A
+Câu 61	Trong soạn thảo văn bản với Microsoft Word, muốn tạo ký tự to đầu dòng của đoạn văn, người dùng thực hiện trong thẻ nào sau đây?
+A) 	File
+B)	Insert
+C) 	Design
+D)	View
+Đáp án 	B
+Câu 62	Trong soạn thảo văn bản với Microsoft Word, muốn trình bày văn bản dạng cột (dạng thường thấy trên các trang báo và tạp chí), người dùng chọn thẻ nào sau đây?
+A) 	File
+B)	Insert
+C) 	Page Layout
+D)	View
+Đáp án 	C
+Câu 63	Người dùng gõ dòng chữ "Cộng hòa xã hội chủ nghĩa Việt Nam" bằng font chữ Times New Roman, Unicode. Sau đó muốn chuyển sang font .VN times mà các chữ đó vẫn đọc được bình thường thì dùng cách nào?
+A) 	Người dùng có thể chuyển sang font .Vn times bằng cách bôi đen dòng chữ trên và lựa chọn .Vn times trên thanh công cụ, các chữ đó vẫn đọc bình thường
+B)	Người dùng có thể nhấn chuột vào nút Format rồi chọn Font để đổi sang font .Vn times mà các chữ đó vẫn đọc được bình thường
+C) 	Để chuyển font mà vẫn đọc bình thường, bạn chỉ cần nhấn Format chọn Theme
+D)	Người dùng cần sử dụng một phần mềm cho phép thực hiện điều này, ví dụ như Vietkey Office hoặc Unikey
+Đáp án 	D
+Câu 64	Người dùng đang gõ văn bản và dưới chân những ký tự đang gõ xuất hiện các dấu xanh đỏ. Điều đó có ý nghĩa gì?
+A) 	Dấu xanh là biểu hiện của vấn đề chính tả, dấu đỏ là vấn đề ngữ pháp
+B)	Dấu xanh là do bạn đã dùng sai từ tiếng Anh, dấu đỏ là do bạn dùng sai quy tắc ngữ pháp
+C) 	Dấu xanh là do bạn gõ sai quy tắc ngữ pháp, dấu đỏ là do bạn gõ sai chính tả
+D)	Dấu xanh đỏ là do máy tính bị virus
+Đáp án 	C
+Câu 65	Để chọn một dòng trong một bảng biểu, người dùng cần phải làm gì?
+A) 	Nhấn đúp chuột vào vị trí bất kỳ của bảng đó
+B)	Nhấn chuột vào phía ngoài bên trái của dòng đó
+C) 	Nhấn chuột 3 lần vào một vị trí bất kỳ trong bảng
+D)	Nhấn chuột vào phía ngoài bên phải của dòng đó
+Đáp án 	B
+Câu 66	Trong soạn thảo với Microsoft Word, tổ hợp phím Ctrl - H có tác dụng gì?
+A) 	Tạo tệp văn bản mới	
+B)	Chức năng thay thế trong soạn thảo
+C) 	Định dạng chữ hoa	
+D)	Chức năng tìm kiếm văn bản
+Đáp án 	B
+Câu 67	Trong Microsoft Word, tổ hợp phím nào cho phép ngay lập tức đưa con trỏ về đầu dòng văn bản?
+A) 	Shift+Home	
+B)	Atl+Home
+C) 	Ctrl+Home	
+D)	Ctrl+Alt+Home
+Đáp án 	C
+Câu 68	Lựa chọn các phát biểu sai:
+A) 	Ctrl + ] và Ctrl + [: Tăng hoặc giảm kích cỡ chữ xuống 1 point
+B)	Ctrl + Shift + U: bật hoặc tắt nét gạch đơn dưới chữ 
+C) 	Ctrl + Shift + F3: đổi chữ in thành chữ thường và ngược lại
+D)	Ctrl + Space: trả về định dạng mặc định
+Đáp án 	B
+
+Câu 69	Trong soạn thảo với Microsoft Word, muốn chèn các kí tự đặc biệt vào văn bản, người dùng sử dụng tùy chọn nào sau đây?
+ 
+A) 	Signature Line
+B)	Object
+C) 	Equation
+D)	Symbol
+Đáp án 	D
+Câu 70	Trong soạn thảo với Microsoft Word, muốn chèn các kí hiệu toán học vào văn bản, người dùng sử dụng tùy chọn nào sau đây?
+ 
+A) 	Signature Line
+B)	Object
+C) 	Equation
+D)	Symbol
+Đáp án 	C
+Câu 71	Để có thể đánh được chỉ số dưới, ví dụ như hình minh họa người dùng cần phải làm như thế nào?
+ 
+A) 	Bôi đen số 2, nhấn tổ hợp phím (Ctrl = )
+B)	Bôi đen số 2, nhấn tổ hợp phím (Ctrl Shift =)
+C) 	Bôi đen số 2, nhấn tổ hợp phím (Ctrl Alt =)
+D)	Bôi đen số 2, nhấn tổ hợp phím (Alt shift =)
+Đáp án 	A
+Câu 72	Trong khi soạn thảo văn bản, nếu kết thúc 1 đoạn (Paragraph) và muốn sang 1 đoạn mới, người dùng sử dụng lựa chọn nào sau đây?
+A) 	Nhấn tổ hợp phím Ctrl + Enter	
+B)	Nhấn phím Enter
+C) 	Nhấn tổ hợp phím Shift + Enter	
+D)	Word tự động, không cần bấm phím
+Đáp án 	B
+Câu 73	Nút Format Painter có hình chổi quét   trên thanh công cụ Home người dùng có chức năng gì ?
+A) 	Đánh dấu văn bản
+B)	Sao chép định dạng 
+C) 	Thay đổi nền văn bản
+D)	Sao chép ký tự
+Đáp án 	B
+Câu 74	Khi soạn thảo văn bản có các ký tự mũi tên (tab) như hình minh hoạ, để làm ẩn các ký tự đặc biệt này, người dùng sử dụng biểu tượng nào sau đây?
+ 
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	D
+Câu 75	Trong soạn thảo văn bản, muốn chuyển toàn bộ văn bản thành chữ in hoa thì sử dụng biểu tượng nào sau đây?
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	C
+Câu 76	Trong soạn thảo văn bản, muốn chuyển toàn bộ văn bản thành chữ in thường thì sử dụng biểu tượng nào sau đây?
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	C
+Câu 77	Trong soạn thảo văn bản, muốn chuyển các chữ cái đầu mỗi câu trong văn bản thành chữ hoa thì sử dụng biểu tượng nào sau đây?
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	C
+Câu 78	Trong soạn thảo văn bản, muốn chèn tiêu đề đầu mỗi trang người dùng sử dụng lựa chọn nào sau đây?
+A) 	Insert\Links
+B)	Insert\Header
+C) 	Insert\Footer
+D)	Insert\Page Number
+Đáp án 	B
+Câu 79	Trong soạn thảo văn bản, muốn chèn tiêu đề cuối mỗi trang người dùng sử dụng lựa chọn nào sau đây?
+A) 	Insert\Links
+B)	Insert\Header
+C) 	Insert\Footer
+D)	Insert\Page Number
+Đáp án 	C
+Câu 80	Để dãn khoảng cách giữa các dòng cho một đoạn văn bản, trước khi chọn hộp thoại Paragraph trong Người dùng Home, người dùng phải thực hiện thao tác nào?
+A) 	Đưa con trỏ về đầu dòng văn bản
+B)	Chọn đoạn văn bản
+C) 	Đưa con trỏ về cuối trang văn bản
+D)	Chọn toàn bộ văn bản
+Đáp án 	B
+Câu 81	Để chọn một câu trong văn bản người dùng lựa chọn thao tác nào sau đây?
+A) 	Nhấn phím Ctrl và nhấn chuột tại một ký tự bất kỳ của câu
+B)	Nhấn phím Ctrl và nhấn chuột vào khoảng trống bên trái của dòng bất kỳ
+C) 	Nhấn phím Ctrl và nhấn chuột vào khoảng trống bên phải của dòng bất kỳ
+D)	Nhấn đúp chuột vào khoảng trống bên trái của dòng bất kỳ
+Đáp án 	A
+Câu 82	Để chọn một đoạn văn bản người dùng lựa chọn thao tác nào sau đây?
+A) 	Nhấn đúp chuột vào khoảng trống bên phải của dòng bất kỳ
+B)	Nhấn phím Ctrl và nhấn chuột tại một ký tự bất kỳ của câu
+C) 	Nhấn phím Ctrl và nhấn chuột vào khoảng trống bên trái của dòng bất kỳ
+D)	Nhấn đúp chuột vào khoảng trống bên trái của dòng lựa chọn
+Đáp án 	D
+Câu 83	Văn bản hành chính được trình bày trên khổ giấy A4. Đối với trang mặt trước lề được xác định đúng sẽ là như thế nào? (đơn vị tính là mm)
+A) 	Lề trên: 20-25, 
+Lề dưới: 20-25,
+Lề trái: 30-35,
+Lề phải: 15-20
+B)	Lề trên: 25-30, 
+Lề dưới: 25-30,
+Lề trái: 30-35,
+Lề phải: 15-20
+C) 	Lề trên: 15-20, 
+Lề dưới: 15-20,
+Lề trái: 30-35,
+Lề phải: 15-20
+D)	Lề trên: 20-25, 
+Lề dưới: 15-20,
+Lề trái: 30-35,
+Lề phải: 20-25
+Đáp án 	A
+Câu 84	Để lưu văn bản dưới dạng một tệp mẫu để có thể sử dụng lại nhiều lần thì tệp đó có phần mở rộng là gì?
+A) 	*.BAK
+B)	*.DOCX
+C) 	*.RTF
+D)	*.DOTX
+Đáp án 	D
+Câu 85	Để xóa một hàng hay một cột khỏi bảng thì lựa chọn nào là đúng sau khi đã chọn 1 dòng hoặc 1 cột?
+A) 	Nhấn phím Delete trên bàn phím
+B)	Chọn Delete trên nhóm lệnh Layout
+C) 	Chọn Delete trên nhóm lệnh View
+D)	Chọn Delete trên nhóm lệnh Home
+Đáp án 	B
+Câu 86	Làm thế nào để tách 1 bảng thành 2 bảng con có số cột bằng bảng cũ và tổng số hàng bằng bảng cũ?
+A) 	Chọn Split Table trên nhóm lệnh Layout
+B)	Chọn Split Table trên nhóm lệnh Design
+C) 	Chọn Split Row trên nhóm lệnh Layout
+D)	Không thể làm được như vậy
+Đáp án 	A
+
+Câu 87	Lựa chọn các đáp án đúng trong các phát biểu sau:
+A) 	Trong Microsoft Word cho phép chèn công thức toán học vào một bảng giống như trong môi trường Microsoft Excel.
+B)	Trong Microsoft Word chỉ cho phép chèn các hình ảnh, ký tự
+C) 	Trong Microsoft Word không cho phép chèn các hình ảnh, ký tự
+D)	Cả ba đáp án đều sai
+Đáp án 	A
+Câu 88	Trong soạn thảo với Microsoft Word, muốn chuyển đổi giữa hai chế độ gõ: chế độ gõ chèn và chế độ gõ đè; người dùng bấm phím gì?
+A) 	Insert          
+B)	Tab              
+C) 	Del	
+D)	CapsLock
+Đáp án 	A
+Câu 89	Làm cách nào để chuyển dữ liệu từ dạng bảng sang văn bản sau khi đã chọn bảng, người dùng chọn thẻ nào sau đây?
+A) 	Insert
+B)	Page Layout
+C) 	Design
+D)	Layout
+Đáp án 	D
+Câu 90	Lựa chọn vùng nào để thay đổi màu sắc, kích cỡ các đường viền của bảng trong Microsoft Word?
+A) 	Nhóm lệnh Home
+B)	Nhóm lệnh View
+C) 	Nhóm lệnh Design
+D)	Nhóm lệnh Layout
+Đáp án 	C
+Câu 91	Cho biết phát biểu nào đưới đây là sai:
+A) 	Nhấn Ctrl+C tương đương với nhấn nút Copy trên nhóm lệnh Home
+B)	Nhấn Ctrl+V tương đương với nhấn nút Paste trên nhóm lệnh Home
+C) 	Nhấn Ctrl+X tương đương với nhấn nút Cut trên nhóm lệnh Home
+D)	Nhấn Ctrl+P tương đương với nhấn nút Print trên nhóm lệnh Home
+Đáp án 	D
+Câu 92	Muốn sao chép định dạng của một dòng văn bản nào đó, người dùng kéo chọn dòng đó và lựa chọn lệnh nào sau đây?
+A) 	 
+B)	 
+C) 	 
+D)	 
+Đáp án 	D
+Câu 93	Để định dạng đường viền cho một bảng thì thực hiện trên nhóm lệnh nào?
+A) 	Home
+B)	Layout
+C) 	Design
+D)	View
+Đáp án 	C
+Câu 94	Trên hình vẽ, muốn thay đổi danh sách đang được bôi đen thành danh sách đánh số thứ tự, nhấn vào menu nào để có thể truy xuất đến chức năng mong muốn?
+ 
+A) 	Home
+B)	View
+C) 	Design
+D)	Layout
+Đáp án 	A
+Câu 95	Khi soạn thảo văn bản có dạng như hình minh hoạ, để làm ẩn các ký tự đặc biệt, lựa chọn đúng là:
+ 
+A) 	Trong Word Options\Display huỷ bỏ việc chọn mục Spaces
+B)	Trong Word Options\Display\View huỷ bỏ việc chọn mục Tab Characters
+C) 	Trong Word Options\Display\View huỷ bỏ việc chọn mục Hidden text
+D)	Trong Word Options\Display huỷ bỏ việc chọn mục Paragraph marks
+Đáp án 	D
+Câu 96	Chức năng Mirror margins trong Page setup\Margins dùng để làm gì?
+A) 	In hai trang trong một mặt giấy
+B)	In tài liệu theo mặt đối xứng của giấy
+C) 	Định dạng trang tài liệu theo chuẩn chung
+D)	Ngắt một trang tài liệu
+Đáp án 	B
+Câu 97	Khi bạn muốn in hai mặt của một tờ giấy, bạn sử dụng lựa chọn nào sau đây?
+ 
+A) 	Normal
+B)	Mirror margins
+C) 	2 pages per sheet
+D)	Book fold
+Đáp án 	B
+Câu 98	Trong soạn thảo Microsoft Word, muốn trình bày văn bản trong khổ giấy theo hướng ngang người dùng chọn mục nào sau đây?
+A) 	Portrait         
+B)	Right            
+C) 	Left	
+D)	Landscape
+Đáp án 	D
+Câu 99	Để chèn ngắt trang trong Microsoft Word người dùng chọn thẻ nào sau đây?
+A) 	Insert
+B)	Design
+C) 	View
+D)	Page Layout
+Đáp án 	A
+Câu 100	Muốn xem các trang khác nhau của một tài liệu trên một màn hình, người dùng chọn các thẻ nào?
+A) 	View
+B)	Insert
+C) 	Review
+D)	Page Layout
+Đáp án 	A
+Câu 101	Trong Microsoft Word hỗ trợ sao lưu văn bản đang soạn thành các định dạng nào?
+A) 	*.docx,*.txt và *.exe
+B)	*.docx, *.htm và *.zip
+C) 	*.docx, *.dotx, *.htm, *.txt
+D)	*.docx, *.avi, *.mpeg và *.dat
+Đáp án 	C
+Câu 102	Khi soạn thảo văn bản trong Microsoft Word, muốn di chuyển từ 1 ô này sang ô kế tiếp về bên phải của một bảng (Table) người dùng bấm phím gì?  
+A) 	Alt+Tab         
+B)	Ctrl           
+C) 	Enter   
+D)	Tab
+Đáp án 	D
+Câu 103	Theo hình minh hoạ, bạn muốn làm cho dãy chữ cái các dòng đang chọn được đánh lại bắt đầu từ chữ cái a người dùng chọn mục số mấy?
+ 
+ 
+A) 	Số 1
+B)	Số 2
+C) 	Số 3
+D)	Số 1 và số 3
+Đáp án 	B
+Câu 104	Muốn thực hiện cắt bớt các vùng trắng xung quanh một bức ảnh trong Microsoft Word người dùng chọn thẻ nào sau đây?
+A) 	Insert
+B)	Format
+C) 	Design
+D)	Layout
+Đáp án 	B
+Câu 105	Muốn thực hiện chèn một hình ảnh có sẵn trong máy tính vào văn bản người dùng sử dụng tùy chọn nào sau đây?
+A) 	ClipArt
+B)	Picture
+C) 	Shapes
+D)	Chart
+Đáp án 	B
+Câu 106	Muốn thực hiện chèn một biểu tượng có sẵn trong Office vào văn bản người dùng sử dụng tùy chọn nào sau đây?
+A) 	ClipArt
+B)	Picture
+C) 	Shapes
+D)	Chart
+Đáp án 	A
+Câu 107	Muốn thực hiện chèn một hình tròn vào văn bản người dùng sử dụng tùy chọn nào sau đây?
+A) 	ClipArt
+B)	Picture
+C) 	Shapes
+D)	Chart
+Đáp án 	C
+Câu 108	Muốn thực hiện chèn một biểu đồ vào văn bản người dùng sử dụng tùy chọn nào sau đây?
+A) 	Clip Art
+B)	Picture
+C) 	Shapes
+D)	Chart
+Đáp án 	D
+Câu 109	Muốn chèn chữ nghệ thuật (WordArt) vào văn bản người dùng sử dụng nhóm lệnh nào trong thẻ Insert?
+A) 	Tables
+B)	Illustrations
+C) 	Text
+D)	Symbols
+Đáp án 	C
+Câu 110	Muốn chèn một công thức toán học vào văn bản người dùng sử dụng nhóm lệnh nào trong thẻ Insert?
+A) 	Tables
+B)	Illustrations
+C) 	Text
+D)	Symbols
+Đáp án 	D
+Câu 111	Lựa chọn phát biểu sai trong các phát biểu sau:
+A) 	Trong Microsoft Word cho phép gõ tắt để thay thế cho một nhóm các từ dài trong văn bản
+B)	Trong Microsoft Word cho phép kiểm tra và thay thế các lỗi chính tả
+C) 	Trong Microsoft Word cho phép bạn thống kê được các thông tin về ký tự, từ, đoạn, trang trên một tập tin tài liệu
+D)	Trong Microsoft Word không cho phép kiểm tra và thay thế các lỗi chính tả
+Đáp án 	D
+Câu 112	Muốn đánh chỉ mục các đoạn văn bản, người dùng sử lựa chọn nhóm thẻ nào sau đây?
+A) 	Home
+B)	Insert
+C) 	Page Layout
+D)	Design
+Đáp án 	A
+Câu 113	Trong một văn bản có 2 trang khổ A4, yêu cầu trang 1 đặt khổ giấy A4, trang 2 khổ A3. Vậy người dùng phải thao tác như thế nào?
+A) 	Đưa con trỏ tại đầu dòng đầu tiên của trang 2. Sau đó chọn trên nhóm lệnh Page layout\Page setup\Paper size\chọn khổ giấy A3 và chọn This point Forward tại mục Apply to
+B)	Đưa con trỏ tại đầu dòng đầu tiên của trang 1. Sau đó chọn trên nhóm lệnh page Layout \Page setup\Paper size\chọn khổ giấy A3 và chọn This section tại mục Apply to
+C) 	Chọn Page setup\Paper size\chọn khổ giấy A3
+D)	Đưa con trỏ tại đầu dòng đầu tiên của trang 2 chọn lệnh in.
+Đáp án 	A
+Câu 114	Một văn bản có 3 trang khổ A4 đang để hướng giấy dọc. Yêu cầu thay đổi trang 1,3 vẫn là hướng giấy dọc, trang 2 là hướng giấy ngang. Ngoài yêu cầu chọn nội dung tại trang 2, người dùng phải sử dụng lựa chọn nào trong mục Apply to?
+ 
+ 
+
+A) 	Selected sections
+B)	Selected text
+C) 	Whole document
+D)	Set As Default
+Đáp án 	B
+Câu 115	Một ai đó đã cố tình xoá nội dung của một tệp đã đặt mật khẩu nhưng không thể xoá được, và xoá đến đâu thì dòng chữ được đổi màu đến đó và xuất hiện một đường liền gạch xuyên qua như hình minh hoạ. Làm thế nào để mất đường đó sau khi đã gỡ bỏ mật khẩu?
+ 
+A) 	Trên nhóm lệnh View chọn trong mục Accept
+B)	Trên nhóm lệnh Layout  chọn mục Accept or Reject changes...
+C) 	Trên nhóm lệnh Review chọn trong mục Accept
+D)	Không thể làm mất được các đường đó
+Đáp án 	B
+Câu 116	Cho một bảng danh sách 200 sinh viên gồm có tiêu đề TT, Họ tên, lớp...Muốn có tiêu đề các trang sau lặp lại như trang đầu tiên mà không cần cần lệnh copy tiêu đề đó, thì người dùng làm thế nào?
+A) 	Insert\ Repeat Header Rows
+B)	Page Layout\ Repeat Header Rows
+C) 	Design\ Repeat Header Rows
+D)	Layout\ Repeat Header Rows
+Đáp án 	D
+Câu 117	Để có vị trí bảng như hình minh hoạ, người dùng vào đâu sau khi nhấn chuột phải và chọn Table Properties:
+ 
+A) 	Table Properties... chọn mục Table
+B)	Table Properties... chọn mục Row
+C) 	Table Properties... chọn mục Cell
+D)	Table Properties... chọn mục Column
+Đáp án 	A
+Câu 118	Muốn chèn một ghi chú ở cuối trang người dùng lựa chọn thao tác nào sau đây?
+A) 	Trên nhóm lệnh Insert/Comment
+B)	Trên nhóm lệnh Insert/Insert Footnote
+C) 	Trên nhóm lệnh References/Insert Comment
+D)	Trên nhóm lệnh References/ Insert Footnote
+Đáp án 	D
+Câu 119	Muốn xây dựng mục lục của tài liệu một cách tự động, dùng nhóm lệnh nào sau đây?
+A) 	Nhóm lệnh Home 
+B)	Nhóm lệnh References
+C) 	Nhóm lệnh View
+D)	Nhóm lệnh Review
+Đáp án 	B
+Câu 120	Muốn định dạng khoảng cách giữa đoạn được chọn với đoạn trước đó, người dùng sử dụng lựa chọn nào sau đây?
+ 
+A) 	Before
+B)	After
+C) 	Line spacing
+D)	Special
+Đáp án 	A
+Câu 121	Muốn định dạng khoảng cách giữa đoạn được chọn với đoạn sau, người dùng sử dụng lựa chọn nào sau đây?
+ 
+A) 	Before
+B)	After
+C) 	Line spacing
+D)	Special
+Đáp án 	B
+Câu 122	Muốn định dạng khoảng cách giữa các dòng văn bản trong một đoạn, người dùng sử dụng lựa chọn nào sau đây?
+ 
+A) 	Before
+B)	After
+C) 	Line spacing
+D)	Special
+Đáp án 	C
+Câu 123	Muốn định dạng khoảng cách giữa các dòng văn bản trong một đoạn là 2.5 pt, người dùng sử dụng lựa chọn nào sau đây?
+ 
+A) 	Double
+B)	At least
+C) 	Exactly
+D)	Multiple
+Đáp án 	D
+Câu 124	Trong khi đang soạn thảo văn bản trên Word bạn vô tình nhấn vào phím Insert trên bàn phím, điều gì sẽ xảy ra?
+A) 	Khi gõ các phím trên bàn phím thì văn bản tự động thêm các dấu chính tả phù hợp
+B)	Khi gõ các phím trên bàn phím thì văn bản tự động kiểm các dấu chính tả
+C) 	Khi gõ các phím trên bàn phím thì văn bản tự động bị xóa các chữ cái phía bên phải (nếu có)
+D)	Khi gõ các phím trên bàn phím thì văn bản tự động bị thêm các chữ cái phía bên phải (nếu có)
+Đáp án 	C
+Câu 125	Khi định dạng trang giấy trong thẻ Page Layout\ Page Setup, có hộp thoại như sau:
+ 
+Cho biết Whole document có nghĩa là gì?
+A) 	Áp dụng định dạng cho toàn bộ tài liệu
+B)	Áp dụng định dạng cho vùng hiện tại
+C) 	Áp dụng định dạng cho vùng hiện tại trở về sau
+D)	Áp dụng định dạng cho vùng văn bản được chọn
+Đáp án 	A
+Câu 126	Cho một danh sách khách mời trên file Excel, một văn bản nội dung mời trên file Word. Yêu cầu, bạn thực hiện một cách tự động công việc xuất ra giấy mời của từng khách tương ứng với danh sách đã cho. Bạn sử dụng thẻ nào sau đây ?
+A) 	Home
+B)	Insert
+C) 	Mailings
+D)	References
+Đáp án 	C
+Câu 127	Văn bản là gì? 
+A) 	Văn bản là phương tiện để ghi nhận những thông tin
+B)	Văn bản là phương tiện để truyền đạt các thông tin từ chủ thể này đến chủ thể khác
+C) 	Văn bản là phương tiện để truyền đạt bằng một ký hiệu hoặc bằng ngôn ngữ nhất định nào đó
+D)	Văn bản là phương tiện để ghi nhận những thông tin, truyền đạt các thông tin từ chủ thể này đến chủ thể khác bằng một ký hiệu hoặc bằng ngôn ngữ nhất định nào đó
+Đáp án 	D
+Câu 128	Để định dạng màu nền cho văn bản người dùng chọn thẻ nào sau đây?
+A) 	Home
+B)	Insert
+C) 	Page Layout
+D)	Design
+Đáp án 	C
+Câu 129	Thể thức văn bản là gì?
+A) 	Thể thức văn bản là toàn bộ các bộ phận cấu thành văn bản, nhằm đảm bảo cho văn bản có hiệu lực pháp lý và sử dụng được thuận lợi trong quá trình hoạt động các cơ quan. Thể thức  là đối tượng chủ yếu của những nghiên cứu về tiêu chuẩn hoá văn bản
+B)	Là cách thức trình bày văn bản
+C) 	Là toàn bộ nội dung văn bản được trình bày trên giấy
+D)	Là bố cục trình bày văn bản 
+Đáp án 	A
+Câu 130	Chức năng Delete entire row ở hộp hội thoại Delete Cell bên dưới có chức năng gì?
+ 
+A) 	Xóa một ô và dịch chuyển các ô bên phải sang ô vừa xóa.
+B)	Xóa một ô và dịch chuyển các ô phía dưới lên ô vừa xóa.
+C) 	Xóa dòng lựa chọn.
+D)	Xóa cột lựa chọn.
+Đáp án 	C
+Câu 131	Chức năng Delete entire column ở hộp hội thoại Delete Cell bên dưới có chức năng gì?
+ 
+A) 	Xóa một ô và dịch chuyển các ô bên phải sang ô vừa xóa.
+B)	Xóa một ô và dịch chuyển các ô phía dưới lên ô vừa xóa.
+C) 	Xóa dòng lựa chọn.
+D)	Xóa cột lựa chọn.
+Đáp án 	D
+Câu 132	Muốn thực hiện tách bảng dữ liệu hiện tại ra thành hai 2 bảng nhỏ, người dùng sử dụng nhóm lệnh nào trong thẻ Layout sau đây ?
+A) 	Table
+B)	Rows & Columns
+C) 	Merge
+D)	Data
+Đáp án 	C
+Câu 133	Muốn thực hiện gộp ô dữ liệu TT, Họ và tên theo hàng, Điểm toán theo cột như hình dưới, người dùng sử dụng nhóm lệnh nào trong thẻ Layout sau đây?
+ 
+A) 	Table
+B)	Rows & Columns
+C) 	Merge
+D)	Data
+Đáp án 	C
+Câu 134	Để thao tác đưa con trỏ đến ô tiếp trong ô bảng biểu, người dùng phím hoặc tổ hợp phím gì?
+A) 	Ctrl
+B)	Tab
+C) 	Shift
+D)	Ctrl + Tab
+Đáp án 	B
+Câu 135	Hộp hội thoại bên dưới có chức năng gì? 
+ 
+A) 	Tạo bảng biểu
+B)	Chia số cột
+C) 	Chia số hàng
+D)	Định dạng bảng
+Đáp án 	A
+Câu 136	Tổ hợp phím Ctrl + G có tác dụng gì?
+A) 	Tìm kiếm nhanh trong văn bản
+B)	Truy cập nhanh tới một trang văn bản
+C) 	Thay thế dữ liệu
+D)	Sao chép dữ liệu
+Đáp án 	B
+Câu 137	Ở bảng bên dưới là bảng chức năng của hộp hội thoại nào?
+ 
+
+A) 	Page Number.
+B)	Clip Art
+C) 	WordArt
+D)	Picture
+Đáp án 	C
+Câu 138	Bảng chức năng của hộp hội thoại Format picture có chức năng gì?
+ 
+A) 	Định dạng hình ảnh
+B)	Căn lề Font chữ
+C) 	Chèn số trang tự động
+D)	Tạo bảng biểu
+Đáp án 	A
+Câu 139	Bảng hội thoại Page number Format bên dưới có chức năng gì?
+ 
+A) 	Định dạng hình ảnh
+B)	Căn lề Font chữ
+C) 	Định dạng số trang bắt đầu
+D)	Tạo bảng biểu
+Đáp án 	C
+Câu 140	Biểu tượng  có chức năng gì?   
+A) 	Sao chép văn bản
+B)	Cắt đối tượng được đánh dấu vào Clipboard
+C) 	Dán dữ liệu
+D)	Sao chép định dạng văn bản
+Đáp án 	B
+Câu 141	Định dạng Bullets and Numbering có tác dụng gì?   
+A) 	Chèn các ký tự không có trên bàn phím.
+B)	Căn lề trái, lề phải một đoạn văn bản
+C) 	Tạo các dòng kẻ gồm các ký hiệu dấu chấm(.), hay gọi là định vị bước nhảy của con trỏ trên dòng văn bản.
+D)	Tạo ra các số thứ tự, ký hiệu tự động ở đầu mỗi đoạn văn bản.
+Đáp án 	D
+Câu 142	Biểu tượng  có chức năng gì?   
+A) 	Sao chép đối tượng được đánh dấu vào Clipboard
+B)	Di chuyển văn bản
+C) 	Dán dữ liệu
+D)	Sao chép định dạng văn bản
+Đáp án 	A
+Câu 143	Biểu tượng  có chức năng gì?   
+A) 	Sao chép văn bản
+B)	Di chuyển văn bản
+C) 	Dán nội dung từ Clipboard vào vị trí soạn thảo
+D)	Sao chép định dạng văn bản
+Đáp án 	C
+Câu 144	Tổ hợp phím tắt nào sử dụng để đóng tài liệu đang mở?
+A) 	Ctrl + F4
+B)	Ctrl + F1
+C) 	Alt + F4
+D)	Alt + F1
+Đáp án 	C
+Câu 145	Tổ hợp phím tắt Ctrl + 2 có chức năng gì?
+A) 	Hủy bỏ thao tác vừa chọn
+B)	Điều chỉnh khoảng cách giữa các dòng trong cùng một đoạn là 1.5
+C) 	Điều chỉnh khoảng cách giữa các dòng trong cùng một đoạn là 1(Single)
+D)	Điều chỉnh khoảng cách giữa các dòng trong cùng một đoạn là 2(Double )
+Đáp án 	D
+Câu 146	Tổ hợp phím tắt Ctrl + 5 có chức năng gì?
+A) 	Hủy bỏ thao tác vừa chọn
+B)	Điều chỉnh khoảng cách giữa các dòng trong cùng một đoạn là 1.5
+C) 	Điều chỉnh khoảng cách giữa các dòng trong cùng một đoạn là 1(Single)
+D)	Điều chỉnh khoảng cách giữa các dòng trong cùng một đoạn là 2(Double )
+Đáp án 	B
+Câu 147	Tổ hợp phím tắt Ctrl + Shift + "=" có tác dụng gì?   
+A) 	Tạo chỉ số dưới
+B)	Tạo chỉ số trên.
+C) 	Căn phải
+D)	Căn trái
+Đáp án 	B
+Câu 148	Tổ hợp phím tắt Ctrl + " = " có tác dụng gì?   
+A) 	Tạo chỉ số dưới
+B)	Tạo chỉ số trên.
+C) 	Căn phải
+D)	Căn trái
+Đáp án 	A
+Câu 149	Tổ hợp phím tắt Ctrl + L có tác dụng gì?   
+A) 	Căn văn bản đều hai bên
+B)	Căn giữa cho văn bản
+C) 	Căn trái văn bản
+D)	Căn phải văn bản
+Đáp án 	C
+Câu 150	Tổ hợp phím tắt Ctrl + R có tác dụng gì?   
+A) 	Căn văn bản đều hai bên
+B)	Căn giữa cho văn bản
+C) 	Căn trái văn bản
+D)	Căn phải văn bản
+Đáp án 	D
+
+
+		
+

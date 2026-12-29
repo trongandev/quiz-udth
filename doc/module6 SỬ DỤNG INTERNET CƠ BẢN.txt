@@ -1,0 +1,901 @@
+Câu 1	Mạng Internet ra đời vào năm nào? 
+A) 	1965
+B)	1969
+C) 	1978
+D)	1984
+Đáp án 	B
+Câu 2	Dịch vụ Internet được chính thức cung cấp tại Việt Nam vào năm nào?
+A) 	1986
+B)	1990
+C) 	1997
+D)	2000
+Đáp án 	C
+Câu 3	Arpanet là gì?
+A) 	Tiền thân của Internet
+B)	Một chuẩn mạng cục bộ (LAN)
+C) 	Một chuẩn mạng diện rộng (MAN)
+D)	Mô hình phân tầng
+Đáp án 	A
+Câu 4	Ethernet là gì?
+A) 	Tiền thân của Internet
+B)	Một chuẩn mạng cục bộ (LAN)
+C) 	Một chuẩn mạng diện rộng (MAN)
+D)	Mô hình phân tầng
+Đáp án 	B
+Câu 5	Để 2 mạng có thể kết nối với nhau thì:
+A) 	Chỉ cần dùng 1 thiết bị để kết nối 2 mạng đó
+B)	Cần phải có các giao thức truyền tin như các ngôn ngữ để 2 mạng có thể trao đổi.
+C) 	Cần dùng 1 thiết bị để kết nối 2 mạng đó và phải có các giao thức truyền tin như các ngôn ngữ để 2 mạng có thể trao đổi.
+D)	Không thể kết nối 2 mạng
+Đáp án 	C
+Câu 6	Các quy tắc điều khiển, quản lý việc truyền thông máy tính được gọi là gì?
+A) 	Các vật mạng
+B)	Các giao thức mạng
+C) 	Các dịch vụ mạng
+D)	Các hệ điều hành mạng
+Đáp án 	B
+Câu 7	Thiết bị thường dùng để kết nối các mạng trên Internet?
+A) 	Router
+B)	Card mạng
+C) 	Cáp
+D)	HUB
+Đáp án 	A
+Câu 8	TCP/IP là gì?
+A) 	1 giao thức
+B)	1 bộ giao thức
+C) 	1 thiết bị mạng
+D)	1 phần mềm
+Đáp án 	C
+Câu 9	Bộ giao thức TCP\IP có mấy tầng?
+A) 	3 tầng
+B)	4 tầng
+C) 	5 tầng
+D)	7 tầng
+Đáp án 	B
+Câu 10	Mô hình OSI có mấy tầng?
+A) 	3 tầng
+B)	4 tầng
+C) 	5 tầng
+D)	7 tầng
+Đáp án 	D
+Câu 11	Bộ giao thức được dùng chủ yếu trên Internet?
+A) 	NETBEUI
+B)	IPX/SPX
+C) 	TCP/IP
+D)	ARPA
+Đáp án 	C
+Câu 12	Các tầng nào dưới đây không thuộc bộ giao thức TCP/IP? (chọn 2 đáp án)
+A) 	Tầng truy cập mạng
+B)	Tầng vật lý
+C) 	Tầng Internet
+D)	Tầng giao vận
+Đáp án 	BD
+Câu 13	Trong các thuật ngữ dưới, những thuật ngữ nào không chỉ bộ giao thức?
+A) 	TCP/IP
+B)	NetBEUI
+C) 	LAN/WAN
+D)	IPX/SPX
+Đáp án 	C
+Câu 14	Trong các thuật ngữ dưới đây, những thuật ngữ nào không chỉ dịch vụ Internet?
+A) 	WWW (World Wide Web)
+B)	Chat
+C) 	E-mail
+D)	TCP/IP (Transmission Control Protocol/Internet Protocol)
+Đáp án 	D
+Câu 15	Đâu là tên viết tắt đầy đủ của các nhà cung cấp dịch vụ Internet? (chọn 3 đáp án)
+A) 	IAP
+B)	ISP
+C) 	IIS
+D)	ICP
+Đáp án 	ABD
+Câu 16	Phương pháp kết nối Internet nào phổ biến nhất đối với người dùng riêng lẻ?
+A) 	Kết nối trực tiếp
+B)	Kết nối qua modem
+C) 	Kết nối thông qua 1 mạng cục bộ (LAN)
+D)	Kết nối qua card mạng
+Đáp án 	B
+Câu 17	Những cấu trúc địa chỉ IP nào dưới đây là đúng? (chọn 2 đáp án)
+A) 	10.16.200.300
+B)	192.168.1.0
+C) 	400.20.1.255
+D)	172.193.0.0
+Đáp án 	BD
+Câu 18	Mục đích chính của việc đưa ra tên miền?
+A) 	Dễ nhớ
+B)	Tên miền đẹp hơn địa chỉ IP
+C) 	Thiếu địa chỉ IP
+D)	Tên miền dễ xử lý bởi máy tính hơn
+Đáp án 	A
+Câu 19	Hệ thống tên miền được tổ chức theo?
+A) 	Mô hình ngang hàng
+B)	Mô hình phân cấp
+C) 	Không có tổ chức rõ ràng
+D)	Phân theo các lớp
+Đáp án 	B
+Câu 20	Internet Explorer là gì?
+A) 	Một chuẩn mạng cục bộ
+B)	Trình duyệt web dùng để hiển thị các trang web trên Internet
+C) 	Bộ giao thức
+D)	Thiết bị kết nối các mạng
+Đáp án 	B
+Câu 21	Ngôn ngữ đánh dấu siêu văn bản được viết tắt là?
+A) 	HTTP
+B)	FTP
+C) 	HTML
+D)	WWW
+Đáp án 	C
+Câu 22	Ngôn ngữ đánh dấu siêu văn bản?
+A) 	Là một ngôn ngữ lập trình hệ thống rất mạnh.
+B)	Là một ngôn ngữ lập trình ứng dụng rất mạnh.
+C) 	Là ngôn ngữ đơn giản, sử dụng các thẻ để tạo ra các trang văn bản hỗn hợp.
+D)	Không phải ngôn ngữ lập trình.
+Đáp án 	C
+Câu 23	Để kết nối Internet thông qua mạng cục bộ (LAN), cần thông tin nào? (chọn 2 đáp án)
+A) 	Địa chỉ IP máy chủ Proxy.
+B)	Tài khoản sử dụng Internet.
+C) 	Card mạng và đường kết nối đến máy chủ Proxy.
+D)	Modem và đuờng kết nối đến máy chủ Proxy.
+Đáp án 	AC
+Câu 24	Để thiết lập địa chỉ Proxy, cần thực hiện thao tác nào trong các thao tác sau? (chọn 3 đáp án)
+A) 	Chọn thẻ Connection trong hộp thoại Internet Option.
+B)	Nhấn vào nút LAN Settings.
+C) 	Chọn nút Add trên mục Dial-up Settings.
+D)	Nhập các thông số do người quản trị mạng cung cấp.
+Đáp án 	ABD
+Câu 25	Đâu không phải là một địa chỉ IP? (chọn 2 đáp án)
+A) 	10.2.1.100
+B)	250.256.10.12
+C) 	189.199.260.11
+D)	192.164.1.255
+Đáp án 	BC
+Câu 26	Giao thức duyệt Web an toàn là?
+A) 	HTTP
+B)	DNS
+C) 	DHCP
+D)	HTTPs
+Đáp án 	D
+Câu 27	Các phương pháp kết nối Internet đang phổ biến nhất tại Việt Nam hiện nay? (chọn 2 đáp án)
+A) 	ADSL
+B)	Dial-up
+C) 	Cáp quang
+D)	ISDN
+Đáp án 	AC
+Câu 28	Để tìm kiếm thông tin trên Internet, ta có thể tìm bằng cách?
+A) 	Chọn Start > Search
+B)	Chọn View > Explorer Bar > Search
+C) 	Chọn View > Toolbar > Search
+D)	Mở một trang Web tìm kiếm, nhập từ khóa tìm kiếm và chọn Search
+Đáp án 	D
+Câu 29	Đâu là các trình duyệt Web thông dụng? (chọn 2 đáp án)
+A) 	Internet Explorer
+B)	Mozilla Firefox
+C) 	Microsoft Office
+D)	Acrobat Reader
+Đáp án 	AB
+Câu 30	Chỉ ra định nghĩa đúng về URL?
+A) 	Là hệ thống sử dụng cơ sở dữ liệu phân tán để xác định tài nguyên trên mạng
+B)	Là một nhãn xác định một cách hợp lý phân cấp tài nguyên trên mạng
+C) 	Là một chuỗi ký tự phù hợp với mô hình và định dạng chuẩn, sử dụng các nguồn tài nguyên trên Internet bằng cách định vị hoặc nhận dạng
+D)	Là một chuẩn quốc tế mở cho việc xác định tài nguyên trên mạng
+Đáp án 	C
+Câu 31	Giao thức mạng nào sau đây là giao thức truyền tệp an toàn?
+A) 	HTTPs
+B)	HTTP
+C) 	FTP
+D)	FTPs
+Đáp án 	D
+Câu 32	Những kết nối nào là các kết nối không dây? (chọn 2 đáp án)
+A) 	Hostpot
+B)	Switch
+C) 	Bluetooth
+D)	Wi-fi
+Đáp án 	CD
+Câu 33	Hai lựa chọn nào cho bạn biết rằng bạn đang ở trên một trang web an toàn? (chọn 2 đáp án)
+A) 	Địa chỉ URL trong thanh sẽ bắt đầu với https://.
+B)	Thanh địa chỉ sẽ có màu trắng và sẽ được xác nhận tên và địa chỉ của chủ sở hữu trang web
+C) 	Một biểu tượng của một ổ khóa màu vàng sẽ được hiển thị trong thanh địa chỉ
+D)	Thanh địa chỉ sẽ có màu xanh và sẽ bao gồm một biểu tượng khóa vàng
+Đáp án 	AC
+Câu 34	Hai lựa chọn nào là đặc điểm của một mạng LAN? (chọn 2 đáp án)
+A) 	Là mạng tương đối nhỏ
+B)	Là mạng tương đối lớn
+C) 	Chỉ có thể sử dụng cáp
+D)	Có một tốc độ truyền tải cao
+Đáp án 	AD
+Câu 35	Tính đến năm 2012, hai trình duyệt được sử dụng phổ biến nhất là gì? (chọn 2 đáp án)
+A) 	Opera
+B)	Firefox
+C) 	Safari
+D)	Internet Explorer
+Đáp án 	BD
+Câu 36	..... là một phần mềm dùng để hiện thị nội dung của trang Web tại phía người dùng.
+A) 	Giao thức (Protocol)
+B)	Công cụ tìm kiếm (Search Engine)
+C) 	Trình duyệt (Browser)
+D)	Máy chủ (Server)
+Đáp án 	C
+Câu 37	.....là một dịch vụ trên Internet, cho phép người dùng có thể tải tệp (download file) từ Internet.
+A) 	DNS
+B)	FTP
+C) 	IMAP
+D)	POP
+Đáp án 	B
+Câu 38	Người dùng sử dụng trường BCC khi gửi thư trong Outlook để làm gì?
+A) 	Tất cả các người nhận trong TO đều thấy được những người nhận trong BCC
+B)	Những người nhận trong BCC không thấy tất cả các người nhận khác trong TO và CC
+C) 	Những người nhận BBC không nhìn thấy nhau
+D)	Tất cả các người nhận trong CC đều thấy được những người nhận trong BCC
+Đáp án 	C
+Câu 39	Các lệnh nào sau đây không sử dụng thông điệp ICMP cũng như Time to Live khi thực thi? (chọn 2 đáp án)
+A) 	Tracert
+B)	Ping
+C) 	Nslookup
+D)	Route
+Đáp án 	CD
+Câu 40	Các biện pháp phòng ngừa nào có thể giúp người dùng tránh được việc ăn cắp các tư liệu có bản quyền? (chọn 2 đáp án)
+A) 	Đảm bảo tất cả các phần mềm đi kèm với một thỏa thuận cấp phép
+B)	Mua các phần mềm cá nhân được dán nhãn như là một phần của một bộ sưu tập
+C) 	Đăng ký phần mềm tải về hoặc mua phần mềm
+D)	Tải phần mềm từ một bên thứ ba (Third Party)
+Đáp án 	AC
+Câu 41	Các phát biểu nào dưới đây là đúng nói về sự khác biệt giữa World Wide Web và Internet? (chọn 3 đáp án)
+A) 	Internet có thể tồn tại mà không cần có World Wide Web
+B)	World Wide Web chỉ là một phần của toàn bộ mạng Internet.
+C) 	Internet là chỉ là một phần của toàn bộ các trang Web trên toàn thế giới.
+D)	World Wide là một bộ sưu tập toàn cầu kết nối các tài liệu và các nguồn lực khác. Internet là một kết nối toàn cầu của các mạng máy tính trên toàn thế giới.
+Đáp án 	ABD
+Câu 42	Chỉ ra hai công cụ cho phép tìm kiếm thông tin trên Internet? (chọn 2 đáp án)
+A) 	Yahoo
+B)	Youtube
+C) 	Google
+D)	Skype
+Đáp án 	AC
+Câu 43	Chỉ ra phát biểu đúng về kết nối an toàn.
+A) 	 Nếu kết nối giữa máy tính và các trang web đã được mã hóa đảm bảo rằng các trang web có thể tin cậy được
+B)	Các kết nối an toàn là các kết nối riêng
+C) 	Khi bạn nhấn chuột vào biểu tượng ổ khóa trên thanh an toàn bạn sẽ có được thông tin về danh tính của trang web
+D)	Nếu các giao dịch của một trang web là an toàn điều đó có nghĩa rằng trang web là an toàn
+Đáp án 	C
+Câu 44	Chỉ ra 2 toán tử tìm kiếm được sử dụng bởi Google?
+A) 	$
+B)	^
+C) 	[]
+D)	@
+Đáp án 	AB
+Câu 45	Chỉ ra phát biểu đúng về mạng P2P?
+A) 	Là mạng mà tất cả các máy tính trong mạng có vai trò như nhau và không có máy chủ trung tâm
+B)	Các máy tính trong mạng và các thiết bị tương tác với nhau thông qua máy chủ trung tâm
+C) 	Những người dùng cá nhân chỉ cần có một máy tính kết nối mạng và một trình duyệt để chia sẻ thông tin
+D)	Các máy tính trong mạng và các thiết bị tương tác với nhau thông qua một kết nối mạng
+Đáp án 	A
+Câu 46	Đâu là thuật ngữ chỉ một chương trình mã độc có khả năng tự lây nhiễm qua mạng với tốc độ nhanh?
+A) 	Virus
+B)	Worm
+C) 	Trojan
+D)	Backdoor
+Đáp án 	B
+Câu 47	Chỉ ra điều mà bạn mong muốn khi lựa chọn một trình duyệt Web?
+A) 	Bảo mật, tốc độ và hỗ trợ site map
+B)	Đơn giản, tiết kiệm và bảo mật
+C) 	Đơn giản, tốc độ và bảo mật
+D)	Tốc độ, hỗ trợ tìm kiếm và bảo mật
+Đáp án 	C
+Câu 48	Dịch vụ nào cung cấp cho người sử dụng Internet một hệ thống có thể lưu trữ âm thanh, hành ảnh, image, video hoặc các nội dung khác và có khả năng truy cập thông qua Internet.
+A) 	Hosting
+B)	ANSI
+C) 	Server
+D)	ATM
+Đáp án 	A
+Câu 49	Diễn đàn là nơi mọi người có thể làm gì?
+A) 	Thảo luận theo các chủ đề
+B)	Gửi và nhận tin nhắn tức thì
+C) 	Tạo nhật ký cá nhân
+D)	Tạo phòng chat riêng
+Đáp án 	A
+Câu 50	DNS giúp bạn xác định một website bằng cách nào?
+A) 	Xác định công ty nào là chủ sở hữu website
+B)	Cho phép bạn truy cập website bằng tên miền thay vì địa chỉ IP
+C) 	Nhiều website có thể có chung tên miền
+D)	Xác định website bạn truy cập đang thuộc quản lý bởi nhà cung cấp nào
+Đáp án 	B
+Câu 51	Hai khung thời gian được sử dụng khi nói về giao tiếp trên mạng máy tính?
+A) 	Tin nhắn văn bản và tin nhắn tức thì
+B)	Trực tuyến và Ngoại tuyến
+C) 	Tức thì và có trì hoãn
+D)	Thời gian thực và có trì hoãn
+Đáp án 	D
+Câu 52	Mạng máy tính là gì?
+A) 	Sao lưu dữ liệu từ máy này sang máy khác
+B)	Mạng Internet
+C) 	Tập hợp các máy tính
+D)	Tập hợp các máy tính được kết nối với nhau bằng các thiết bị mạng và tuân theo một quy ước truyền thông
+Đáp án 	D
+Câu 53	Máy tính của bạn gặp vấn đề, bạn nhận được nhiều lời khuyên về cách xử lý từ diễn đàn chuyên xử lý sự cố máy tính. Làm thế nào để bạn có thể đánh giá được các lời khuyên này là hữu ích. (chọn 2 đáp án)
+A) 	Lời nhận xét mang tính xây dựng từ những thành viên của diễn đàn khác về chủ đề trên diễn đàn
+B)	Đại diện nhà sản xuất che dấu thông tin thay vì đưa ra các lời giải thích và hướng dẫn khắc phục sự cố
+C) 	Sự cố đã được giải quyết thành công tại một chủ đề tương tự trên diễn đàn
+D)	Các liên kết quảng cáo trên diễn đàn sẽ dẫn bạn đến nơi chứa thông tin mà bạn có thể sử dụng để xử lý sự cố
+Đáp án 	AC
+Câu 54	Tùy chọn nào dưới đây là đúng khi xóa cache trình duyệt?
+A) 	Xóa các tập tin tạm (Temporary Internet Files) phát sinh từ các trang web đã được truy cập trước đó.
+B)	Ngăn chặn các trang web chuyên theo dõi trình duyệt cũng như lịch sử và thông tin cá nhân của người dùng.
+C) 	Ngăn không cho quảng cáo xuất hiện trên trình duyệt web
+D)	Buộc các máy tính truy cập mạng cục bộ của nó cho thông tin địa chỉ MAC.
+Đáp án 	A
+Câu 55	Trong Outlook, ý nghĩa của biểu tượng “Kẹp giấy” xuất hiện bên cạnh các thư mà bạn nhận được là gì?
+A) 	Có tệp tin đính kèm
+B)	Bắt buộc phải trả lời ngay lập tức
+C) 	Cẩn thận, có virus đính kèm
+D)	Thư có thông tin quan trọng
+Đáp án 	A
+Câu 56	Ba dấu hiệu chỉ ra máy tính của bạn đang bị nhiễm virus?
+A) 	Xuất hiện các thanh công cụ mở rộng
+B)	Chương trình chống virus tự động chạy
+C) 	Các chương trình thường xuyên bị khóa
+D)	Các biểu tượng không sử dụng xuất hiện trên Desktop
+Đáp án 	ACD
+Câu 57	Bạn cùng nhóm bạn tạo một tài khoản của một bạn cùng lớp trên mạng giả. Trên trang chủ của tài khoản, bạn post các thông tin sai về người bạn đó. Chỉ ra hai định nghĩa đúng về điều này:
+A) 	Dọa nạt
+B)	Nhạo báng
+C) 	Phí báng
+D)	Bắt nạt
+Đáp án 	BC
+Câu 58	..... là một cố gắng để thuyết phục ai đó làm điều gì đó hoặc tiết lộ thông tin bí mật. Những điều mà họ chưa từng làm hoặc sẽ không bao giờ làm.
+A) 	Giả mạo
+B)	Gây nhiễu (Jamming)
+C) 	Lừa gạt (Snoofing)
+D)	Phương pháp phi kỹ thuật đột nhập vào hệ thống (Social engineering)
+Đáp án 	D
+Câu 59	..... là một ngôn ngữ được sử dụng bởi các máy tính để giao tiếp, trao đổi thông tin với nhau qua việc sử dụng hệ thống mạng
+A) 	Công cụ tìm kiếm (Search Engine)
+B)	Trình duyệt (Browser)
+C) 	Giao thức (Protocol)
+D)	Máy chủ (Server)
+Đáp án 	C
+Câu 60	..... là quá trình cải thiện một cách có hệ thống khả năng hiển thị của một trang web trong các công cụ tìm kiếm khác nhau.
+A) 	Tìm kiếm
+B)	Xếp hạng trong công cụ tìm kiếm
+C) 	Sử dụng nhiều chữ hoa
+D)	Xếp hạng tự nhiên
+Đáp án 	B
+Câu 61	..... xác minh danh tính của một máy tính khi kết nối với một máy chủ.
+A) 	Chứng thực máy chủ (Server authentication)
+B)	Hệ thống mã hóa tập tin (File ciphering system)
+C) 	Chữ ký số (code signing)
+D)	Chứng thực máy khách (Client authentication)
+Đáp án 	D
+Câu 62	.....là một dịch vụ Internet, cho phép bạn kết nối từ xa đến một máy tính.
+A) 	Synchronization Center
+B)	Telnet
+C) 	Email
+D)	Resource Monitor (Giám sát tài nguyên)
+Đáp án 	B
+Câu 63	......kiểm soát hoặc loại trừ các ấn phẩm trên Internet hoặc hạn chế truy cập các ấn phẩm.
+A) 	Vi phạm bản quyền
+B)	Sở hữu trí tuệ
+C) 	Đạo văn
+D)	Kiểm duyệt Internet
+Đáp án 	D
+Câu 64	....là một ứng dụng web có hỗ trợ các cuộc thảo luận và ý kiến trực tuyến, cho phép người sử dụng thể hiện ý tưởng hoặc ý kiến của họ về một chủ đề.
+A) 	Bản hình ảnh
+B)	Các bài viết
+C) 	Diễn đàn
+D)	Trò chuyện
+Đáp án 	C
+Câu 65	Ba yêu cầu nào là cần thiết để có một trang Web trên Internet? (chọn 3 đáp án)
+A) 	Thiết kế trang web
+B)	Đăng ký tên miền
+C) 	Cài đặt trình biên tập hình ảnh
+D)	Hợp đồng với một dịch vụ lưu trữ
+Đáp án 	ABC
+Câu 66	Người dùng muốn tải lại (Refresh) một trang web đang hiển thị trên một trình duyệt phổ biến, nên sử dụng phím tắt nào?
+A) 	F1
+B)	F11
+C) 	CRTL + F
+D)	F5
+Đáp án 	D
+Câu 67	Ba thuận lợi của việc sử dụng Internet là?
+A) 	Cập nhật định kỳ hệ điều hành, phần sụn (Firmware), và phần mềm thường là đơn giản
+B)	Ngăn chặn việc truy cập trái phép vào nội dung
+C) 	Làm cho việc tìm kiếm thông tin dễ dàng hơn
+D)	Cho phép giao tiếp với mọi người trên toàn thế giới
+Đáp án 	ACD
+Câu 68	Các .... của trình duyệt là nơi mà dữ liệu và hình ảnh của những trang web cuối cùng được truy cập bởi người dùng được lưu  trữ tạm thời. Nếu một trong những trang web trước đó được truy cập lại, trình duyệt sẽ hiển thị lại trang web với các dữ liệu được lưu trữ thay vì phải truy lục lại một cách trực tuyến.
+A) 	RAM memory
+B)	Private memory
+C) 	Cache
+D)	Auxiliary memory
+Đáp án 	C
+Câu 69	Các dấu ngoặc kép được sử dụng trong công cụ tìm kiếm có tác dụng gì?
+A) 	Để hạn chế kết quả tìm kiếm trên những trang bao gồm những từ cụ thể
+B)	Để hạn chế việc tìm kiếm với một ngôn ngữ cụ thể
+C) 	Để mở rộng việc tìm kiếm các từ tương tự
+D)	Để thực hiện theo các quy tắc chính tả
+Đáp án 	A
+Câu 70	Cộng đồng ảo, nơi người dùng có thể tương tác với những người khác được gọi là gì?
+A) 	Nhật ký trực tuyến (Blogs)
+B)	Nhóm tin
+C) 	Các mạng xã hội (Social Networks)
+D)	Wikis
+Đáp án 	C
+Câu 71	Diễn đàn trên Internet dùng để? 
+A) 	Các thành viên giao lưu trực tuyến với nhau.
+B)	Các thành viên thảo luận trực tuyến với nhau.
+C) 	Các thành viên có thể trao đổi, học hỏi về nhiều lĩnh vực có cùng sự quan tâm.
+D)	Tìm kiếm thông tin.
+Đáp án 	C
+Câu 72	Tham gia vào diễn đàn, người dùng có thể: (chọn 3 đáp án)
+A) 	Có những người bạn cùng chí hướng về một lĩnh vực nào đó
+B)	Tìm kiếm và chia sẻ những thông tin bổ ích
+C) 	Nối vòng tay lớn
+D)	Giao lưu trực tuyến
+Đáp án 	ABD
+Câu 73	WWW là viết tắt của?
+A) 	World Wide Wed
+B)	World Wide Web
+C) 	World Wild Wed
+D)	Word Wide Web
+Đáp án 	B
+Câu 74	Trang Web là?
+A) 	Là trang văn bản thông thường.
+B)	Là trang văn bản chứa các liên kết cơ sở dữ liệu ở bên trong nó.
+C) 	Là trang siêu văn bản phối hợp giữa văn bản thông thường với hình ảnh, âm thanh, video và cả các mối liên kết đến các trang siêu văn bản khác.
+D)	Là trang văn bản chứa văn bản, hình ảnh.
+Đáp án 	C
+Câu 75	Tốc độ kết nối lớn nhất của ADSL là 
+A) 	8 Mbps
+B)	10 Mbps
+C) 	12 Mbps
+D)	14 Mbps
+Đáp án 	C
+Câu 76	Chương trình phần mềm thường được sử dụng để xem các trang Web được gọi là?
+A) 	Trình duyệt Web
+B)	Bộ duyệt Web
+C) 	Chương trình xem Web
+D)	Phần mềm xem Web
+Đáp án 	A
+Câu 77	Để xem một trang Web, cần phải gõ địa chỉ của trang đó vào?
+A) 	Thanh công cụ chuẩn của trình duyệt
+B)	Thanh liên kết của trình duyệt
+C) 	Thanh địa chỉ của trình duyệt
+D)	Thanh trạng thái của trình duyệt
+Đáp án 	C
+Câu 78	Nút Back trên các trình duyệt Web dùng để?
+A) 	Quay trở lại trang Web trước đó
+B)	Quay trở lại cửa sổ trước đó
+C) 	Quay trở lại màn hình trước đó
+D)	Đi đến trang Web tiếp theo
+Đáp án 	A
+Câu 79	Nút Forward trên các trình duyệt Web dùng để?
+A) 	Đi đến cửa sổ trước đó
+B)	Đi đến màn hình trước đó
+C) 	Quay lại trang Web trước đó
+D)	Đi đến trang Web tiếp theo
+Đáp án 	D
+Câu 80	Nút Home trên các trình duyệt Web dùng để?
+A) 	Trở về trang mặc định của trình duyệt
+B)	Trở về trang chủ của Website hiện tại
+C) 	Đi đến trang chủ của Windows
+D)	Trở về trang không có nội dung
+Đáp án 	A
+Câu 81	Trên trình duyệt  Web IE, muốn lưu các địa chỉ yêu thích (Favorites), sử dụng chức năng nào?
+A) 	Add Link
+B)	Add Favorite
+C) 	Add to Favorite
+D)	Ogranize Favorite
+Đáp án 	C
+Câu 82	Muốn xem 1 trang Web offline đã được lưu trên máy cục bộ, người dùng lựa chọn cách nào dưới đây?
+A) 	Chọn biểu tượng Connection > Disconnect
+B)	Chọn File > Disconnect
+C) 	Chọn Window > Work Offline
+D)	Chọn File > Work Offline
+Đáp án 	D
+Câu 83	Muốn sao lưu một trang Web lên máy tính cá nhân, người dùng lựa chọn cách nào dưới đây?
+A) 	Nhấn phải chuột trên trang Web và chọn Save
+B)	Chọn Edit > Select All, chọn Copy và chọn Paste trên chương trình soạn thảo khác.
+C) 	Chọn File > Save
+D)	Chọn File > Save As
+Đáp án 	D
+Câu 84	IP là viết tắt của từ nào?
+A) 	Internet Protocol
+B)	Internet Proxy
+C) 	Internal Protocol
+D)	Internal Proxy
+Đáp án 	A
+Câu 85	Địa chỉ IP phải là gì?
+A) 	Một địa chỉ đơn nhất (trong cùng một cấp mạng)
+B)	Một địa chỉ đơn nhất (không nhất thiết trong cùng một cấp mạng)
+C) 	Địa chỉ không đơn nhất
+D)	Địa chỉ tùy ý, không có ràng buộc gì
+Đáp án 	A
+Câu 86	Địa chỉ IP tĩnh là gì?
+A) 	Địa chỉ được thiết lập cố định
+B)	Địa chỉ được cấp khi kết nối Internet
+C) 	Địa chỉ không cố định
+D)	Địa chỉ tự động sinh ra khi ta bật máy tính
+Đáp án 	A
+Câu 87	Địa chỉ IP động là gì?
+A) 	Địa chỉ được thiết lập cố định
+B)	Địa chỉ được cấp khi kết nối mạng
+C) 	Địa chỉ do người dùng tự thiết lập
+D)	Địa chỉ tự động sinh ra khi ta bật máy tính
+Đáp án 	B
+Câu 88	Địa chỉ IP động là địa chỉ được cung cấp bởi?
+A) 	DHCP Server
+B)	DNS Server
+C) 	Proxy Server
+D)	Firewall
+Đáp án 	A
+Câu 89	Dung lượng tối đa của tệp tin đính kèm khi gửi thư điện tử là?
+A) 	10MB
+B)	25MB
+C) 	30MB
+D)	Tùy thuộc vào từng hệ thống Email.
+Đáp án 	D
+Câu 90	Phát biểu nào sau đây là đúng về SMTP?
+A) 	SMTP là giao thức gửi thư điện tử
+B)	Đây là một giao thức được mã hóa dữ liệu trước khi truyền
+C) 	SMTP là giao thức nhận thư điện tử
+D)	SMTP là giao thức tin cậy
+Đáp án 	AD
+Câu 91	Phát biểu nào sau đây là đúng về POP3?
+A) 	POP3 là giao thức gửi thư điện tử
+B)	Đây là một giao thức được mã hóa dữ liệu trước khi truyền
+C) 	POP3 là giao thức nhận thư điện tử
+D)	POP3 là giao thức tin cậy
+Đáp án 	CD
+Câu 92	Lựa chọn các máy tìm kiếm phổ biến?
+A) 	Google
+B)	Yahoo
+C) 	Bing
+D)	Microsoft
+Đáp án 	ABC
+Câu 93	Đâu không phải là thành phần của một URL?
+A) 	Giao thức
+B)	Tên miền
+C) 	Địa chỉ Email
+D)	Ký tự “@”
+Đáp án 	CD
+Câu 94	Lựa chọn các phát biểu đúng về dịch vụ Telnet?
+A) 	Telnet cho phép người dùng điều khiển được thiết bị từ xa
+B)	Telnet là một giao thức để gửi Email 
+C) 	Telnet là giao thức tin cậy
+D)	Telnet là giao thức được mã hóa
+Đáp án 	AC
+Câu 95	Lựa chọn các phát biểu đúng về thuật ngữ “Download” và “Upload”?
+A) 	“Download” là quá trình chuyển tải dữ liệu từ máy tính khác sang máy tính của bạn qua Internet
+B)	“Upload” đây là quá trình chuyển tải dữ liệu từ máy tính của bạn sang một máy tính khác qua Internet
+C) 	“Upload” là quá trình chuyển tải dữ liệu từ máy tính khác sang máy tính của bạn qua Internet
+D)	“Download” đây là quá trình chuyển tải dữ liệu từ máy tính của bạn sang một máy tính khác qua Internet
+Đáp án 	AB
+Câu 96	Đâu là các Email Client?
+A) 	MS.Outllook
+B)	Mozilla thunderbird
+C) 	MS.Word
+D)	Foxit Reader
+Đáp án 	AB
+Câu 97	Đâu là phát biểu đúng nhất về nhiệm vụ của DNS?
+A) 	"dịch" tên miền sang địa chỉ IP
+B)	"dịch" địa chỉ IP sang tên miền
+C) 	"dịch" tên miền sang địa chỉ IP và ngược lại
+D)	"dịch" địa chỉ IP sang địa chỉ MAC
+Đáp án 	C
+Câu 98	DNS là viết tắt của?
+A) 	Domain Name System
+B)	Dot Name System
+C) 	Dynamic Name System
+D)	Domain Name Sound
+Đáp án 	A
+Câu 99	DHCP là viết tắt của?
+A) 	Dynamic Host Configuration Protocol
+B)	Domain Host Configuration Protocol 
+C) 	Dynamic Host Configuration Properties
+D)	Domain Host Configuration Proxy 
+Đáp án 	A
+Câu 100	Dịch vụ tin nhắn tức thời – IM là viết tắt của?
+A) 	Instant Messaging
+B)	Internet Messaging
+C) 	Instant Messenger
+D)	Internet Messenger
+Đáp án 	A
+Câu 101	Chọn phát biểu đúng về thương mại điện tử?
+A) 	Là sự mua bán sản phẩm hay dịch vụ trên các hệ thống điện tử như Internet và các mạng máy tính
+
+B)	Thương mại điện tử không cần trả thuế
+C) 	Thương mại điện tử cần phải thanh toán trực tiếp bằng tiền mặt
+D)	Là sự buôn bán trực tiếp trên các hệ thống điện tử như Internet và các mạng máy tính mà không cần một bên trung gian thứ ba
+Đáp án 	A
+Câu 102	Trong thanh toán điện tử, thuật ngữ OTP là viết tắt của từ nào?
+A) 	One Time Password
+B)	One Times Password
+C) 	One Times Pass
+D)	One Time Pass
+Đáp án 	A
+Câu 103	Trong thanh toán điện tử, mật khẩu sử dụng một lần - OTP thường được gửi tới người dùng thông qua những hình thức nào?
+A) 	SMS
+B)	Email
+C) 	Token
+D)	MMS
+Đáp án 	ABC
+Câu 104	Để định danh một thiết bị/tài nguyên trên mạng người ta sử dụng địa chỉ IP. Địa chỉ IP có hai phiên bản nào?
+A) 	IPv4
+B)	IPv6
+C) 	IPv5
+D)	IPV3
+Đáp án 	AB
+Câu 105	Subnetmask dùng để làm gì?
+A) 	Chia một mạng thành nhiều mạng con
+B)	Gộp nhiều mạng thành 1 mạng lớn
+C) 	Gộp nhiều lớp thành 1 lớp
+D)	Chia 1 lớp thành nhiều lớp
+Đáp án 	A
+Câu 106	Nút Refresh trong trình duyệt IE có tác dụng gì?
+A) 	Quay trở lại trang trước
+B)	Chuyển đến trang tiếp theo
+C) 	Làm tươi (tải lại) nội dung của trang web đang mở
+D)	Mở trang khởi động mặc định của IE
+Đáp án 	C
+Câu 107	Để thiết lập Proxy server trong IE, người dùng cần phải?
+A) 	Vào Tool  Internet Options  Connections  LAN settings
+B)	Vào Tool  Internet Options  General  LAN settings
+C) 	Vào Tool  Internet Options  Content  LAN settings
+D)	Vào Tool  Internet Options  Programs  LAN settings
+Đáp án 	A
+Câu 108	Để thiết lập trang khởi động mặc định trong IE, người dùng cần phải?
+A) 	Vào Tool Internet Options  Connections
+B)	Vào Tool  Internet Options  General
+C) 	Vào Tool  Internet Options  Content
+D)	Vào Tool  Internet Options  Programs
+Đáp án 	B
+Câu 109	Nếu nhập vào ô tìm kiếm của Google từ khóa "máy tính" thì kết quả sẽ là các trang có từ?
+A) 	Máy tính
+B)	Máy vi tính
+C) 	Tính máy
+D)	Tính toán máy
+Đáp án 	A
+Câu 110	Bạn muốn ngăn chặn những người nhận thư khác từ việc biết bạn đang gửi cho ông chủ của bạn một bản sao của một thư quan trọng.Tính năng gì bạn sẽ sử dụng để ẩn thông tin này từ những người nhận thư khác trên Outlook.com?
+A) 	BCC
+B)	To
+C) 	CC
+D)	From
+Đáp án 	A
+Câu 111	Web Server là gì?
+A) 	Là máy chủ để đặt các trang web trên Internet
+B)	Là máy tính đang sử dụng để xem nội dung các trang web
+C) 	Là một dịch vụ của Internet
+D)	Tất cả các đáp án trên đều sai
+Đáp án 	A
+Câu 112	Chọn phát biểu đúng về Email?
+A) 	Là phương thức truyền tệp tin từ máy tính này sang máy tính khác trên mạng
+B)	Là dịch vụ cho phép truy cập vào hệ thống máy tính khác trên mạng
+C) 	Là dịch vụ cho phép gửi và nhận thư điện tử
+D)	Là hình thức hội thoại trực tiếp trên Internet
+Đáp án 	C
+Câu 113	Chọn những phát biểu đúng về tên miền? (chọn 3 đáp án)
+A) 	Tên miền là tên gợi nhớ 
+B)	Tên miền là tên giao dịch của một công ty hay một tổ chức sử dụng trên Internet
+C) 	Công việc chuyển đổi tên miền sang địa chỉ IP do máy chủ DNS đảm trách
+D)	Tên miền dùng để xác định công ty hay tổ chức đang sở hữu thuộc nước nào
+Đáp án 	ABC
+Câu 114	HTTP là gì?
+A) 	Là giao thức truyền siêu văn bản
+B)	Là ngôn ngữ để soạn thảo nội dung các trang web
+C) 	Là tên trang web
+D)	Là địa chỉ trang web
+Đáp án 	A
+Câu 115	Có thể mở các file .html bằng? (chọn 2 đáp án)
+A) 	Trình duyệt web Internet Explorer
+B)	Trình duyệt web Mozila Firefox
+C) 	Các trình duyệt mail như Outlook Express, Microsoft Outlook
+D)	Mở bằng MS-Word 2010
+Đáp án 	AB
+Câu 116	Để truy cập vào một trang web người dùng cần phải biết?
+A) 	Hệ điều hành đang sử dụng
+B)	Tên miền của trang web
+C) 	Trang web đó của nước nào
+D)	Công ty hoặc tổ chức quản lý Website
+Đáp án 	B
+Câu 117	TCP/IP được viết tắt từ?
+A) 	Transmission Control Protocol / Internet Protocol.
+B)	Transmission Control Panel / Internet Protocol.
+C) 	Transaction Control Prototype / Internet Prototype.
+D)	Transmission Control Protocol / Internet Prototype.
+Đáp án 	A
+Câu 118	Chọn phát biểu đúng về Web Server? (chọn 3 đáp án)
+A) 	Các trang web được lưu trên các Web Server.
+B)	Khi có nhu cầu xem nội dung một trang web máy Client sẽ gửi yêu cầu đến Web Server.
+C) 	Sau khi nhận yêu cầu, Web Server sẽ gửi nội dung trang web về máy Client và hiển thị trên Web Browser.
+D)	Khi có nhu cầu xem nội dung một trang web, Web Server sẽ gửi yêu cầu đến máy client.
+Đáp án 	ABC
+Câu 119	Cấu trúc đúng của một địa chỉ Email là?
+A) 	<Tên_người_dùng>@<Tên_miền>
+B)	<Tên miền>@<Tên_người_dùng>
+C) 	<Tên_người_dùng>.<Tên_miền>
+D)	<Tên_miền>.<Tên_ngườI_dùng>
+Đáp án 	A
+Câu 120	Internet chính thức được cung cấp tại Việt Nam vào ngày tháng năm nào?
+A) 	12/08/1997
+B)	20/07/1997
+C) 	01/12/1997
+D)	30/07/1997
+Đáp án 	C
+Câu 121	"www.goccay.vn". "vn" trên địa chỉ trang web có nghĩa là?
+A) 	Một ký hiệu nào đó
+B)	Ký hiệu tên nước Việt Nam
+C) 	Chữ viết tắt tiếng Anh
+D)	Ký hiệu tên của một tổ chức
+Đáp án 	B
+Câu 122	"www.goccay.com". "com" trên địa chỉ trang web có nghĩa là?
+A) 	Đây là địa chỉ của các trang web thương mại, dịch vụ
+B)	Đây là địa chỉ của các trang web giáo dục
+C) 	Đây là địa chỉ của các trang web giải trí
+D)	Đây là địa chỉ của các trang web thông thường
+Đáp án 	A
+Câu 123	"www.goccay.edu". "edu" trên địa chỉ trang web có nghĩa là gì?
+A) 	Đây là địa chỉ của các trang web thương mại, dịch vụ
+B)	Đây là địa chỉ của các trang web giáo dục
+C) 	Đây là địa chỉ của các trang web giải trí
+D)	Đây là địa chỉ của các trang web thông thường
+Đáp án 	B
+Câu 124	"www.goccay.org". "org" trên địa chỉ trang web có nghĩa là?
+A) 	Đây là địa chỉ của các trang web thương mại, dịch vụ
+B)	Đây là địa chỉ của các trang web giáo dục
+C) 	Đây là địa chỉ các trang web của các tổ chức phi lợi nhuận và các tổ chức liên kết thương mại
+D)	Đây là địa chỉ của các trang web thông thường
+Đáp án 	C
+Câu 125	"www.goccay.info". "info" trên địa chỉ trang web có nghĩa là?
+A) 	Đây là địa chỉ của các trang web tài nguyên
+B)	Đây là địa chỉ của các trang web giáo dục
+C) 	Đây là địa chỉ của các trang web giải trí
+D)	Đây là địa chỉ của các trang web thông thường
+Đáp án 	A
+Câu 126	Mạng Internet gồm những thành phần nào? (chọn 3 đáp án)
+A) 	Các máy tính
+B)	Các thiết bị mạng đảm bảo việc kết nối giữa các máy tính với nhau
+C) 	Trình duyệt web (Web Browser)
+D)	Phần mềm hỗ trợ kết nối giữa các máy với nhau
+Đáp án 	ABD
+Câu 127	Trong các thiết bị dưới đây, thiết bị nào không phải là thiết bị mạng? (chọn 2 đáp án)
+A) 	Headphone
+B)	Modem
+C) 	Webcam
+D)	Router
+Đáp án 	AC
+Câu 128	Để máy tính có thể kết nối mạng không dây đơn giản cần có? (chọn 2 đáp án)
+A) 	Điểm truy cập không dây WAP(Wireless Access Point)
+B)	Modem
+C) 	Mỗi máy tính tham gia mạng có card mạng không dây
+D)	Cáp mạng thẳng CAT 5E
+Đáp án 	AC
+Câu 129	Chọn phát biểu sai?
+A) 	Mạng có dây kết nối các máy tính bằng cáp
+B)	Mạng không dây kết nối các máy tính bằng sáng radio, bức xạ, hồng ngoại, sóng truyền qua vệ tinh
+C) 	Mạng không dây không chỉ kết nối các máy tính mà còn cho phép kết nối các điện thoại di động
+D)	Mạng có dây có thể đặt cáp đến bất cứ địa điểm và không gian nào
+Đáp án 	D
+Câu 130	Để kết nối các máy tính người ta …
+A) 	Sử dụng cáp quang, cáp đôi dây xoắn
+B)	Sử dụng cáp đôi dây xoắn, đường truyền vô tuyến
+C) 	Sử dụng đường truyền vô tuyến, cáp quang
+D)	Sử dụng cáp quang, cáp đôi dây xoắn, đường truyền vô tuyến
+Đáp án 	D
+Câu 131	Phát biểu nào sau đây về mạng không dây là sai?
+A) 	Trong cùng một văn phòng, mạng không dây được lắp đặt thuận tiện hơn mạng hữu tuyến (có dây) 
+B)	Bộ định tuyến không dây thường kèm theo cả chức năng điểm truy cập không dây
+C) 	Mạng không dây thông thường có tốc độ truyền dữ liệu cao hơn hẳn mạng có dây
+D)	Máy tính tham gia vào mạng không dây phải được trang bị card mạng không dây
+Đáp án 	C
+Câu 132	Máy tính nào dưới đây cung cấp dịch vụ cho máy tính cá nhân?
+A) 	Máy chủ (Server)
+B)	Máy trạm (Workstation)
+C) 	Máy chủ và máy trạm
+D)	Máy khách (Client)
+Đáp án 	B
+Câu 133	Mô hình Client – Server là mô hình gì?
+A) 	Xử lý phân tán ở nhiều máy, trong đó máy chủ cung cấp tài nguyên và các dịch vụ theo yêu cầu từ máy khách
+B)	Xử lý được thực hiện ở một máy gọi là máy chủ. Máy trạm đơn thuần chỉ cung cấp quyền sử dụng thiết bị ngoại vi từ xa cho máy chủ
+C) 	Mọi máy trong mạng đều có khả năng cung cấp dịch vụ cho máy khác
+D)	Máy chủ cung cấp thiết bị ngoại vi cho máy trạm. Máy trạm có thể dùng máy in hay ổ đĩa của máy chủ
+Đáp án 	A
+Câu 134	Phát biểu nào dưới đây về bộ định tuyến là đúng nhất?
+A) 	Là thiết bị để kết nối mạng cục bộ với Internet.
+B)	Là thiết bị để kết nối hai mạng máy tính sao cho máy từ mạng này có thể gửi gói tin sang máy của mạng kia.
+C) 	Là thiết bị để kết nối các máy thành một mạng sao cho từ máy này có thể gửi gói tin sang máy kia.
+D)	Là thiết bị mạng để xây dựng mạng cục bộ không dây
+Đáp án 	B
+Câu 135	Chọn phát biểu đúng?
+A) 	Mô hình ngang hàng tốt hơn mô hình khách-chủ vì mỗi máy trong mô hình đó vừa là máy chủ vừa là máy khách
+B)	Mỗi máy trong mô hình ngang hàng đều được bảo mật nên toàn bộ mạng được bảo mật tốt hơn
+C) 	Trong mô hình ngang hàng, một máy tính đóng vai trò máy chủ khi cung cấp tài nguyên cho máy khác và đóng vai trò máy khách khi sử dụng tài nguyên do máy khác cung cấp
+D)	Trong mô hình khách-chủ chỉ có duy nhất một máy chủ
+Đáp án 	C
+Câu 136	Phát biểu nào dưới đây là sai?
+A) 	Mọi chức năng của điểm truy cập không dây (WAP) đều được tích hợp trong bộ định tuyến không dây
+B)	WAP không cho phép kết nối mạng không dây vào mạng có dây
+C) 	WAP dùng để kết nối các máy tính trong mạng không dây
+D)	WAP dùng để kết nối các máy tính trong mạng không dây và WAP không cho phép kết nối mạng không dây vào mạng có dây
+Đáp án 	B
+Câu 137	Mục đích của việc kết nối các máy tính thành mạng là gì? (chọn 2 đáp án)
+A) 	Đáp ứng việc sao chép một lượng lớn thông tin giữa các máy tính
+B)	Dùng chung dữ liệu giữa các máy tính
+C) 	Tăng tốc độ hoạt động cho các máy tính
+D)	Chia sẻ thông tin giữa các tính
+Đáp án 	BD
+Câu 138	Mạng có phạm vi bán kính nhỏ hơn 1Km, thường lắp đặt trong một văn phòng, công ty, trường học… là mạng?
+A) 	LAN
+B)	WAN
+C) 	Internet
+D)	MAN
+Đáp án 	A
+Câu 139	Modem là thiết bị phần cứng dùng để làm gì?
+A) 	Khuếch đại tín hiệu
+B)	Chuyển tín hiệu từ một cổng ra tất cả các cổng còn lại
+C) 	Định hướng tuyến đường đi của tất cả các gói tin từ máy tính gửi đến máy tính nhận
+D)	Chuyển đổi tín hiệu từ dạng tương tự sang dạng số và ngược lại
+Đáp án 	D
+Câu 140	Để truyền dữ liệu trên Internet bộ giao thức TCP/IP đảm bảo việc phân chia dữ liệu thành các ...
+A) 	Bản tin
+B)	Điểm tin
+C) 	Gói tin
+D)	Thông tin
+Đáp án 	C
+Câu 141	Các phép toán Boolean sử dụng để tìm kiếm trong Google là? (chọn 3 đáp án)
+A) 	AND
+B)	OR
+C) 	XOR
+D)	NEAR
+Đáp án 	ABD
+Câu 142	Khi tìm kiếm nâng cao trên Google, muốn tìm kiếm dựa theo tiêu đề trang ta sử dụng từ khóa nào?
+A) 	Intitle
+B)	Filetype
+C) 	Site
+D)	Intitle và Site
+Đáp án 	A
+Câu 143	Khi tìm kiếm nâng cao trên Google, muốn tìm kiếm dựa theo tên mở rộng của file ta sử dụng từ khóa nào?
+A) 	Intitle
+B)	Filetype
+C) 	Site
+D)	Intitle và Site
+Đáp án 	B
+Câu 144	Đâu là các toán tử trong tìm kiếm trong Google?
+A) 	Phép “+”
+B)	Phép “-”
+C) 	Phép “x” 
+D)	Phép “+” và phép “x”
+Đáp án 	AB
+Câu 145	Dịch vụ nào được sử dụng để truyền file trên Internet? 
+A) 	Dịch vụ WWW
+B)	Dịch vụ thư điện tử
+C) 	Dịch vụ FTP 
+D)	Dịch vụ IRC
+Đáp án 	C
+Câu 146	IRC là viết tắt của từ nào?
+A) 	Internet Relay Control
+B)	Internet Relay Chat
+C) 	Intelligent Relay Chat
+D)	Intelligent Relay Control
+Đáp án 	B
+Câu 147	FTP là viết tắt của từ nào?
+A) 	File Transfer Protocol
+B)	File Transmission Protocol
+C) 	Freeze Transmission Protocol
+D)	Freeze Transfer Protocol
+Đáp án 	A
+Câu 148	LAN là viết tắt của từ nào?
+A) 	Local Arena Network.
+B)	Local Area News.
+C) 	Logical Area Network.
+D)	Local Area Netwok.
+Đáp án 	D
+Câu 149	Đâu không phải là trình duyệt Web Client?
+A) 	Mozilla Firefox
+B)	Internet Explorer
+C) 	Microsoft Word
+D)	Opera
+Đáp án 	C
+Câu 150	Để truy cập thư điện tử (Email), người dùng cần phải làm gì?
+A) 	Sử dụng một giao diện Web hoặc một ứng dụng thư điện tử trên máy chủ
+B)	Chỉ sử dụng một giao diện web
+C) 	Sử dụng một giao diện Web hoặc một ứng dụng thư điện tử trên máy khách
+D)	Chỉ sử dụng một ứng dụng thư điện tử
+Đáp án 	C
