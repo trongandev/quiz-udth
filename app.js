@@ -63,6 +63,18 @@
     },
   };
 
+  // Audio feedback (audio/correct.mp3 & audio/wrong.mp3)
+  const audioCorrect = new Audio("audio/correct.mp3");
+  const audioWrong = new Audio("audio/wrong.mp3");
+
+  function playFeedbackAudio(isCorrect) {
+    try {
+      const snd = isCorrect ? audioCorrect : audioWrong;
+      snd.currentTime = 0;
+      snd.play().catch(() => {});
+    } catch (_) {}
+  }
+
   function refreshIcons() {
     if (window.lucide && typeof window.lucide.createIcons === "function") {
       window.lucide.createIcons();
@@ -511,7 +523,10 @@
   });
   document.getElementById("brandHome").addEventListener("click", () => switchView("dashboard"));
   document.getElementById("btnQuizBackHome").addEventListener("click", () => showQuizModulePicker());
-  document.getElementById("btnLessonExit")?.addEventListener("click", () => switchView("dashboard"));
+  document.getElementById("btnLessonExit")?.addEventListener("click", () => {
+    stopTimer();
+    switchView("dashboard");
+  });
 
   // =========================================================
   // DUOLINGO LEARNING PATH (DASHBOARD)
@@ -989,10 +1004,16 @@
     revealHint: false,
   };
 
+  let lessonAutoAdvanceTimer = null;
+
   function stopTimer() {
     if (session.timerId) {
       clearInterval(session.timerId);
       session.timerId = null;
+    }
+    if (lessonAutoAdvanceTimer) {
+      clearTimeout(lessonAutoAdvanceTimer);
+      lessonAutoAdvanceTimer = null;
     }
   }
 
@@ -1322,10 +1343,15 @@
     const isLessonTest = session.kind === "nodeTest" || session.kind === "moduleMaster";
     if (isLessonTest && !session.examSubmitted && q.isMultipleChoice) {
       lessonActionRow.classList.remove("hidden");
-      btnLessonAction.innerHTML = isLast
-        ? `<span>Hoàn thành</span><i data-lucide="check" class="h-4 w-4"></i>`
-        : `<span>Tiếp tục</span><i data-lucide="arrow-right" class="h-4 w-4"></i>`;
-      btnLessonAction.disabled = selected.length === 0;
+      if (isChecked) {
+        btnLessonAction.innerHTML = `<span>Đang chuyển câu...</span><i data-lucide="clock" class="h-4 w-4"></i>`;
+        btnLessonAction.disabled = true;
+      } else {
+        btnLessonAction.innerHTML = isLast
+          ? `<span>Kiểm tra &amp; Hoàn thành</span><i data-lucide="check" class="h-4 w-4"></i>`
+          : `<span>Kiểm tra đáp án</span><i data-lucide="check" class="h-4 w-4"></i>`;
+        btnLessonAction.disabled = selected.length === 0;
+      }
     } else {
       lessonActionRow.classList.add("hidden");
     }
@@ -1349,6 +1375,24 @@
     refreshIcons();
   }
 
+  function gradeLessonTestAndAdvance(q) {
+    const sel = session.selections[q.id] || [];
+    if (!sel.length || session.checked[q.id]) return;
+    session.checked[q.id] = true;
+    const ok = isAnswerCorrect(sel, q.answers);
+    playFeedbackAudio(ok);
+    renderQuizQuestion();
+
+    if (lessonAutoAdvanceTimer) clearTimeout(lessonAutoAdvanceTimer);
+    lessonAutoAdvanceTimer = setTimeout(() => {
+      if (session.index === session.questions.length - 1) {
+        submitExam(true);
+      } else {
+        goNext();
+      }
+    }, 2000);
+  }
+
   function handleSelectOption(origLabel) {
     const q = session.questions[session.index];
     if (!q || session.checked[q.id] || session.examSubmitted) return;
@@ -1363,18 +1407,10 @@
       session.selections[q.id] = [origLabel];
       if (session.mode === "practice") {
         gradePracticeQuestion(q);
+      } else if (session.kind === "nodeTest" || session.kind === "moduleMaster") {
+        gradeLessonTestAndAdvance(q);
       } else {
         renderQuizQuestion();
-        const isLessonTest = session.kind === "nodeTest" || session.kind === "moduleMaster";
-        if (isLessonTest) {
-          setTimeout(() => {
-            if (session.index === session.questions.length - 1) {
-              submitExam(true);
-            } else {
-              goNext();
-            }
-          }, 200);
-        }
       }
     }
   }
@@ -1384,6 +1420,7 @@
     if (!sel.length) return;
     session.checked[q.id] = true;
     const ok = isAnswerCorrect(sel, q.answers);
+    playFeedbackAudio(ok);
     if (ok) {
       appState.mastered[q.id] = true;
       delete appState.wrong[q.id];
@@ -1676,8 +1713,7 @@
     const q = session.questions[session.index];
     if (!q) return;
     if (session.mode === "exam") {
-      if (session.index === session.questions.length - 1) submitExam(true);
-      else goNext();
+      gradeLessonTestAndAdvance(q);
     } else {
       if (!session.checked[q.id]) gradePracticeQuestion(q);
       else goNext();
@@ -1973,6 +2009,7 @@
     const isRight = direction === "right";
 
     if (q) {
+      playFeedbackAudio(isRight);
       if (isRight) {
         appState.mastered[q.id] = true;
         delete appState.wrong[q.id];
