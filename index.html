@@ -1,432 +1,818 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi" class="antialiased">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Ôn Thi UDTH Cơ Bản — 900 Câu Hỏi Trắc Nghiệm</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Be Vietnam Pro"', "system-ui", "sans-serif"],
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Ôn Thi UDTH Cơ Bản — Lộ Trình Học &amp; Bảng Xếp Hạng</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Be Vietnam Pro"', "system-ui", "sans-serif"],
+            },
           },
         },
-      },
-    };
-  </script>
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <style>
-    body {
-      font-family: "Be Vietnam Pro", system-ui, sans-serif;
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .palette-scroll::-webkit-scrollbar { width: 6px; }
-    .palette-scroll::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.4); border-radius: 9999px; }
-  </style>
-</head>
-<body class="min-h-screen overflow-x-hidden bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-150">
-  <!-- Topbar -->
-  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/95">
-    <div class="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-3 sm:h-16 sm:px-6">
-      <button type="button" id="brandHome" class="flex min-w-0 items-center gap-2.5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-lg">
-        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-600 text-white shadow-sm">
-          <i data-lucide="graduation-cap" class="h-5 w-5"></i>
-        </span>
-        <div class="min-w-0">
-          <span class="block truncate text-sm font-bold tracking-tight sm:text-base">Ôn Thi UDTH</span>
-          <span class="hidden text-xs text-slate-500 dark:text-slate-400 sm:block">Chuẩn kỹ năng CNTT · 900 câu hỏi</span>
-        </div>
-      </button>
-
-      <!-- Desktop Nav -->
-      <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/80">
-        <button type="button" class="nav-btn flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition" data-view="dashboard">
-          <i data-lucide="layout-dashboard" class="h-4 w-4"></i>
-          <span>Tổng quan</span>
-        </button>
-        <button type="button" class="nav-btn flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition" data-view="quiz">
-          <i data-lucide="check-square" class="h-4 w-4"></i>
-          <span>Luyện tập</span>
-        </button>
-        <button type="button" class="nav-btn flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition" data-view="flashcard">
-          <i data-lucide="layers" class="h-4 w-4"></i>
-          <span>Flashcard</span>
-        </button>
-        <button type="button" class="nav-btn flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition" data-view="bank">
-          <i data-lucide="search" class="h-4 w-4"></i>
-          <span>Tra cứu</span>
-        </button>
-      </nav>
-
-      <div class="flex shrink-0 items-center gap-2">
-        <button type="button" id="btnExamModal" class="inline-flex h-9 items-center gap-1.5 rounded-lg bg-blue-600 px-3 text-xs font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 sm:text-sm">
-          <i data-lucide="timer" class="h-4 w-4"></i>
-          <span>Thi thử</span>
-        </button>
-        <button type="button" id="btnTheme" aria-label="Đổi giao diện Sáng hoặc Tối" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
-          <i data-lucide="moon" class="h-4 w-4"></i>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main class="mx-auto max-w-6xl px-3 py-4 pb-24 sm:px-6 sm:py-6 md:pb-16">
-    <!-- VIEW: DASHBOARD -->
-    <section id="view-dashboard" class="space-y-6 sm:space-y-8">
-      <div class="flex flex-col justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 dark:border-slate-800 dark:bg-slate-900 sm:flex-row sm:items-center">
-        <div class="space-y-1">
-          <h1 class="text-lg font-extrabold tracking-tight sm:text-2xl">Ngân hàng 900 câu hỏi UDTH Cơ bản</h1>
-          <p class="text-xs text-slate-600 dark:text-slate-400 sm:text-sm">
-            Luyện tập theo 6 Module, ôn câu hay sai, thẻ ghi nhớ Flashcard và thi thử bấm giờ.
-          </p>
-        </div>
-        <div class="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
-          <button type="button" id="btnQuickPractice" class="col-span-2 inline-flex min-h-[42px] items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 sm:col-span-1">
-            <i data-lucide="play" class="h-4 w-4"></i>
-            <span>Học tiếp ngay</span>
-          </button>
-          <button type="button" id="btnExportData" class="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 sm:text-sm">
-            <i data-lucide="download" class="h-4 w-4"></i>
-            <span>Sao lưu</span>
-          </button>
-          <label class="inline-flex min-h-[40px] cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 sm:text-sm">
-            <i data-lucide="upload" class="h-4 w-4"></i>
-            <span>Khôi phục</span>
-            <input type="file" id="inputImportData" accept=".json" class="hidden" />
-          </label>
-        </div>
-      </div>
-
-      <!-- Stats -->
-      <div id="statsRow" class="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4"></div>
-
-      <!-- Smart Study Modes -->
-      <div>
-        <h2 class="mb-3 text-sm font-bold text-slate-900 dark:text-slate-100 sm:text-base">Chế độ học thông minh</h2>
-        <div class="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-          <button type="button" id="cardWrongReview" class="group rounded-xl border border-slate-200 bg-white p-3.5 text-left transition hover:border-rose-400 active:scale-[0.99] dark:border-slate-800 dark:bg-slate-900 sm:p-4">
-            <div class="mb-2 flex items-center justify-between">
-              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-rose-100 text-rose-600 dark:bg-rose-950/60 dark:text-rose-400 sm:h-9 sm:w-9">
-                <i data-lucide="target" class="h-4 w-4 sm:h-5 sm:w-5"></i>
-              </span>
-              <span id="wrongCountBadge" class="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-bold tabular-nums text-rose-700 dark:bg-rose-950/70 dark:text-rose-300">0</span>
-            </div>
-            <h3 class="text-xs font-bold sm:text-sm">Ôn câu hay sai</h3>
-            <p class="mt-1 hidden text-xs text-slate-500 dark:text-slate-400 sm:block">Tập trung vá lỗ hổng từ những câu đã trả lời sai.</p>
-          </button>
-
-          <button type="button" id="cardBookmarked" class="group rounded-xl border border-slate-200 bg-white p-3.5 text-left transition hover:border-amber-400 active:scale-[0.99] dark:border-slate-800 dark:bg-slate-900 sm:p-4">
-            <div class="mb-2 flex items-center justify-between">
-              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-100 text-amber-600 dark:bg-amber-950/60 dark:text-amber-400 sm:h-9 sm:w-9">
-                <i data-lucide="bookmark" class="h-4 w-4 sm:h-5 sm:w-5"></i>
-              </span>
-              <span id="bookmarkCountBadge" class="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-bold tabular-nums text-amber-700 dark:bg-amber-950/70 dark:text-amber-300">0</span>
-            </div>
-            <h3 class="text-xs font-bold sm:text-sm">Câu đã đánh dấu</h3>
-            <p class="mt-1 hidden text-xs text-slate-500 dark:text-slate-400 sm:block">Xem lại các câu hỏi quan trọng hoặc mẹo hay quên.</p>
-          </button>
-
-          <button type="button" id="cardMultiOnly" class="group rounded-xl border border-slate-200 bg-white p-3.5 text-left transition hover:border-blue-400 active:scale-[0.99] dark:border-slate-800 dark:bg-slate-900 sm:p-4">
-            <div class="mb-2 flex items-center justify-between">
-              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100 text-blue-600 dark:bg-blue-950/60 dark:text-blue-400 sm:h-9 sm:w-9">
-                <i data-lucide="list-checks" class="h-4 w-4 sm:h-5 sm:w-5"></i>
-              </span>
-              <span id="multiCountBadge" class="rounded-full bg-blue-100 px-2 py-0.5 text-xs font-bold tabular-nums text-blue-700 dark:bg-blue-950/70 dark:text-blue-300">0</span>
-            </div>
-            <h3 class="text-xs font-bold sm:text-sm">Câu nhiều đáp án</h3>
-            <p class="mt-1 hidden text-xs text-slate-500 dark:text-slate-400 sm:block">Luyện riêng dạng câu chọn nhiều ý (ABD, ACD...).</p>
-          </button>
-
-          <button type="button" id="cardMockExam" class="group rounded-xl border border-slate-200 bg-white p-3.5 text-left transition hover:border-emerald-400 active:scale-[0.99] dark:border-slate-800 dark:bg-slate-900 sm:p-4">
-            <div class="mb-2 flex items-center justify-between">
-              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-100 text-emerald-600 dark:bg-emerald-950/60 dark:text-emerald-400 sm:h-9 sm:w-9">
-                <i data-lucide="clock" class="h-4 w-4 sm:h-5 sm:w-5"></i>
-              </span>
-              <span class="rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300">30p</span>
-            </div>
-            <h3 class="text-xs font-bold sm:text-sm">Đề thi thử</h3>
-            <p class="mt-1 hidden text-xs text-slate-500 dark:text-slate-400 sm:block">Tùy chọn số câu, thời gian và trộn đề như thi thật.</p>
-          </button>
-        </div>
-      </div>
-
-      <!-- 6 Modules -->
-      <div>
-        <div class="mb-3 flex items-center justify-between">
-          <h2 class="text-sm font-bold text-slate-900 dark:text-slate-100 sm:text-base">6 Module chuẩn kỹ năng CNTT</h2>
-          <button type="button" id="btnResetProgress" class="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold text-rose-600 hover:bg-rose-50 dark:text-rose-400 dark:hover:bg-rose-950/40">
-            <i data-lucide="trash-2" class="h-3.5 w-3.5"></i>
-            <span>Xóa tiến độ</span>
-          </button>
-        </div>
-        <div id="modulesGrid" class="grid grid-cols-1 gap-3.5 sm:gap-4 md:grid-cols-2 lg:grid-cols-3"></div>
-      </div>
-    </section>
-
-    <!-- VIEW: QUIZ -->
-    <section id="view-quiz" class="hidden">
-      <!-- Mobile Palette Toggle Bar -->
-      <div class="mb-3 flex items-center justify-between gap-2 lg:hidden">
-        <button type="button" id="btnToggleMobilePalette" class="inline-flex w-full items-center justify-between rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs font-bold dark:border-slate-800 dark:bg-slate-900">
-          <span class="flex items-center gap-2">
-            <i data-lucide="grid" class="h-4 w-4 text-blue-600"></i>
-            <span>Bảng câu hỏi &amp; Tùy chọn trộn</span>
+      };
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Firebase Compat SDK (works on both https:// and file://) -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics-compat.js"></script>
+    <style>
+      body {
+        font-family: "Be Vietnam Pro", system-ui, sans-serif;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .palette-scroll::-webkit-scrollbar {
+        width: 6px;
+      }
+      .palette-scroll::-webkit-scrollbar-thumb {
+        background: rgba(148, 163, 184, 0.4);
+        border-radius: 9999px;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      /* Duolingo-style 3D tactile push buttons */
+      .duo-btn {
+        transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+      }
+      .duo-btn:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+        transform: none !important;
+      }
+      .duo-blue {
+        box-shadow: 0 4px 0 #1d4ed8;
+      }
+      .duo-blue:active:not(:disabled) {
+        transform: translateY(3px);
+        box-shadow: 0 1px 0 #1d4ed8;
+      }
+      .duo-emerald {
+        box-shadow: 0 4px 0 #047857;
+      }
+      .duo-emerald:active:not(:disabled) {
+        transform: translateY(3px);
+        box-shadow: 0 1px 0 #047857;
+      }
+      .duo-amber {
+        box-shadow: 0 4px 0 #b45309;
+      }
+      .duo-amber:active:not(:disabled) {
+        transform: translateY(3px);
+        box-shadow: 0 1px 0 #b45309;
+      }
+      .duo-rose {
+        box-shadow: 0 3px 0 #fecdd3;
+      }
+      .dark .duo-rose {
+        box-shadow: 0 3px 0 #881337;
+      }
+      .duo-rose:active:not(:disabled) {
+        transform: translateY(2px);
+        box-shadow: 0 1px 0 #fecdd3;
+      }
+      .duo-slate {
+        box-shadow: 0 3px 0 #cbd5e1;
+      }
+      .dark .duo-slate {
+        box-shadow: 0 3px 0 #1e293b;
+      }
+      .duo-slate:active:not(:disabled) {
+        transform: translateY(2px);
+        box-shadow: 0 1px 0 #cbd5e1;
+      }
+      .dark .duo-slate:active:not(:disabled) {
+        box-shadow: 0 1px 0 #1e293b;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen overflow-x-hidden bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-150">
+    <!-- Topbar -->
+    <header class="sticky top-0 z-40 border-b border-slate-200/90 bg-white/95 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/95">
+      <div class="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-3 sm:h-16 sm:px-6">
+        <button type="button" id="brandHome" class="flex min-w-0 items-center gap-2.5 rounded-lg text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-600 text-white">
+            <i data-lucide="graduation-cap" class="h-5 w-5"></i>
           </span>
-          <span class="flex items-center gap-1.5 text-slate-500">
-            <span id="mobilePaletteProgress" class="tabular-nums">0/0</span>
-            <i data-lucide="chevron-down" id="mobilePaletteChevron" class="h-4 w-4 transition-transform"></i>
-          </span>
+          <div class="min-w-0">
+            <span class="block truncate text-sm font-bold tracking-tight sm:text-base">Ôn Thi UDTH</span>
+            <span id="headerPlayerSubtitle" class="hidden text-xs text-slate-500 dark:text-slate-400 sm:block">900 câu chuẩn CNTT cơ bản</span>
+          </div>
         </button>
-      </div>
 
-      <div class="grid grid-cols-1 items-start gap-4 lg:grid-cols-[1fr_300px] lg:gap-6">
-        <!-- Sidebar Palette (collapsible on mobile, sticky on desktop) -->
-        <aside id="quizPaletteAside" class="hidden rounded-2xl border border-slate-200 bg-white p-4 lg:order-2 lg:block lg:sticky lg:top-20 lg:p-5 dark:border-slate-800 dark:bg-slate-900">
-          <div class="mb-3 flex items-center justify-between">
-            <h3 id="paletteTitle" class="text-sm font-bold">Danh sách câu hỏi</h3>
-            <span id="paletteProgress" class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-bold tabular-nums text-slate-600 dark:bg-slate-800 dark:text-slate-300">0/0</span>
-          </div>
-          <div class="flex flex-wrap gap-x-4 gap-y-2 border-b border-slate-100 pb-3 text-xs dark:border-slate-800 lg:flex-col">
-            <label class="flex cursor-pointer items-center gap-2">
-              <input type="checkbox" id="chkShuffleQ" class="h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
-              <span>Trộn thứ tự câu hỏi</span>
-            </label>
-            <label class="flex cursor-pointer items-center gap-2">
-              <input type="checkbox" id="chkShuffleOpt" class="h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
-              <span>Trộn đáp án A/B/C/D</span>
-            </label>
-          </div>
-          <div id="paletteGrid" class="palette-scroll mt-3 grid max-h-60 grid-cols-5 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-8 lg:max-h-80 lg:grid-cols-6"></div>
-          <div id="examResultBox" class="mt-4 hidden border-t border-slate-200 pt-4 dark:border-slate-800"></div>
-        </aside>
+        <!-- Desktop Nav -->
+        <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/80">
+          <button type="button" class="nav-btn" data-view="dashboard">
+            <i data-lucide="map" class="h-4 w-4"></i>
+            <span>Lộ trình</span>
+          </button>
+          <button type="button" class="nav-btn" data-view="quiz">
+            <i data-lucide="check-square" class="h-4 w-4"></i>
+            <span>Luyện tập</span>
+          </button>
+          <button type="button" class="nav-btn" data-view="flashcard">
+            <i data-lucide="layers" class="h-4 w-4"></i>
+            <span>Flashcard</span>
+          </button>
+          <button type="button" class="nav-btn" data-view="bank">
+            <i data-lucide="search" class="h-4 w-4"></i>
+            <span>Tra cứu</span>
+          </button>
+          <button type="button" class="nav-btn" data-view="leaderboard">
+            <i data-lucide="trophy" class="h-4 w-4"></i>
+            <span>BXH</span>
+          </button>
+        </nav>
 
-        <!-- Main Question Card -->
-        <div class="rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 lg:order-1 dark:border-slate-800 dark:bg-slate-900">
-          <div class="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3.5 dark:border-slate-800">
-            <div id="quizBadges" class="flex flex-wrap items-center gap-1.5 sm:gap-2"></div>
-            <div class="flex items-center gap-1.5">
-              <span id="examTimer" class="hidden inline-flex items-center gap-1 rounded-full bg-blue-100 px-2.5 py-1 text-xs font-bold tabular-nums text-blue-700 sm:text-sm dark:bg-blue-950 dark:text-blue-300">
-                30:00
-              </span>
-              <button type="button" id="btnBookmark" aria-label="Đánh dấu câu hỏi" class="inline-flex h-8 items-center gap-1 rounded-lg border border-slate-200 px-2.5 text-xs font-semibold hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800">
-                <i data-lucide="bookmark" class="h-3.5 w-3.5"></i>
-                <span class="hidden sm:inline">Đánh dấu</span>
+        <div class="relative flex shrink-0 items-center gap-2">
+          <button
+            type="button"
+            id="btnAvatarMenu"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-label="Mở menu tài khoản và cài đặt"
+            class="flex items-center gap-2 rounded-full border border-slate-200 bg-white p-1 pr-2.5 text-left transition hover:border-blue-400 dark:border-slate-700 dark:bg-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+          >
+            <span id="avatarInitial" class="flex h-7 w-7 items-center justify-center rounded-full bg-blue-600 text-xs font-extrabold text-white">?</span>
+            <span id="avatarNameLabel" class="hidden max-w-[110px] truncate text-xs font-semibold text-slate-700 sm:block dark:text-slate-200">Tài khoản</span>
+            <i data-lucide="chevron-down" class="h-3.5 w-3.5 text-slate-400"></i>
+          </button>
+
+          <!-- Avatar Dropdown Menu -->
+          <div
+            id="avatarDropdown"
+            role="menu"
+            class="hidden absolute right-0 top-12 z-50 w-64 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl dark:border-slate-800 dark:bg-slate-900"
+          >
+            <div class="border-b border-slate-100 px-3 py-2.5 dark:border-slate-800">
+              <div id="ddPlayerName" class="truncate text-sm font-bold text-slate-900 dark:text-slate-100">Chưa đặt tên</div>
+              <div id="ddPlayerStats" class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">0/90 Node · 0 phút học</div>
+            </div>
+            <div class="py-1.5 space-y-0.5">
+              <button type="button" id="ddBtnExam" role="menuitem" class="flex w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+                <i data-lucide="timer" class="h-4 w-4 text-blue-600"></i>
+                <span>Thi thử tổng hợp (6 Module)</span>
               </button>
-              <button type="button" id="btnFlag" aria-label="Gắn cờ câu hỏi" class="inline-flex h-8 items-center gap-1 rounded-lg border border-slate-200 px-2.5 text-xs font-semibold hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800">
-                <i data-lucide="flag" class="h-3.5 w-3.5"></i>
-                <span class="hidden sm:inline">Gắn cờ</span>
+              <button type="button" id="ddBtnWrong" role="menuitem" class="flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+                <span class="flex items-center gap-2.5">
+                  <i data-lucide="target" class="h-4 w-4 text-rose-500"></i>
+                  <span>Ôn câu hay sai</span>
+                </span>
+                <span id="ddWrongCount" class="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold tabular-nums text-rose-700 dark:bg-rose-950 dark:text-rose-300">0</span>
+              </button>
+              <button type="button" id="ddBtnBookmark" role="menuitem" class="flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+                <span class="flex items-center gap-2.5">
+                  <i data-lucide="bookmark" class="h-4 w-4 text-amber-500"></i>
+                  <span>Câu đã đánh dấu</span>
+                </span>
+                <span id="ddBookmarkCount" class="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold tabular-nums text-amber-700 dark:bg-amber-950 dark:text-amber-300">0</span>
+              </button>
+              <button type="button" id="ddBtnTheme" role="menuitem" class="flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+                <span class="flex items-center gap-2.5">
+                  <i data-lucide="moon" id="ddThemeIcon" class="h-4 w-4 text-slate-500"></i>
+                  <span id="ddThemeLabel">Giao diện Tối</span>
+                </span>
+              </button>
+              <button type="button" id="ddBtnSettings" role="menuitem" class="flex w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+                <i data-lucide="settings" class="h-4 w-4 text-slate-500"></i>
+                <span>Đổi tên &amp; Sao lưu dữ liệu</span>
               </button>
             </div>
           </div>
+        </div>
+      </div>
+    </header>
 
-          <h2 id="questionText" class="mb-4 whitespace-pre-line text-base font-bold leading-relaxed sm:mb-5 sm:text-lg"></h2>
+    <main class="mx-auto max-w-6xl px-3 py-4 pb-24 sm:px-6 sm:py-6 md:pb-16">
+      <!-- VIEW: DASHBOARD (SEAMLESS DUOLINGO PATH) -->
+      <section id="view-dashboard">
+        <div id="learningPathContainer" class="mx-auto max-w-lg space-y-6"></div>
 
-          <div id="optionsList" class="space-y-2.5"></div>
+        <!-- Floating Jump-to-Active Button -->
+        <button
+          type="button"
+          id="btnJumpActiveNode"
+          class="duo-btn duo-blue hidden fixed bottom-20 right-4 z-30 inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-blue-500 md:bottom-6"
+        >
+          <i data-lucide="crosshair" class="h-3.5 w-3.5"></i>
+          <span>Về bài đang học</span>
+        </button>
+      </section>
 
-          <div id="feedbackBox" role="status" class="mt-4 hidden items-center gap-2 rounded-xl p-3.5 text-sm font-semibold"></div>
+      <!-- VIEW: QUIZ -->
+      <section id="view-quiz" class="hidden">
+        <!-- Module Picker (shown when clicking Luyện tập tab) -->
+        <div id="quizModulePicker" class="hidden space-y-5">
+          <div id="quizResumeBanner" class="hidden rounded-2xl border border-blue-200 bg-blue-50/80 p-4 dark:border-blue-900/60 dark:bg-blue-950/30"></div>
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h1 class="text-lg font-extrabold sm:text-xl">Chọn Module để luyện tập</h1>
+              <p class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Luyện tự do 150 câu từng Module hoặc Thi thử 30 câu / 30 phút.</p>
+            </div>
+            <button type="button" id="btnQuickMock30" class="duo-btn duo-amber inline-flex min-h-[42px] items-center gap-1.5 rounded-xl bg-amber-500 px-4 py-2 text-xs font-extrabold text-white hover:bg-amber-400 sm:text-sm">
+              <i data-lucide="timer" class="h-4 w-4"></i>
+              <span>Thi thử (30 câu · 30p)</span>
+            </button>
+          </div>
+          <div id="quizModuleGrid" class="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3"></div>
+        </div>
 
-          <!-- Controls -->
-          <div class="mt-5 flex flex-col gap-2.5 border-t border-slate-100 pt-4 dark:border-slate-800 sm:mt-6 sm:flex-row sm:items-center sm:justify-between">
-            <div class="flex items-center gap-2">
-              <button type="button" id="btnPrev" class="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-200 px-3.5 py-2 text-sm font-semibold hover:bg-slate-50 disabled:opacity-40 sm:flex-initial dark:border-slate-700 dark:hover:bg-slate-800">
-                <i data-lucide="arrow-left" class="h-4 w-4"></i>
-                <span>Trước</span>
-              </button>
-              <button type="button" id="btnSubmitAnswer" class="hidden inline-flex min-h-[44px] flex-[1.4] items-center justify-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 sm:flex-initial">
-                <i data-lucide="check" class="h-4 w-4"></i>
-                <span>Kiểm tra</span>
-              </button>
-              <button type="button" id="btnNext" class="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 disabled:opacity-40 sm:flex-initial">
-                <span>Tiếp theo</span>
+        <div id="quizWorkspace">
+        <!-- Duolingo Lesson Top Bar (shown ONLY for Node/Module Path sessions) -->
+        <div id="lessonTopBar" class="hidden mx-auto mb-4 flex max-w-2xl items-center gap-3">
+          <button
+            type="button"
+            id="btnLessonExit"
+            aria-label="Thoát về lộ trình"
+            class="duo-btn duo-slate inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
+          >
+            <i data-lucide="x" class="h-4 w-4"></i>
+          </button>
+          <div class="h-3.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+            <div id="lessonProgressBar" class="h-full rounded-full bg-[#58cc02] transition-all duration-300" style="width: 10%"></div>
+          </div>
+          <span id="lessonProgressText" class="shrink-0 text-xs font-extrabold tabular-nums text-slate-600 dark:text-slate-300">1/10</span>
+        </div>
+
+        <!-- Top Action Bar on Mobile (shown ONLY for Full Practice/Exam) -->
+        <div id="quizMobileBar" class="mb-3 flex items-center justify-between gap-2 lg:hidden">
+          <button
+            type="button"
+            id="btnQuizBackHome"
+            class="inline-flex h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-xs font-semibold dark:border-slate-800 dark:bg-slate-900"
+          >
+            <i data-lucide="chevron-left" class="h-4 w-4"></i>
+            <span>Chọn Module</span>
+          </button>
+          <button
+            type="button"
+            id="btnToggleMobilePalette"
+            class="inline-flex h-10 flex-1 items-center justify-between rounded-xl border border-slate-200 bg-white px-3.5 text-xs font-bold dark:border-slate-800 dark:bg-slate-900"
+          >
+            <span class="flex items-center gap-2">
+              <i data-lucide="grid" class="h-4 w-4 text-blue-600"></i>
+              <span>Bảng câu hỏi &amp; Trộn đề</span>
+            </span>
+            <span class="flex items-center gap-1.5 text-slate-500">
+              <span id="mobilePaletteProgress" class="tabular-nums">0/0</span>
+              <i data-lucide="chevron-down" id="mobilePaletteChevron" class="h-4 w-4 transition-transform"></i>
+            </span>
+          </button>
+        </div>
+
+        <div id="quizGridContainer" class="grid grid-cols-1 items-start gap-4 lg:grid-cols-[1fr_300px] lg:gap-6">
+          <!-- Sidebar Palette -->
+          <aside id="quizPaletteAside" class="hidden rounded-2xl border border-slate-200 bg-white p-4 lg:order-2 lg:block lg:sticky lg:top-20 lg:p-5 dark:border-slate-800 dark:bg-slate-900">
+            <div class="mb-3 flex items-center justify-between">
+              <h3 id="paletteTitle" class="text-sm font-bold">Danh sách câu hỏi</h3>
+              <span id="paletteProgress" class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-bold tabular-nums text-slate-600 dark:bg-slate-800 dark:text-slate-300">0/0</span>
+            </div>
+            <div class="flex flex-wrap gap-x-4 gap-y-2 border-b border-slate-100 pb-3 text-xs dark:border-slate-800 lg:flex-col">
+              <label class="flex cursor-pointer items-center gap-2">
+                <input type="checkbox" id="chkShuffleQ" class="h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
+                <span>Trộn thứ tự câu hỏi</span>
+              </label>
+              <label class="flex cursor-pointer items-center gap-2">
+                <input type="checkbox" id="chkShuffleOpt" class="h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
+                <span>Trộn đáp án A/B/C/D</span>
+              </label>
+            </div>
+            <div id="paletteGrid" class="palette-scroll mt-3 grid max-h-60 grid-cols-5 gap-1.5 overflow-y-auto pr-1 sm:grid-cols-8 lg:max-h-80 lg:grid-cols-6"></div>
+            <div id="examResultBox" class="mt-4 hidden border-t border-slate-200 pt-4 dark:border-slate-800"></div>
+          </aside>
+
+          <!-- Main Question Card -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 lg:order-1 dark:border-slate-800 dark:bg-slate-900">
+            <div id="quizCardHeader" class="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3.5 dark:border-slate-800">
+              <div id="quizBadges" class="flex flex-wrap items-center gap-1.5 sm:gap-2"></div>
+              <div class="flex items-center gap-1.5">
+                <span
+                  id="examTimer"
+                  class="hidden inline-flex items-center gap-1 rounded-full bg-blue-100 px-2.5 py-1 text-xs font-bold tabular-nums text-blue-700 sm:text-sm dark:bg-blue-950 dark:text-blue-300"
+                >
+                  30:00
+                </span>
+                <button
+                  type="button"
+                  id="btnBookmark"
+                  aria-label="Đánh dấu câu hỏi"
+                  class="inline-flex h-8 items-center gap-1 rounded-lg border border-slate-200 px-2.5 text-xs font-semibold hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800"
+                >
+                  <i data-lucide="bookmark" class="h-3.5 w-3.5"></i>
+                  <span class="hidden sm:inline">Đánh dấu</span>
+                </button>
+                <button
+                  type="button"
+                  id="btnFlag"
+                  aria-label="Gắn cờ câu hỏi"
+                  class="inline-flex h-8 items-center gap-1 rounded-lg border border-slate-200 px-2.5 text-xs font-semibold hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800"
+                >
+                  <i data-lucide="flag" class="h-3.5 w-3.5"></i>
+                  <span class="hidden sm:inline">Gắn cờ</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="lessonMultiBadge" class="mb-2 hidden"></div>
+            <h2 id="questionText" class="mb-4 whitespace-pre-line text-base font-bold leading-relaxed sm:mb-5 sm:text-lg"></h2>
+
+            <div id="optionsList" class="space-y-2.5"></div>
+
+            <div id="feedbackBox" role="status" class="mt-4 hidden items-center gap-2 rounded-xl p-3.5 text-sm font-semibold"></div>
+
+            <!-- Practice Node Completion Callout -->
+            <div id="nodePracticeDoneBox" class="mt-4 hidden rounded-xl border border-blue-200 bg-blue-50/70 p-4 dark:border-blue-900/60 dark:bg-blue-950/30"></div>
+
+            <!-- Lesson Exam Result Box (for Node Test / Module Master) -->
+            <div id="lessonResultBox" class="mt-4 hidden rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/50"></div>
+
+            <!-- Duolingo Lesson Single Action Button (only when multi-choice or continuing in practice) -->
+            <div id="lessonActionRow" class="mt-5 hidden">
+              <button type="button" id="btnLessonAction" class="duo-btn duo-emerald inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-2xl bg-[#58cc02] px-5 py-2.5 text-sm font-extrabold text-white hover:bg-[#61d806]">
+                <span>Tiếp tục</span>
                 <i data-lucide="arrow-right" class="h-4 w-4"></i>
               </button>
             </div>
-            <div class="flex items-center gap-2">
-              <button type="button" id="btnToggleHint" class="inline-flex min-h-[40px] flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-200 px-3 py-2 text-xs font-semibold hover:bg-slate-50 sm:flex-initial dark:border-slate-700 dark:hover:bg-slate-800">
+
+            <!-- Secondary Actions -->
+            <div id="quizSecondaryActions" class="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-4 dark:border-slate-800">
+              <button
+                type="button"
+                id="btnToggleHint"
+                class="duo-btn duo-slate inline-flex h-9 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-xs font-bold hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700"
+              >
                 <i data-lucide="eye" class="h-4 w-4"></i>
                 <span>Xem đáp án</span>
               </button>
-              <button type="button" id="btnFinishExam" class="hidden inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 sm:flex-initial">
-                <i data-lucide="send" class="h-4 w-4"></i>
-                <span>Nộp bài thi</span>
+              <div id="quizCardActions" class="hidden lg:flex items-center gap-2">
+                <button
+                  type="button"
+                  id="btnPrev"
+                  class="duo-btn duo-slate inline-flex h-10 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 text-sm font-bold hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700"
+                >
+                  <i data-lucide="arrow-left" class="h-4 w-4"></i>
+                  <span>Trước</span>
+                </button>
+                <button type="button" id="btnSubmitAnswer" class="duo-btn duo-blue hidden inline-flex h-10 items-center gap-1.5 rounded-xl bg-blue-600 px-4 text-sm font-bold text-white hover:bg-blue-500">
+                  <i data-lucide="check" class="h-4 w-4"></i>
+                  <span>Kiểm tra đáp án</span>
+                </button>
+                <button type="button" id="btnNext" class="duo-btn duo-blue inline-flex h-10 items-center gap-1.5 rounded-xl bg-blue-600 px-4 text-sm font-bold text-white hover:bg-blue-500">
+                  <span>Tiếp theo</span>
+                  <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                </button>
+                <button type="button" id="btnFinishExam" class="duo-btn duo-emerald hidden inline-flex h-10 items-center gap-1.5 rounded-xl bg-emerald-600 px-4 text-sm font-bold text-white hover:bg-emerald-500">
+                  <i data-lucide="send" class="h-4 w-4"></i>
+                  <span>Nộp bài</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="questionNoteContainer" class="mt-4 border-t border-dashed border-slate-200 pt-4 dark:border-slate-800">
+              <label for="questionNote" class="flex items-center gap-1.5 text-xs font-bold text-slate-500 dark:text-slate-400">
+                <i data-lucide="sticky-note" class="h-3.5 w-3.5"></i>
+                <span>Ghi chú mẹo nhớ cho câu này (tự động lưu)</span>
+              </label>
+              <textarea
+                id="questionNote"
+                rows="2"
+                placeholder="Ví dụ: Cổng PS/2 xanh lá = Chuột, tím = Bàn phím..."
+                class="mt-2 w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800"
+              ></textarea>
+            </div>
+
+            <p id="quizShortcutHint" class="mt-3 hidden text-xs text-slate-400 dark:text-slate-500 lg:block">
+              Phím tắt: <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">1-4</kbd> chọn đáp án ·
+              <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">Enter</kbd> kiểm tra/câu tiếp ·
+              <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">←/→</kbd> chuyển câu · <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">B</kbd> đánh dấu ·
+              <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">F</kbd> gắn cờ
+            </p>
+          </div>
+        </div>
+
+        <!-- Sticky Mobile Quiz Action Bar -->
+        <div
+          id="quizStickyMobileBar"
+          class="fixed bottom-0 inset-x-0 z-40 flex items-center gap-2 border-t border-slate-200 bg-white/95 p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur-md lg:hidden dark:border-slate-800 dark:bg-slate-900/95"
+        >
+          <button
+            type="button"
+            id="btnPrevMobile"
+            class="duo-btn duo-slate inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white text-sm font-bold dark:border-slate-700 dark:bg-slate-800"
+          >
+            <i data-lucide="arrow-left" class="h-4 w-4"></i>
+            <span>Trước</span>
+          </button>
+          <button type="button" id="btnSubmitAnswerMobile" class="duo-btn duo-blue hidden inline-flex h-11 flex-[1.3] items-center justify-center gap-1.5 rounded-xl bg-blue-600 text-sm font-bold text-white">
+            <i data-lucide="check" class="h-4 w-4"></i>
+            <span>Kiểm tra</span>
+          </button>
+          <button type="button" id="btnNextMobile" class="duo-btn duo-blue inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-xl bg-blue-600 text-sm font-bold text-white">
+            <span>Tiếp</span>
+            <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </button>
+          <button type="button" id="btnFinishExamMobile" class="duo-btn duo-emerald hidden inline-flex h-11 items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-4 text-sm font-bold text-white">
+            <i data-lucide="send" class="h-4 w-4"></i>
+            <span>Nộp</span>
+          </button>
+        </div>
+        </div>
+      </section>
+
+      <!-- VIEW: FLASHCARD (TINDER SWIPE) -->
+      <section id="view-flashcard" class="hidden">
+        <div class="mx-auto max-w-md space-y-4">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-center">
+            <select
+              id="flashModuleSelect"
+              aria-label="Chọn Module Flashcard"
+              class="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-semibold sm:flex-1 dark:border-slate-700 dark:bg-slate-900"
+            ></select>
+            <div class="flex items-center gap-2">
+              <label
+                class="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold sm:flex-initial dark:border-slate-700 dark:bg-slate-900"
+              >
+                <input type="checkbox" id="flashWrongOnly" class="h-4 w-4 rounded border-slate-300 text-blue-600" />
+                <span>Chỉ câu sai</span>
+              </label>
+              <button
+                type="button"
+                id="btnFlashShuffle"
+                aria-label="Trộn thẻ"
+                class="inline-flex h-9 items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-xs font-semibold hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800"
+              >
+                <i data-lucide="shuffle" class="h-4 w-4"></i>
+                <span>Trộn</span>
               </button>
             </div>
           </div>
 
-          <div class="mt-5 border-t border-dashed border-slate-200 pt-4 dark:border-slate-800">
-            <label for="questionNote" class="flex items-center gap-1.5 text-xs font-bold text-slate-500 dark:text-slate-400">
-              <i data-lucide="sticky-note" class="h-3.5 w-3.5"></i>
-              <span>Ghi chú mẹo nhớ cho câu này (tự động lưu)</span>
-            </label>
-            <textarea id="questionNote" rows="2" placeholder="Ví dụ: Cổng PS/2 xanh lá = Chuột, tím = Bàn phím..." class="mt-2 w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800"></textarea>
+          <!-- Progress bar -->
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+              <span id="flashMeta">Module 01</span>
+              <span id="flashIndex" class="tabular-nums">1 / 150</span>
+            </div>
+            <div class="h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+              <div id="flashProgressFill" class="h-full rounded-full bg-blue-600 transition-all duration-200" style="width: 1%"></div>
+            </div>
           </div>
 
-          <p class="mt-3 hidden text-xs text-slate-400 dark:text-slate-500 sm:block">
-            Phím tắt: <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">1-4</kbd> chọn đáp án · <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">Enter</kbd> kiểm tra/câu tiếp · <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">←/→</kbd> chuyển câu · <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">B</kbd> đánh dấu · <kbd class="rounded border border-slate-300 px-1 dark:border-slate-700">F</kbd> gắn cờ
-          </p>
-        </div>
-      </div>
-    </section>
+          <!-- Swipeable Tinder Card Stack -->
+          <div id="flashSwipeContainer" class="relative overflow-hidden py-1" style="perspective: 1000px;">
+            <!-- Ghost card behind for stack depth -->
+            <div class="pointer-events-none absolute inset-x-3 top-3 bottom-0 rounded-3xl border border-slate-200 bg-slate-100/80 dark:border-slate-800 dark:bg-slate-900/50"></div>
 
-    <!-- VIEW: FLASHCARD -->
-    <section id="view-flashcard" class="hidden">
-      <div class="mx-auto max-w-3xl space-y-4">
-        <div class="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
-          <select id="flashModuleSelect" aria-label="Chọn Module Flashcard" class="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-medium sm:flex-1 dark:border-slate-700 dark:bg-slate-900"></select>
-          <div class="flex items-center gap-2">
-            <label class="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm sm:flex-initial dark:border-slate-700 dark:bg-slate-900">
-              <input type="checkbox" id="flashWrongOnly" class="h-4 w-4 rounded border-slate-300 text-blue-600" />
-              <span>Chỉ câu sai</span>
+            <div
+              id="flashcardBox"
+              class="relative z-10 flex min-h-[330px] touch-none select-none flex-col justify-between rounded-3xl border-2 border-slate-200 bg-white p-5 shadow-md transition-colors duration-150 cursor-grab active:cursor-grabbing sm:min-h-[360px] sm:p-6 dark:border-slate-800 dark:bg-slate-900"
+            >
+              <!-- Swipe Stamps -->
+              <div
+                id="flashStampLeft"
+                class="pointer-events-none absolute right-5 top-5 z-20 rotate-12 rounded-xl border-4 border-rose-500 bg-rose-50/90 px-3 py-1 text-sm font-black tracking-wider text-rose-600 opacity-0 dark:bg-rose-950/90"
+              >
+                CHƯA THUỘC ✗
+              </div>
+              <div
+                id="flashStampRight"
+                class="pointer-events-none absolute left-5 top-5 z-20 -rotate-12 rounded-xl border-4 border-emerald-500 bg-emerald-50/90 px-3 py-1 text-sm font-black tracking-wider text-emerald-600 opacity-0 dark:bg-emerald-950/90"
+              >
+                ĐÃ THUỘC ✓
+              </div>
+
+              <div class="pt-2">
+                <div id="flashQuestion" class="whitespace-pre-line text-base font-bold leading-relaxed sm:text-lg"></div>
+              </div>
+
+              <div
+                id="flashAnswer"
+                class="mt-4 hidden w-full rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200"
+              ></div>
+
+              <div class="mt-5 flex items-center justify-between gap-2 border-t border-slate-100 pt-3.5 text-xs text-slate-400 dark:border-slate-800">
+                <span class="inline-flex items-center gap-1.5 font-semibold text-slate-500 dark:text-slate-400">
+                  <i data-lucide="hand" class="h-3.5 w-3.5"></i>
+                  <span>Chạm để lật · Quẹt trái/phải</span>
+                </span>
+                <button type="button" id="btnFlashFlip" class="duo-btn duo-slate rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                  <span id="btnFlashFlipLabel">Lật đáp án</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: QUESTION BANK -->
+      <section id="view-bank" class="hidden space-y-3">
+        <div class="sticky top-14 sm:top-16 z-20 -mx-3 space-y-2 border-b border-slate-200/80 bg-slate-50/95 px-3 py-2.5 backdrop-blur-md sm:mx-0 sm:rounded-2xl sm:border sm:bg-white/95 sm:px-4 sm:py-3 dark:border-slate-800 dark:bg-slate-950/95 sm:dark:bg-slate-900/95">
+          <div class="grid grid-cols-1 gap-2 sm:flex sm:flex-wrap sm:items-center sm:gap-2.5">
+            <div class="relative sm:min-w-[220px] sm:flex-1">
+              <i data-lucide="search" class="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400"></i>
+              <input
+                type="search"
+                id="bankSearch"
+                aria-label="Tìm kiếm câu hỏi"
+                placeholder="Tìm từ khóa (VD: Safe Mode, RAM, VLOOKUP...)"
+                class="w-full rounded-xl border border-slate-200 bg-white py-2 pl-9 pr-3 text-sm focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800"
+              />
+            </div>
+            <div class="grid grid-cols-2 gap-2 sm:flex sm:items-center">
+              <select
+                id="bankModuleSelect"
+                aria-label="Lọc theo Module"
+                class="w-full rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-semibold sm:w-auto sm:text-sm dark:border-slate-700 dark:bg-slate-800"
+              ></select>
+              <select
+                id="bankFilterSelect"
+                aria-label="Lọc theo trạng thái"
+                class="w-full rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-semibold sm:w-auto sm:text-sm dark:border-slate-700 dark:bg-slate-800"
+              >
+                <option value="all">Tất cả câu</option>
+                <option value="multi">Nhiều đáp án</option>
+                <option value="wrong">Câu hay sai</option>
+                <option value="bookmarked">Đã đánh dấu</option>
+              </select>
+            </div>
+            <label class="flex cursor-pointer items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold sm:justify-start sm:text-sm dark:border-slate-700 dark:bg-slate-800">
+              <span>Hiện đáp án</span>
+              <input type="checkbox" id="bankShowAnswers" checked class="h-4 w-4 rounded border-slate-300 text-blue-600" />
             </label>
-            <button type="button" id="btnFlashShuffle" class="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-semibold hover:bg-slate-50 sm:flex-initial dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800">
-              <i data-lucide="shuffle" class="h-4 w-4"></i>
-              <span>Trộn thẻ</span>
+          </div>
+          <p id="bankCountText" class="text-[11px] font-bold text-slate-500 dark:text-slate-400"></p>
+        </div>
+
+        <div id="bankList" class="space-y-3"></div>
+        <div class="pt-2 text-center">
+          <button
+            type="button"
+            id="btnBankLoadMore"
+            class="duo-btn duo-slate hidden min-h-[44px] w-full rounded-xl border border-slate-200 bg-white px-5 py-2 text-sm font-bold hover:bg-slate-50 sm:w-auto dark:border-slate-700 dark:bg-slate-900"
+          >
+            Xem thêm câu hỏi
+          </button>
+        </div>
+      </section>
+
+      <!-- VIEW: LEADERBOARD (3 TABS: CHĂM CHỈ / THI / TIẾN TRÌNH) -->
+      <section id="view-leaderboard" class="hidden space-y-5">
+        <div class="flex flex-col justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-5 sm:flex-row sm:items-center dark:border-slate-800 dark:bg-slate-900">
+          <div>
+            <h1 class="flex items-center gap-2 text-lg font-extrabold sm:text-xl">
+              <i data-lucide="trophy" class="h-5 w-5 text-amber-500"></i>
+              <span>Bảng Xếp Hạng Online</span>
+            </h1>
+            <p id="lbStatusText" class="mt-1 text-xs text-slate-500 dark:text-slate-400">Đồng bộ trực tiếp qua Firebase Firestore.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+              <button
+                type="button"
+                id="btnLbTabTime"
+                class="inline-flex items-center gap-1.5 rounded-lg bg-white px-3 py-1.5 text-xs font-bold text-blue-600 shadow-sm dark:bg-slate-900 dark:text-blue-400"
+              >
+                <i data-lucide="clock" class="h-3.5 w-3.5"></i>
+                <span>Chăm chỉ</span>
+              </button>
+              <button type="button" id="btnLbTabExam" class="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400">
+                <i data-lucide="award" class="h-3.5 w-3.5"></i>
+                <span>Thi</span>
+              </button>
+              <button type="button" id="btnLbTabProgress" class="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400">
+                <i data-lucide="git-branch" class="h-3.5 w-3.5"></i>
+                <span>Tiến trình</span>
+              </button>
+            </div>
+            <select
+              id="lbScopeFilter"
+              aria-label="Lọc BXH theo đề thi"
+              class="hidden rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm font-medium dark:border-slate-700 dark:bg-slate-800"
+            ></select>
+            <button type="button" id="btnLbStartExam" class="duo-btn duo-blue hidden inline-flex min-h-[36px] items-center gap-1.5 rounded-xl bg-blue-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-blue-500">
+              <i data-lucide="timer" class="h-3.5 w-3.5"></i>
+              <span>Thi ngay</span>
             </button>
           </div>
         </div>
 
-        <button type="button" id="flashcardBox" class="flex min-h-[260px] w-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 text-left transition hover:border-blue-400 active:scale-[0.995] sm:min-h-[300px] sm:p-6 dark:border-slate-800 dark:bg-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
-          <div class="w-full">
-            <div class="mb-4 flex items-center justify-between">
-              <span id="flashMeta" class="rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700 dark:bg-blue-950 dark:text-blue-300">Module 01</span>
-              <span id="flashIndex" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold tabular-nums text-slate-600 dark:bg-slate-800 dark:text-slate-300">1 / 150</span>
-            </div>
-            <div id="flashQuestion" class="whitespace-pre-line text-base font-bold leading-relaxed sm:text-lg"></div>
-          </div>
-          <div id="flashAnswer" class="mt-5 hidden w-full rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200"></div>
-          <div class="mt-5 flex items-center gap-1.5 text-xs text-slate-400">
-            <i data-lucide="rotate-cw" class="h-3.5 w-3.5"></i>
-            <span>Chạm vào thẻ để lật xem đáp án</span>
-          </div>
-        </button>
+        <!-- Your Current Rank Card -->
+        <div id="lbMyRankBanner" class="hidden rounded-2xl border border-blue-200 bg-blue-50/70 p-4 dark:border-blue-900/60 dark:bg-blue-950/30"></div>
 
-        <div class="grid grid-cols-2 gap-2 sm:flex sm:items-center sm:justify-between">
-          <button type="button" id="btnFlashHard" class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-rose-100 px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-200 sm:order-2 dark:bg-rose-950/60 dark:text-rose-300">
-            <i data-lucide="x" class="h-4 w-4"></i>
-            <span>Chưa thuộc</span>
-          </button>
-          <button type="button" id="btnFlashEasy" class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 sm:order-3">
-            <i data-lucide="check" class="h-4 w-4"></i>
-            <span>Đã thuộc</span>
-          </button>
-          <button type="button" id="btnFlashPrev" class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-semibold hover:bg-slate-50 sm:order-1 dark:border-slate-700 dark:bg-slate-900">
-            <i data-lucide="arrow-left" class="h-4 w-4"></i>
-            <span>Thẻ trước</span>
-          </button>
-          <button type="button" id="btnFlashNext" class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 sm:order-4">
-            <span>Thẻ sau</span>
+        <!-- Top 3 Podium -->
+        <div id="lbPodium" class="grid grid-cols-1 gap-3 sm:grid-cols-3"></div>
+
+        <!-- Full Ranking List -->
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm">
+              <thead id="lbTableHead" class="border-b border-slate-200 bg-slate-50 text-xs font-bold text-slate-500 dark:border-slate-800 dark:bg-slate-800/60 dark:text-slate-400"></thead>
+              <tbody id="lbTableBody" class="divide-y divide-slate-100 dark:divide-slate-800"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav
+      id="mobileBottomNav"
+      aria-label="Điều hướng di động"
+      class="fixed bottom-0 inset-x-0 z-40 grid grid-cols-5 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden dark:border-slate-800 dark:bg-slate-900/95"
+    >
+      <button type="button" class="nav-btn-mobile" data-view="dashboard">
+        <i data-lucide="map" class="h-5 w-5"></i>
+        <span>Lộ trình</span>
+      </button>
+      <button type="button" class="nav-btn-mobile" data-view="quiz">
+        <i data-lucide="check-square" class="h-5 w-5"></i>
+        <span>Luyện tập</span>
+      </button>
+      <button type="button" class="nav-btn-mobile" data-view="flashcard">
+        <i data-lucide="layers" class="h-5 w-5"></i>
+        <span>Flashcard</span>
+      </button>
+      <button type="button" class="nav-btn-mobile" data-view="bank">
+        <i data-lucide="search" class="h-5 w-5"></i>
+        <span>Tra cứu</span>
+      </button>
+      <button type="button" class="nav-btn-mobile" data-view="leaderboard">
+        <i data-lucide="trophy" class="h-5 w-5"></i>
+        <span>BXH</span>
+      </button>
+    </nav>
+
+    <!-- MODAL: WELCOME / REQUIRED NAME GATE -->
+    <div id="welcomeModal" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 p-4 backdrop-blur-sm">
+      <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-xl dark:border-slate-800 dark:bg-slate-900">
+        <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-blue-600 text-white">
+          <i data-lucide="graduation-cap" class="h-6 w-6"></i>
+        </div>
+        <h2 id="welcomeTitle" class="text-xl font-extrabold">Chào mừng đến với Ôn Thi UDTH</h2>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-400">Nhập tên hoặc MSSV của bạn để lưu lộ trình học tập và ghi danh lên Bảng xếp hạng Online.</p>
+        <form id="welcomeForm" class="mt-4 space-y-4">
+          <div>
+            <label for="welcomeNameInput" class="mb-1.5 block text-xs font-bold text-slate-600 dark:text-slate-300">Tên hiển thị của bạn</label>
+            <input
+              type="text"
+              id="welcomeNameInput"
+              required
+              maxlength="40"
+              placeholder="VD: Nguyễn Văn A - CNTT"
+              class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-sm focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800"
+            />
+          </div>
+          <button type="submit" class="duo-btn duo-blue inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-blue-500">
+            <span>Bắt đầu lộ trình</span>
             <i data-lucide="arrow-right" class="h-4 w-4"></i>
           </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- VIEW: QUESTION BANK -->
-    <section id="view-bank" class="hidden space-y-4">
-      <div class="grid grid-cols-1 gap-2.5 sm:flex sm:flex-wrap sm:items-center sm:gap-3">
-        <div class="relative sm:min-w-[240px] sm:flex-1">
-          <i data-lucide="search" class="pointer-events-none absolute left-3 top-3 h-4 w-4 text-slate-400"></i>
-          <input type="search" id="bankSearch" aria-label="Tìm kiếm câu hỏi" placeholder="Tìm từ khóa (VD: Safe Mode, RAM, VLOOKUP...)" class="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-9 pr-3 text-sm focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900" />
-        </div>
-        <select id="bankModuleSelect" aria-label="Lọc theo Module" class="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm sm:w-auto dark:border-slate-700 dark:bg-slate-900"></select>
-        <div class="flex items-center gap-2">
-          <select id="bankFilterSelect" aria-label="Lọc theo trạng thái" class="flex-1 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm sm:flex-initial dark:border-slate-700 dark:bg-slate-900">
-            <option value="all">Tất cả câu hỏi</option>
-            <option value="multi">Nhiều đáp án</option>
-            <option value="wrong">Câu hay sai</option>
-            <option value="bookmarked">Đã đánh dấu</option>
-          </select>
-          <label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-900">
-            <input type="checkbox" id="bankShowAnswers" checked class="h-4 w-4 rounded border-slate-300 text-blue-600" />
-            <span>Đáp án</span>
-          </label>
-        </div>
-      </div>
-
-      <p id="bankCountText" class="text-xs font-semibold text-slate-500 dark:text-slate-400"></p>
-      <div id="bankList" class="space-y-3"></div>
-      <div class="pt-2 text-center">
-        <button type="button" id="btnBankLoadMore" class="hidden min-h-[44px] w-full rounded-xl border border-slate-200 bg-white px-5 py-2 text-sm font-semibold hover:bg-slate-50 sm:w-auto dark:border-slate-700 dark:bg-slate-900">
-          Xem thêm câu hỏi
-        </button>
-      </div>
-    </section>
-  </main>
-
-  <!-- Mobile Bottom Navigation -->
-  <nav aria-label="Điều hướng di động" class="fixed bottom-0 inset-x-0 z-40 grid grid-cols-4 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden dark:border-slate-800 dark:bg-slate-900/95">
-    <button type="button" class="nav-btn-mobile flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] font-semibold" data-view="dashboard">
-      <i data-lucide="layout-dashboard" class="h-5 w-5"></i>
-      <span>Tổng quan</span>
-    </button>
-    <button type="button" class="nav-btn-mobile flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] font-semibold" data-view="quiz">
-      <i data-lucide="check-square" class="h-5 w-5"></i>
-      <span>Luyện tập</span>
-    </button>
-    <button type="button" class="nav-btn-mobile flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] font-semibold" data-view="flashcard">
-      <i data-lucide="layers" class="h-5 w-5"></i>
-      <span>Flashcard</span>
-    </button>
-    <button type="button" class="nav-btn-mobile flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] font-semibold" data-view="bank">
-      <i data-lucide="search" class="h-5 w-5"></i>
-      <span>Tra cứu</span>
-    </button>
-  </nav>
-
-  <!-- MODAL: EXAM SETUP -->
-  <div id="examModal" role="dialog" aria-modal="true" aria-labelledby="examModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm">
-    <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-5 shadow-xl sm:p-6 dark:border-slate-800 dark:bg-slate-900">
-      <div class="mb-4 flex items-center justify-between">
-        <h2 id="examModalTitle" class="text-lg font-bold">Thiết lập bài Thi thử</h2>
-        <button type="button" id="btnCloseExamModal" aria-label="Đóng hộp thoại" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
-          <i data-lucide="x" class="h-4 w-4"></i>
-        </button>
-      </div>
-
-      <div class="space-y-4">
-        <div>
-          <label for="examScope" class="mb-1.5 block text-xs font-bold text-slate-600 dark:text-slate-300">Phạm vi kiến thức</label>
-          <select id="examScope" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-800"></select>
-        </div>
-        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          <div>
-            <label for="examCount" class="mb-1.5 block text-xs font-bold text-slate-600 dark:text-slate-300">Số lượng câu hỏi</label>
-            <select id="examCount" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-800">
-              <option value="20">20 câu</option>
-              <option value="30" selected>30 câu</option>
-              <option value="50">50 câu</option>
-              <option value="100">100 câu</option>
-            </select>
-          </div>
-          <div>
-            <label for="examMinutes" class="mb-1.5 block text-xs font-bold text-slate-600 dark:text-slate-300">Thời gian (phút)</label>
-            <input type="number" id="examMinutes" value="30" min="5" max="180" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-800" />
-          </div>
-        </div>
-        <label class="flex cursor-pointer items-center gap-2 text-sm">
-          <input type="checkbox" id="examShuffleOpt" checked class="h-4 w-4 rounded border-slate-300 text-blue-600" />
-          <span>Trộn thứ tự đáp án A/B/C/D</span>
-        </label>
-      </div>
-
-      <div class="mt-6 flex justify-end gap-2">
-        <button type="button" id="btnCancelExam" class="min-h-[42px] rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800">Hủy</button>
-        <button type="button" id="btnStartExam" class="inline-flex min-h-[42px] items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">
-          <i data-lucide="play" class="h-4 w-4"></i>
-          <span>Bắt đầu thi</span>
-        </button>
+        </form>
       </div>
     </div>
-  </div>
 
-  <script src="data/questions.js"></script>
-  <script src="app.js"></script>
-</body>
+    <!-- MODAL: NODE ACTION (HỌC 10 CÂU / THI QUA NODE 80%) -->
+    <div id="nodeModal" role="dialog" aria-modal="true" aria-labelledby="nodeModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm">
+      <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-5 shadow-xl sm:p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div class="mb-3 flex items-start justify-between gap-2">
+          <div>
+            <span id="nodeModalBadge" class="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-bold text-blue-700 dark:bg-blue-950 dark:text-blue-300"></span>
+            <h2 id="nodeModalTitle" class="mt-1.5 text-lg font-extrabold"></h2>
+          </div>
+          <button type="button" id="btnCloseNodeModal" aria-label="Đóng" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+            <i data-lucide="x" class="h-4 w-4"></i>
+          </button>
+        </div>
+        <p id="nodeModalDesc" class="text-sm text-slate-600 dark:text-slate-400"></p>
+        <div id="nodeModalActions" class="mt-5 space-y-2.5"></div>
+      </div>
+    </div>
+
+    <!-- MODAL: EXAM SETUP -->
+    <div id="examModal" role="dialog" aria-modal="true" aria-labelledby="examModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm">
+      <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-5 shadow-xl sm:p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div class="mb-4 flex items-center justify-between">
+          <h2 id="examModalTitle" class="text-lg font-bold">Thiết lập bài Thi thử</h2>
+          <button type="button" id="btnCloseExamModal" aria-label="Đóng hộp thoại" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+            <i data-lucide="x" class="h-4 w-4"></i>
+          </button>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label for="examScope" class="mb-1.5 block text-xs font-bold text-slate-600 dark:text-slate-300">Phạm vi kiến thức</label>
+            <select id="examScope" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-800"></select>
+          </div>
+          <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <div>
+              <label for="examCount" class="mb-1.5 block text-xs font-bold text-slate-600 dark:text-slate-300">Số lượng câu hỏi</label>
+              <select id="examCount" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-800">
+                <option value="20">20 câu</option>
+                <option value="30" selected>30 câu</option>
+                <option value="50">50 câu</option>
+                <option value="100">100 câu</option>
+              </select>
+            </div>
+            <div>
+              <label for="examMinutes" class="mb-1.5 block text-xs font-bold text-slate-600 dark:text-slate-300">Thời gian (phút)</label>
+              <input
+                type="number"
+                id="examMinutes"
+                value="30"
+                min="5"
+                max="180"
+                class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-800"
+              />
+            </div>
+          </div>
+          <label class="flex cursor-pointer items-center gap-2 text-sm">
+            <input type="checkbox" id="examShuffleOpt" checked class="h-4 w-4 rounded border-slate-300 text-blue-600" />
+            <span>Trộn thứ tự đáp án A/B/C/D</span>
+          </label>
+        </div>
+
+        <div class="mt-6 flex justify-end gap-2">
+          <button
+            type="button"
+            id="btnCancelExam"
+            class="duo-btn duo-slate min-h-[42px] rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-bold hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700"
+          >
+            Hủy
+          </button>
+          <button type="button" id="btnStartExam" class="duo-btn duo-blue inline-flex min-h-[42px] items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-sm font-bold text-white hover:bg-blue-500">
+            <i data-lucide="play" class="h-4 w-4"></i>
+            <span>Bắt đầu thi</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: SETTINGS -->
+    <div id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm">
+      <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-5 shadow-xl sm:p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div class="mb-4 flex items-center justify-between">
+          <h2 id="settingsModalTitle" class="text-lg font-bold">Cài đặt &amp; Dữ liệu</h2>
+          <button type="button" id="btnCloseSettingsModal" aria-label="Đóng cài đặt" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+            <i data-lucide="x" class="h-4 w-4"></i>
+          </button>
+        </div>
+        <div class="space-y-4">
+          <div>
+            <label for="settingsPlayerName" class="mb-1.5 block text-xs font-bold text-slate-600 dark:text-slate-300">Tên của bạn (dùng cho Bảng xếp hạng)</label>
+            <input
+              type="text"
+              id="settingsPlayerName"
+              maxlength="40"
+              placeholder="Nhập tên hiển thị..."
+              class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm focus:border-blue-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800"
+            />
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-2">
+            <button
+              type="button"
+              id="btnExportData"
+              class="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800"
+            >
+              <i data-lucide="download" class="h-4 w-4"></i>
+              <span>Sao lưu JSON</span>
+            </button>
+            <label
+              class="inline-flex min-h-[42px] cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800"
+            >
+              <i data-lucide="upload" class="h-4 w-4"></i>
+              <span>Khôi phục</span>
+              <input type="file" id="inputImportData" accept=".json" class="hidden" />
+            </label>
+          </div>
+          <div class="border-t border-slate-200 pt-3 dark:border-slate-800">
+            <button
+              type="button"
+              id="btnResetProgress"
+              class="inline-flex min-h-[42px] w-full items-center justify-center gap-1.5 rounded-xl bg-rose-50 px-4 py-2 text-sm font-semibold text-rose-600 hover:bg-rose-100 dark:bg-rose-950/40 dark:text-rose-400"
+            >
+              <i data-lucide="trash-2" class="h-4 w-4"></i>
+              <span>Xóa toàn bộ tiến độ học tập</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="data/questions.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>
