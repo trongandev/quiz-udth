@@ -1172,27 +1172,34 @@
     const q = session.questions[session.index];
     if (!q) return;
 
-    // Update Duolingo Lesson Progress Bar if in Lesson Mode
     const isLessonMode = session.kind === "nodePractice" || session.kind === "nodeTest" || session.kind === "moduleMaster";
+    const isExamActive = session.mode === "exam" && !session.examSubmitted;
+    const isChecked = !!session.checked[q.id] || session.examSubmitted;
+    const selected = session.selections[q.id] || [];
+    const opts = session.optionOrder[q.id] || buildOptionOrder(q, false);
+
     const lessonMultiBadge = document.getElementById("lessonMultiBadge");
     if (isLessonMode) {
       const pct = Math.round(((session.index + 1) / session.questions.length) * 100);
       document.getElementById("lessonProgressBar").style.width = `${pct}%`;
       document.getElementById("lessonProgressText").textContent = `${session.index + 1}/${session.questions.length}`;
-      if (q.isMultipleChoice) {
-        lessonMultiBadge.innerHTML = `<span class="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-amber-800 dark:bg-amber-950/70 dark:text-amber-300"><i data-lucide="list-checks" class="h-3.5 w-3.5"></i>Chọn nhiều đáp án (${q.answers.length} ý)</span>`;
-        lessonMultiBadge.classList.remove("hidden");
+    }
+
+    if (q.isMultipleChoice && !isChecked) {
+      const count = selected.length;
+      const need = q.answers.length;
+      const isEnough = count === need;
+      if (session.mode === "exam") {
+        lessonMultiBadge.innerHTML = `<span class="inline-flex items-center gap-1.5 rounded-xl bg-amber-100 px-3 py-1 text-xs font-extrabold text-amber-900 dark:bg-amber-950/70 dark:text-amber-200"><i data-lucide="check-square" class="h-3.5 w-3.5"></i>Chọn nhiều đáp án · Đã chọn ${count} ý</span>`;
       } else {
-        lessonMultiBadge.classList.add("hidden");
+        lessonMultiBadge.innerHTML = isEnough
+          ? `<span class="inline-flex items-center gap-1.5 rounded-xl bg-emerald-100 px-3 py-1 text-xs font-extrabold text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-200"><i data-lucide="check-square" class="h-3.5 w-3.5"></i>Đã chọn đủ ${count}/${need} ý — Bấm Kiểm tra</span>`
+          : `<span class="inline-flex items-center gap-1.5 rounded-xl bg-amber-100 px-3 py-1 text-xs font-extrabold text-amber-900 dark:bg-amber-950/70 dark:text-amber-200"><i data-lucide="check-square" class="h-3.5 w-3.5"></i>Chọn nhiều đáp án · Đã chọn ${count}/${need} ý</span>`;
       }
+      lessonMultiBadge.classList.remove("hidden");
     } else {
       lessonMultiBadge.classList.add("hidden");
     }
-
-    const isExamActive = session.mode === "exam" && !session.examSubmitted;
-    const isChecked = !!session.checked[q.id] || session.examSubmitted;
-    const selected = session.selections[q.id] || [];
-    const opts = session.optionOrder[q.id] || buildOptionOrder(q, false);
 
     const typeBadge = q.isMultipleChoice
       ? `<span class="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-bold text-amber-800 dark:bg-amber-950/70 dark:text-amber-300"><i data-lucide="list-checks" class="h-3.5 w-3.5"></i>Chọn nhiều (${q.answers.length} ý)</span>`
@@ -1229,7 +1236,9 @@
 
         let rowCls =
           "option-item duo-btn duo-slate flex min-h-[48px] w-full items-start gap-3 rounded-2xl border-2 p-3.5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ";
-        let keyCls = "flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border text-xs font-extrabold ";
+        let keyCls = q.isMultipleChoice
+          ? "flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border text-xs font-extrabold "
+          : "flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-extrabold ";
         let statusIcon = "";
 
         if (isChecked || session.revealHint) {
@@ -1252,9 +1261,15 @@
         } else if (isSelected) {
           rowCls += "border-blue-500 bg-blue-50/70 dark:border-blue-500 dark:bg-blue-950/30";
           keyCls += "border-blue-600 bg-blue-600 text-white";
+          if (q.isMultipleChoice) {
+            statusIcon = `<span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded border-2 border-blue-600 bg-blue-600 text-white"><i data-lucide="check" class="h-3.5 w-3.5 stroke-[3]"></i></span>`;
+          }
         } else {
           rowCls += "border-slate-200 bg-slate-50/70 hover:border-blue-400 hover:bg-blue-50/40 dark:border-slate-800 dark:bg-slate-800/50 dark:hover:border-blue-500/60";
           keyCls += "border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300";
+          if (q.isMultipleChoice) {
+            statusIcon = `<span class="mt-0.5 h-5 w-5 shrink-0 rounded border-2 border-slate-300 bg-white dark:border-slate-600 dark:bg-slate-900"></span>`;
+          }
         }
 
         return `
@@ -1357,8 +1372,12 @@
     }
 
     const showSubmit = !isExamActive && !isChecked && q.isMultipleChoice;
-    document.getElementById("btnSubmitAnswer").classList.toggle("hidden", !showSubmit);
-    document.getElementById("btnSubmitAnswerMobile").classList.toggle("hidden", !showSubmit);
+    const btnSub = document.getElementById("btnSubmitAnswer");
+    const btnSubMob = document.getElementById("btnSubmitAnswerMobile");
+    btnSub.classList.toggle("hidden", !showSubmit);
+    btnSubMob.classList.toggle("hidden", !showSubmit);
+    btnSub.disabled = selected.length === 0;
+    btnSubMob.disabled = selected.length === 0;
 
     const isFirst = session.index === 0;
     document.getElementById("btnPrev").disabled = isFirst;
